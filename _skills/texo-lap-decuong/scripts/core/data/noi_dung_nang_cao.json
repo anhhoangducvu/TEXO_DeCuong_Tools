@@ -1228,20 +1228,20 @@
    "3.3 Giải thích và thuật ngữ"
   ],
   [
-   "h",
-   "1. CĐT: Là tất cả các phòng ban của {CDT} được lãnh đạo chỉ đạo thực hiện các công việc liên quan đến {DU_AN}"
+   "b",
+   "CĐT: Là tất cả các phòng ban của {CDT} được lãnh đạo chỉ đạo thực hiện các công việc liên quan đến {DU_AN}"
   ],
   [
-   "h",
-   "2. TEXO: Đoàn Tư vấn Giám sát TEXO."
+   "b",
+   "TEXO: Đoàn Tư vấn Giám sát TEXO."
   ],
   [
-   "h",
-   "3. NT: Là đơn vị được Chủ đầu tư lựa chọn để thực hiện công việc theo hợp đồng (nhà thầu)."
+   "b",
+   "NT: Là đơn vị được Chủ đầu tư lựa chọn để thực hiện công việc theo hợp đồng (nhà thầu)."
   ],
   [
-   "h",
-   "4. Ngày: Ngày làm việc theo hợp đồng."
+   "b",
+   "Ngày: Ngày làm việc theo hợp đồng."
   ],
   [
    "h",
@@ -1834,11 +1834,27 @@
   ],
   [
    "h",
-   "4.2. Nghiệm thu có điều kiện, nghiệm thu từng phần công trình xây dựng: a) Chủ đầu tư được quyết định tổ chức nghiệm thu có điều kiện đưa hạng mục công trình, công trình xây dựng vào khai thác có điều kiện trong trường hợp việc thi công xây dựng cơ bản đã hoàn thành theo yêu cầu thiết kế, nhưng còn một số tồn tại về chất lượng mà không làm ảnh hưởng đến khả năng chịu lực, tuổi thọ, công năng của công trình và bảo đảm công trình đủ điều kiện khai thác an toàn và đáp ứng quy định của pháp luật chuyên ngành có liên quan. Kết quả nghiệm thu được xác nhận bằng biên bản theo các nội dung quy định tại khoản 5 Điều 24 Nghị định số 207/2026/NĐ-CP trong đó phải nêu rõ các tồn tại về chất lượng cần được khắc phục hoặc các công việc xây dựng cần được tiếp tục thực hiện và thời gian hoàn thành các nội dung này, yêu cầu về giới hạn phạm vi sử dụng công trình (nếu có). Chủ đầu tư tổ chức nghiệm thu hoàn thành công trình sau khi các tồn tại về chất lượng đã được khắc phục hoặc các công việc xây dựng còn lại đã được hoàn thành; b) Trường hợp một phần công trình xây dựng đã được thi công hoàn thành và đáp ứng các điều kiện quy định tại khoản 1 Điều 24 Nghị định số 207/2026/NĐ-CP, chủ đầu tư được quyết định việc tổ chức nghiệm thu phần công trình xây dựng này để đưa vào khai thác có điều kiện. Kết quả nghiệm thu được xác nhận bằng biên bản theo các nội dung quy định tại khoản 5 Điều 24 Nghị định số 207/2026/NĐ-CP trong đó phải nêu rõ về phần công trình được tổ chức nghiệm thu. Chủ đầu tư có trách nhiệm tiếp tục tổ chức thi công và nghiệm thu đối với các phần công trình, hạng mục công trình xây dựng còn lại theo thiết kế; quá trình tiếp tục thi công phải bảo đảm an toàn và không ảnh hưởng đến việc khai thác, vận hành bình thường của phần công trình xây dựng đã được nghiệm thu."
+   "4.2. Nghiệm thu có điều kiện, nghiệm thu từng phần công trình xây dựng"
+  ],
+  [
+   "p",
+   "a) Chủ đầu tư được quyết định tổ chức nghiệm thu có điều kiện đưa hạng mục công trình, công trình xây dựng vào khai thác có điều kiện trong trường hợp việc thi công xây dựng cơ bản đã hoàn thành theo yêu cầu thiết kế, nhưng còn một số tồn tại về chất lượng mà không làm ảnh hưởng đến khả năng chịu lực, tuổi thọ, công năng của công trình và bảo đảm công trình đủ điều kiện khai thác an toàn và đáp ứng quy định của pháp luật chuyên ngành có liên quan. Kết quả nghiệm thu được xác nhận bằng biên bản theo các nội dung quy định tại khoản 5 Điều 24 Nghị định số 207/2026/NĐ-CP trong đó phải nêu rõ các tồn tại về chất lượng cần được khắc phục hoặc các công việc xây dựng cần được tiếp tục thực hiện và thời gian hoàn thành các nội dung này, yêu cầu về giới hạn phạm vi sử dụng công trình (nếu có). Chủ đầu tư tổ chức nghiệm thu hoàn thành công trình sau khi các tồn tại về chất lượng đã được khắc phục hoặc các công việc xây dựng còn lại đã được hoàn thành;"
+  ],
+  [
+   "p",
+   "b) Trường hợp một phần công trình xây dựng đã được thi công hoàn thành và đáp ứng các điều kiện quy định tại khoản 1 Điều 24 Nghị định số 207/2026/NĐ-CP, chủ đầu tư được quyết định việc tổ chức nghiệm thu phần công trình xây dựng này để đưa vào khai thác có điều kiện. Kết quả nghiệm thu được xác nhận bằng biên bản theo các nội dung quy định tại khoản 5 Điều 24 Nghị định số 207/2026/NĐ-CP trong đó phải nêu rõ về phần công trình được tổ chức nghiệm thu. Chủ đầu tư có trách nhiệm tiếp tục tổ chức thi công và nghiệm thu đối với các phần công trình, hạng mục công trình xây dựng còn lại theo thiết kế; quá trình tiếp tục thi công phải bảo đảm an toàn và không ảnh hưởng đến việc khai thác, vận hành bình thường của phần công trình xây dựng đã được nghiệm thu."
   ],
   [
    "h",
-   "4.3. Điều kiện để đưa công trình, hạng mục công trình vào khai thác, sử dụng: a) Công trình, hạng mục công trình được nghiệm thu theo quy định tại khoản 1 và khoản 2 Điều 24 Nghị định số 207/2026/NĐ-CP; b) Đối với công trình thuộc đối tượng quy định tại khoản 1 Điều 25 Nghị định số 207/2026/NĐ-CP, phải được cơ quan có thẩm quyền theo khoản 4 Điều 57 Luật Xây dựng số 135/2025/QH15 kiểm tra công tác nghiệm thu và có văn bản chấp thuận kết quả nghiệm thu của Chủ đầu tư trước khi đưa vào khai thác, sử dụng. Đối với công trình thuộc dự án PPP, văn bản chấp thuận này là căn cứ để doanh nghiệp dự án lập hồ sơ đề nghị xác nhận hoàn thành công trình theo quy định pháp luật về PPP."
+   "4.3. Điều kiện để đưa công trình, hạng mục công trình vào khai thác, sử dụng"
+  ],
+  [
+   "p",
+   "a) Công trình, hạng mục công trình được nghiệm thu theo quy định tại khoản 1 và khoản 2 Điều 24 Nghị định số 207/2026/NĐ-CP;"
+  ],
+  [
+   "p",
+   "b) Đối với công trình thuộc đối tượng quy định tại khoản 1 Điều 25 Nghị định số 207/2026/NĐ-CP, phải được cơ quan có thẩm quyền theo khoản 4 Điều 57 Luật Xây dựng số 135/2025/QH15 kiểm tra công tác nghiệm thu và có văn bản chấp thuận kết quả nghiệm thu của Chủ đầu tư trước khi đưa vào khai thác, sử dụng. Đối với công trình thuộc dự án PPP, văn bản chấp thuận này là căn cứ để doanh nghiệp dự án lập hồ sơ đề nghị xác nhận hoàn thành công trình theo quy định pháp luật về PPP."
   ],
   [
    "h",

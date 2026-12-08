@@ -1,5 +1,13 @@
 # Nhật ký – Bộ công cụ Đề cương TVGS
 
+## 08/12/2026 – v1.3.3
+**Anh Vũ yêu cầu:** anh em xuất đề cương trên app bị gạch đầu dòng thụt vào một đoạn (trong bảng không bị), phải sửa tay; mục "8.1.7. CĐT: Là tất cả các phòng ban của {CDT}…" ra sai; bỏ chú thích "(Ký, ghi rõ họ tên, đóng dấu)". Xem cả bản dựng.
+**Nguyên nhân:** không phải do Streamlit. (1) `core/generator.py` hàm gạch đầu dòng đặt treo dòng (lề trái 0,63 cm, dòng đầu −0,45 cm). (2) `_build/build_snippets.py` coi dòng đánh số "1. CĐT: …" là tiêu đề; nhánh tiêu đề trong lõi không thay mã {CDT}/{DU_AN}. (3) Cùng kiểu: "4.2. Tên mục: a) …" thành tiêu đề quá dài, bị hạ thành đoạn thường.
+**Đã làm:** sửa lõi (không treo dòng; `fill()` cho mọi tiêu đề; `_la_dinh_nghia()` chặn thuật ngữ thành tiêu đề; bỏ chú thích ký ở tờ lót và phiếu kiểm tra); `build_snippets.py` thêm `chuan_hoa()`; áp lại `noi_dung_nang_cao.json` (4 dòng thuật ngữ, tách 4.2 và 4.3); chép lõi sang `_skills/`, đóng gói lại 2 file .skill 1.3.3; skill có thêm `docs/HOC_TAP.md`, `docs/GHI_CHU_BAN_GIAO.md`.
+**Kiểm thử:** tạo đề cương Nâng cao (25 tầng, 2 hầm) – tự kiểm 100/100, 0 mã {…} sót, gạch đầu dòng xuống dòng sát lề, mục thuật ngữ là gạch đầu dòng, 4.2/4.3 là tiêu đề + đoạn a), b).
+**Lưu bản cũ:** `_luu_tru/261208 ban cu v1.3.2/` (core, build_snippets.py, CHANGELOG, NHAT_KY, 2 file .skill cũ).
+**Chưa làm:** chưa chạy `dung-lai` vì không thấy 16 đề cương nguồn trong thư mục cha; đề xuất thêm tiêu chí "còn mã {…}" và "gạch đầu dòng treo dòng" vào app Kiểm tra (chờ anh duyệt). Cần khởi động lại 2 app để nạp lõi mới.
+
 ## 14/11/2026 – v1.3.2
 **Anh Vũ yêu cầu:** dòng "HÀ NỘI, THÁNG …" trên bìa và tờ lót phải nằm dưới cùng, không sát chỗ ký (lỗi ở cả skill và app).
 **Đã làm:** `core/generator.py` thêm `_ghim_cuoi_trang()` – đoạn địa điểm, tháng lập đặt trong khung đoạn neo lề dưới, căn giữa; skill kiểm tra soi thêm điểm này; `dong-bo` lên 1.3.2, đóng gói lại 2 file .skill.

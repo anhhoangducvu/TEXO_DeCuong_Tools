@@ -48,6 +48,25 @@ def find(doc,rx,mi=250):
     for i,b in enumerate(doc):
         if i>=mi and b['k']=='p' and r.search(b['t'].strip()): return i
     raise SystemExit("not found "+rx)
+def chuan_hoa(items):
+    """Sửa hai kiểu bóc nhầm (08/12/2026, v1.3.3):
+    1) Mục đánh số dạng thuật ngữ '1. CĐT: Là …' bị coi là tiêu đề → chuyển thành gạch đầu dòng, bỏ số.
+    2) Tiêu đề dính nội dung '4.2. Tên mục: a) …; b) …' → tách tiêu đề + từng đoạn a), b), c)."""
+    out=[]
+    for kind,val in items:
+        if kind!="h":
+            out.append([kind,val]); continue
+        t=re.sub(r"^(\d+(\.\d+)*\.?|[a-g]\.)\s*","",val).strip()
+        if re.match(r"^[^:]{1,15}:\s+\S.{3,}$",t) and not t.endswith(":"):
+            out.append(["b",t]); continue
+        m=re.match(r"^(.{5,150}?):\s+(a\)\s.+)$",val)
+        if m:
+            out.append(["h",m.group(1).strip()])
+            for p in re.split(r"(?<=[;.])\s+(?=[b-z]\)\s)",m.group(2)):
+                out.append(["p",p.strip()])
+            continue
+        out.append([kind,val])
+    return out
 out={}
 for k,(doc,s_rx,e_rx) in SN.items():
     s=find(doc,s_rx); e=find(doc,e_rx,s+1) if e_rx else len(doc)
@@ -83,7 +102,7 @@ for k,(doc,s_rx,e_rx) in SN.items():
                 if m.group(3).strip(): final.append(["p",m.group(3).strip()])
             else:
                 final.append(["p",p])
-    out[k]=final
+    out[k]=chuan_hoa(final)
     print(k, len(merged))
 # làm sạch lỗi chính tả, gõ phím, văn bản pháp lý cũ theo bộ quy tắc dùng chung core/data/sua_loi_noi_dung.json
 sys.path.insert(0, ROOT)

@@ -60,3 +60,7 @@ Lệnh (trong thư mục bộ công cụ): `python _build/cap_nhat.py quet | dun
 - Tên người xây dựng chỉ ghi kín đáo (dòng nhỏ cuối thanh bên app, cuối README); không chèn thêm vào phiếu, đề cương.
 
 _Người xây dựng: Hoàng Đức Vũ – Phòng Kỹ thuật._
+
+## Lưu ý
+- Đầu phiên đọc `docs/GHI_CHU_BAN_GIAO.md` và `docs/HOC_TAP.md`; cuối việc ghi bài học, trăn trở, đề xuất vào `docs/HOC_TAP.md` (có ngày, nguồn).
+- Gạch đầu dòng: dòng đầu lùi vào, các dòng sau về sát lề trái (không treo dòng); mọi chuỗi thư viện ra văn bản phải qua `fill()`; khối ký không ghi chú thích "(Ký, ghi rõ họ tên…)".

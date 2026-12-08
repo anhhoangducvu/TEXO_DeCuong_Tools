@@ -428,7 +428,7 @@ def signature_block(doc, content, date, signers, noi_nhan):
         lines = title_lines(title)
         cp(t.cell(1, k), lines[0], 11.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         cp(t.cell(2, k), lines[1] if len(lines) > 1 else "", 11.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
-        cp(t.cell(3, k), "(Ký, ghi rõ họ tên)", 10, i=True, c=C["grey"], align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
+        cp(t.cell(3, k), "", 10, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         cp(t.cell(4, k), "", 11, after=48)
         cp(t.cell(5, k), name or "", 12, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
     return t

@@ -34,6 +34,8 @@ Khi anh báo lỗi chính tả, gõ phím, văn bản cũ trong đề cương: x
 Khi anh nhờ cập nhật pháp lý, tiêu chuẩn, thêm đề cương mẫu: làm theo `references/CAP_NHAT.md` (lệnh `python _build/cap_nhat.py quet | dung-lai | dong-bo`), sau đó gửi lại hai file .skill mới.
 
 ## Lưu ý
+- Đầu phiên đọc `docs/GHI_CHU_BAN_GIAO.md` và `docs/HOC_TAP.md`; cuối việc ghi bài học, trăn trở, đề xuất vào `docs/HOC_TAP.md` (có ngày, nguồn).
+- Gạch đầu dòng: dòng đầu lùi vào, các dòng sau về sát lề trái (không treo dòng); mọi chuỗi thư viện ra văn bản phải qua `fill()`; khối ký không ghi chú thích "(Ký, ghi rõ họ tên…)".
 - Không ghi nhãn phương pháp tư duy, cách trình bày vào đề cương.
 - Đóng gói skill: luôn xuất `.skill`.
 

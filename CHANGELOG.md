@@ -1,5 +1,12 @@
 # Nhật ký phiên bản – Bộ công cụ Đề cương TVGS
 
+## 1.3.3 – 08/12/2026
+- Gạch đầu dòng ngoài bảng không còn treo dòng: dòng đầu lùi 0,63 cm, các dòng sau về sát lề trái (trước đây thụt theo chữ sau dấu "-", anh em phải sửa tay)
+- Mục "Giải thích và thuật ngữ" (CĐT, TEXO, NT, Ngày) không còn bị đánh số thành tiêu đề 8.1.7…; thay đủ {CDT}, {DU_AN} ở mọi tiêu đề
+- Phần nghiệm thu: tách tiêu đề 4.2, 4.3 bị dính nội dung a), b) thành tiêu đề + đoạn riêng
+- Bỏ chú thích "(Ký, ghi rõ họ tên, đóng dấu)" ở tờ lót phê duyệt và "(Ký, ghi rõ họ tên)" ở phiếu kiểm tra
+- `_build/build_snippets.py`: thêm `chuan_hoa()` – sửa tận gốc kiểu bóc nhầm thuật ngữ đánh số và tiêu đề dính nội dung khi dựng lại thư viện
+
 ## 1.3.2 – 14/11/2026
 - Bìa và tờ lót: dòng địa điểm, tháng lập ghim ở chân trang (khung đoạn neo lề dưới), không còn nằm sát khối chữ ký; skill kiểm tra soi thêm điểm này
 

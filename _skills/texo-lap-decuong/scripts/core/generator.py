@@ -220,14 +220,14 @@ class Doc:
         for j in range(i + 1, 4):
             self.n[j] = 0
         num = ".".join(str(x) for x in self.n[1:i + 1]) + "."
-        txt = f"{num} {title}"
+        txt = f"{num} {self.fill(title)}"
         self.d.add_paragraph(txt, style=f"Heading {lv}")
         self.heads.append((lv, txt))
 
     def sub(self, title):
         """Tiêu đề nhỏ không đánh số (in đậm nghiêng) – không vào mục lục."""
         p = self.p("", after=2, keep=True)
-        K.run(p, title, BODY, b=True, i=True, c="1F3864")
+        K.run(p, self.fill(title), BODY, b=True, i=True, c="1F3864")
         return p
 
     def p(self, text="", after=4, align=WD_ALIGN_PARAGRAPH.JUSTIFY, b=False, i=False, keep=False, size=BODY, indent=None):
@@ -245,8 +245,8 @@ class Doc:
         par = self.d.add_paragraph()
         pf = par.paragraph_format
         pf.space_before, pf.space_after, pf.line_spacing = Pt(0), Pt(3), 1.2
-        left = 0.63 + 0.6 * level
-        pf.left_indent, pf.first_line_indent = Cm(left), Cm(-0.45)
+        # Dòng đầu lùi vào, các dòng sau về sát lề trái (không treo dòng) – kiểu trình bày văn bản TEXO
+        pf.left_indent, pf.first_line_indent = Cm(0), Cm(0.63 + 0.6 * level)
         par.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
         K.run(par, (prefix if level == 0 else "+") + " ", BODY)
         K.run(par, self.fill(text), BODY)
@@ -295,7 +295,11 @@ class Doc:
                     widths[-1] += width - sum(widths)
                 self.table(widths, head, body, size=10.5, center_cols=(0,) if first == 700 else ())
             elif kind == "h":
-                t = re.sub(r"^(\d+(\.\d+)*\.?|[a-g]\.)\s*", "", val).strip()
+                t = self.fill(re.sub(r"^(\d+(\.\d+)*\.?|[a-g]\.)\s*", "", val).strip())
+                if t and _la_dinh_nghia(t):
+                    # "CĐT: Là …", "NT: …" là giải thích thuật ngữ, không phải tiêu đề → gạch đầu dòng, không đánh số
+                    self.b(t)
+                    continue
                 if t and t not in skip_heads:
                     if len(t) > 110:
                         self.p(t)
@@ -307,6 +311,12 @@ class Doc:
                 self.b(val)
             else:
                 self.p(val)
+
+
+def _la_dinh_nghia(t):
+    """Dòng dạng 'Thuật ngữ ngắn: nội dung giải thích' (thuật ngữ ≤ 15 ký tự, có nội dung sau dấu hai chấm)."""
+    m = re.match(r"^([^:]{1,15}):\s+(\S.{3,})$", t)
+    return bool(m) and not t.endswith(":")
 
 
 # =====================================================================  CÁC PHẦN CỦA ĐỀ CƯƠNG
@@ -348,7 +358,7 @@ def _cover(D, approval=False):
         K.cp(t.cell(0, 1), "ĐẠI DIỆN TƯ VẤN GIÁM SÁT", 12.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         K.cp(t.cell(1, 1), "CÔNG TY CỔ PHẦN TEXO TƯ VẤN VÀ ĐẦU TƯ", 11.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         for k in (0, 1):
-            K.cp(t.cell(2, k), "(Ký, ghi rõ họ tên, đóng dấu)", 11, i=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=70)
+            K.cp(t.cell(2, k), "", 11, align=WD_ALIGN_PARAGRAPH.CENTER, after=70)  # chừa chỗ ký, không ghi chú thích
         K.cp(t.cell(3, 1), f.get("nguoi_ky_tvgs", ""), 12.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER)
     else:
         D.p("", after=90)
