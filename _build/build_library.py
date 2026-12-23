@@ -120,6 +120,18 @@ REPL = [
     (r"(Nghị định|nghị định|NĐ) ?(số )?175/2024/N[ĐD]-CP", "Nghị định số 212/2026/NĐ-CP"),
     (r"tuân thủ điều 86 nghị định 175/2024", "tuân thủ quy định về điều kiện năng lực tại Nghị định số 212/2026/NĐ-CP"),
     (r"trình tự thi công semi top-down", "trình tự thi công tầng hầm"),
+    (r"TCVN 9398-2012", "TCVN 9398:2026"),
+    # 22/12/2026: cập nhật ký hiệu tiêu chuẩn đã thay thế (VSQI); chỉ đổi ký hiệu, giữ câu chữ
+    (r"TCVN\s*4085\s*[:\-]\s*2011", "TCVN 4085:2025"),
+    (r"TCVN\s*9398\s*:\s*2012(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 9398:2026"),
+    (r"TCVN\s*8819\s*:\s*2011(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 13567-1:2022"),
+    (r"TCVN\s*5730\s*:\s*2008(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 5730:2020"),
+    (r"TCVN\s*8652\s*:\s*2012(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 8652:2020"),
+    (r"TCVN\s*7027\s*:\s*2013(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 7027:2025"),
+    (r"TCVN\s*8491-1\s*:\s*2011(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 8491-1:2026"),
+    (r"TCVN\s*9393\s*:\s*2012(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 9393:2026"),
+    (r"TCVN\s*4091\s*:\s*1985(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCXDVN 371:2006"),
+    (r"TCVN\s*8789\s*:\s*2011(?!\s*/\s*(?:mục|Mục|bảng|Bảng))", "TCVN 12705-5:2019"),
 ]
 
 

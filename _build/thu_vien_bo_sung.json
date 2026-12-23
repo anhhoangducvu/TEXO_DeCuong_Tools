@@ -14,15 +14,15 @@
    "TT02 – VNM (10/2026)"
   ],
   "tieu_chuan_tham_chieu": [
-   "TCVN 9360:2012 – Quy trình kỹ thuật xác định độ lún công trình bằng phương pháp đo cao hình học",
-   "TCVN 9364:2012 – Nhà cao tầng – Kỹ thuật đo đạc phục vụ công tác thi công",
-   "TCVN 9398:2012 – Công tác trắc địa trong xây dựng công trình",
+   "TCVN 9360:2024 – Công trình dân dụng và công nghiệp – Xác định độ lún bằng phương pháp đo cao hình học",
+   "TCVN 9364:2024 – Nhà cao tầng – Công tác trắc địa phục vụ thi công",
+   "TCVN 9398:2026 – Công tác trắc địa trong xây dựng công trình",
    "Phương án kỹ thuật quan trắc lún, nghiêng, chuyển vị được Chủ đầu tư phê duyệt"
   ],
   "tieu_chuan": [
-   "TCVN 9360:2012",
-   "TCVN 9364:2012",
-   "TCVN 9398:2012"
+   "TCVN 9360:2024",
+   "TCVN 9364:2024",
+   "TCVN 9398:2026"
   ],
   "hang": [
    {
@@ -102,8 +102,8 @@
     "nhom": "GIÁM SÁT CÔNG TÁC QUAN TRẮC",
     "muc": "Quan trắc trong quá trình thi công",
     "tc": [
-     "TCVN 9360:2012",
-     "TCVN 9364:2012"
+     "TCVN 9360:2024",
+     "TCVN 9364:2024"
     ],
     "hs": [
      "Báo cáo kết quả quan trắc từng chu kỳ"

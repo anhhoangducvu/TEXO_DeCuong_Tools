@@ -150,17 +150,15 @@ def new_table(container, widths, rows=1):
         t = container.add_table(rows, len(widths), Twips(sum(widths)))
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     t.autofit = False
+    # autofit = False đã đặt bố cục cố định. Chỉ sửa bề rộng ngay tại thẻ có sẵn: thêm thẻ trùng hoặc sai thứ tự
+    # thì Word có thể bỏ qua và tự dồn cột
     tblpr = t._tbl.tblPr
-    lay = OxmlElement("w:tblLayout")
-    lay.set(qn("w:type"), "fixed")
-    tblpr.append(lay)
-    tw = OxmlElement("w:tblW")
+    tw = tblpr.find(qn("w:tblW"))
+    if tw is None:
+        tw = OxmlElement("w:tblW")
+        tblpr.insert(1 if tblpr.find(qn("w:tblStyle")) is not None else 0, tw)
     tw.set(qn("w:w"), str(sum(widths)))
     tw.set(qn("w:type"), "dxa")
-    old = tblpr.find(qn("w:tblW"))
-    if old is not None:
-        tblpr.remove(old)
-    tblpr.append(tw)
     for gc, w in zip(t._tbl.tblGrid.findall(qn("w:gridCol")), widths):
         gc.set(qn("w:w"), str(w))
     for r in t.rows:
@@ -195,6 +193,45 @@ def sev_cell(cell, level, size=9.5):
     run(p, icon + " ", size, emoji=True)
     run(p, level, size, b=True, c=fg)
     shade(cell, bg)
+
+
+def _rong_chu(t, size, dam=False):
+    """Bề rộng ước tính (twips) của một từ, phông Times New Roman."""
+    em = sum(.75 if ch.isupper() else .8 if ch in "mw" else .32 if ch in "ijltrf.,;:()/'|" else .52 for ch in t)
+    return em * size * 20 * (1.06 if dam else 1)
+
+
+def chia_cot(head, rows, tong=9071, size=9.5):
+    """Chia bề rộng cột theo nội dung: cột nào cũng đủ cho từ dài nhất (không gãy chữ thành hàng dọc),
+    cột nhiều chữ rộng hơn, cột STT hẹp. Quá nhiều cột thì giảm cỡ chữ. Trả (bề rộng, cỡ chữ)."""
+    n = len(head)
+    chu = lambda v: " ".join(map(str, v)) if isinstance(v, (list, tuple)) else str(v or "")
+    while True:
+        nho, w = [], []
+        for j in range(n):
+            than = [chu(r[j]) for r in rows if j < len(r)]
+            tu = [_rong_chu(x, size, True) for x in chu(head[j]).split()] + [_rong_chu(x, size) for t in than for x in t.split()]
+            stt = chu(head[j]).strip().upper() in ("STT", "TT", "#")
+            nho.append(max(tu + [0]) + 240)
+            dai = sum(map(len, than)) / max(1, sum(1 for t in than if t)) if any(than) else 0
+            w.append(0 if stt else 1 + min(dai / 12, 7))
+        du = tong - sum(nho)
+        if du >= 0 or size <= 8:
+            break
+        size -= .5
+    if du < 0:
+        rong = [round(x * tong / sum(nho)) for x in nho]
+    else:
+        thap, cao = 0.0, float(tong)          # các cột bằng nhau theo trọng số, cột nào cần rộng hơn thì giữ mức tối thiểu của nó
+        for _ in range(40):
+            g = (thap + cao) / 2
+            if sum(max(a, g * b) for a, b in zip(nho, w)) > tong:
+                cao = g
+            else:
+                thap = g
+        rong = [round(max(a, thap * b)) for a, b in zip(nho, w)]
+    rong[-1] += tong - sum(rong)
+    return rong, size
 
 
 def data_table(container, widths, head, rows, size=10, sev_col=None, center_cols=(), zebra=True):

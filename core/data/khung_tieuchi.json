@@ -731,5 +731,78 @@
     "phi[eế]u ki[eể]m tra"
    ]
   }
- ]
+ ],
+ "khao_sat": {
+  "ghi_chu": "Đề cương giám sát khảo sát phục vụ thiết kế: bỏ tiêu chí chỉ có ở thi công, đổi tên và mẫu dò của tiêu chí còn lại. Nhận diện từ tên gói thầu, bìa.",
+  "nhan_dien": [
+   "giam sat (cong tac )?khao sat",
+   "giam sat (cong tac )?khoan khao sat"
+  ],
+  "bo": [
+   "CL04",
+   "CL05",
+   "CL07",
+   "CL09",
+   "CL12",
+   "CL19",
+   "CL21",
+   "KL03"
+  ],
+  "doi": {
+   "CL01": {
+    "ten": "Kiểm tra công tác chuẩn bị khảo sát",
+    "pat": [
+     "chuan bi khao sat"
+    ]
+   },
+   "CL06": {
+    "ten": "Kiểm tra phương án kỹ thuật khảo sát",
+    "pat": [
+     "phuong an (ky thuat )?khao sat"
+    ]
+   },
+   "CL08": {
+    "ten": "Giám sát thường xuyên, nhật ký khảo sát"
+   },
+   "CL10": {
+    "ten": "Nghiệm thu công việc khảo sát tại hiện trường"
+   },
+   "CL11": {
+    "ten": "Nghiệm thu giai đoạn, nghiệm thu kết quả khảo sát",
+    "pat": [
+     "nghiem thu (bo phan|giai doan)",
+     "nghiem thu (ket qua|bao cao)"
+    ]
+   },
+   "CL13": {
+    "ten": "Hồ sơ nghiệm thu, hồ sơ quản lý chất lượng khảo sát"
+   },
+   "CL14": {
+    "ten": "Phát hiện sai sót, bất hợp lý của nhiệm vụ, phương án khảo sát",
+    "pat": [
+     "(sai sot|bat hop ly).{0,40}(nhiem vu|phuong an|thiet ke)"
+    ]
+   },
+   "CL15": {
+    "ten": "Kiểm tra lại, khảo sát bổ sung khi nghi ngờ số liệu",
+    "pat": [
+     "nghi ngo",
+     "khao sat bo sung",
+     "do kiem tra"
+    ]
+   },
+   "KL02": {
+    "ten": "Khối lượng phát sinh so với nhiệm vụ khảo sát"
+   },
+   "CS02": {
+    "ten": "Hợp đồng TVGS, nhiệm vụ, phương án khảo sát, hợp đồng khảo sát – căn cứ của gói thầu"
+   },
+   "TC02": {
+    "ten": "Quy mô dự án, phạm vi khảo sát"
+   },
+   "TD01": {
+    "ten": "Giám sát tiến độ khảo sát"
+   }
+  }
+ }
 }

@@ -1,0 +1,2668 @@
+{
+ "phien_ban": "1.0.0",
+ "ngay": "2026-12-21",
+ "chung": {
+  "thoi_han": {
+   "H_DU": "01 ngày làm việc",
+   "H_RFI": "05 ngày làm việc",
+   "H_BV": "05 ngày làm việc",
+   "H_CDT": "Theo hợp đồng",
+   "H_BU": "03 ngày làm việc",
+   "H_NCR": "03 ngày làm việc",
+   "H_NGHIEMTHU": "03 ngày",
+   "KY_TT": "Theo kỳ của hợp đồng",
+   "H_TT_GS": "05 ngày làm việc",
+   "H_TT_QL": "05 ngày làm việc",
+   "H_TDOI": "07 ngày làm việc",
+   "H_HOP": "24 giờ",
+   "H_QT": "15 ngày làm việc",
+   "T_HOANTHIEN": "03 tháng",
+   "NG1": "5%",
+   "NG2": "03 ngày",
+   "NG_CP": "3%"
+  },
+  "viet_tat": [
+   [
+    "CĐT",
+    "Chủ đầu tư"
+   ],
+   [
+    "QLDA",
+    "Quản lý dự án"
+   ],
+   [
+    "TVGS",
+    "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị"
+   ],
+   [
+    "Thiết kế",
+    "Đơn vị tư vấn thiết kế"
+   ],
+   [
+    "PCCC",
+    "Phòng cháy, chữa cháy"
+   ],
+   [
+    "Việc găng",
+    "Công việc mà chậm một ngày thì ngày hoàn thành dự án chậm một ngày"
+   ],
+   [
+    "Đường găng",
+    "Chuỗi các việc găng nối tiếp nhau"
+   ],
+   [
+    "Phiếu không phù hợp",
+    "Phiếu ghi công việc, vật liệu không đạt yêu cầu và kết quả sửa"
+   ],
+   [
+    "Bản vẽ triển khai",
+    "Bản vẽ chi tiết nhà thầu lập để thi công, dựa trên thiết kế được duyệt"
+   ]
+  ],
+  "khong_pham_vi": [
+   [
+    "Chuẩn bị dự án",
+    "Xin chủ trương đầu tư, lập và trình duyệt dự án, thiết kế cơ sở, giải phóng mặt bằng. Chủ đầu tư đã hoàn thành trước khi TEXO tham gia."
+   ],
+   [
+    "Thiết kế, thẩm tra",
+    "TEXO góp ý và điều phối, không lập, không thẩm tra, không phê duyệt thiết kế."
+   ],
+   [
+    "Lựa chọn nhà thầu",
+    "Không thuộc phạm vi, trừ khi Chủ đầu tư giao bổ sung bằng văn bản và thống nhất chi phí."
+   ],
+   [
+    "Trách nhiệm của nhà thầu",
+    "Việc kiểm tra, xác nhận của TEXO không thay thế và không làm giảm trách nhiệm của nhà thầu, thiết kế, nhà cung cấp."
+   ],
+   [
+    "Vận hành công trình",
+    "Đào tạo, hướng dẫn vận hành do nhà thầu và nhà cung cấp thực hiện. TEXO điều phối."
+   ]
+  ],
+  "muc_tieu": [
+   [
+    "Tiến độ",
+    "Hoàn thành theo mốc hợp đồng, cảnh báo trước khi mốc bị ảnh hưởng"
+   ],
+   [
+    "Chất lượng",
+    "Đúng thiết kế được duyệt, quy chuẩn, tiêu chuẩn áp dụng"
+   ],
+   [
+    "Chi phí",
+    "Trong mức được duyệt, mọi phát sinh có quyết định của Chủ đầu tư"
+   ],
+   [
+    "An toàn, môi trường",
+    "Các nhà thầu thực hiện đúng kế hoạch an toàn chung"
+   ],
+   [
+    "Hồ sơ, pháp lý",
+    "Đủ hồ sơ để thanh toán, nghiệm thu, đưa vào sử dụng và quyết toán"
+   ]
+  ],
+  "nguyen_tac": [
+   [
+    "Một đầu mối",
+    "Nhà thầu, tư vấn gửi hồ sơ và kiến nghị qua TEXO. TEXO tổng hợp, trình Chủ đầu tư. Chủ đầu tư chỉ đạo trực tiếp thì gửi TEXO để cập nhật."
+   ],
+   [
+    "Rõ người quyết định",
+    "Mỗi việc chỉ có một bên quyết định, theo bảng thẩm quyền quyết định."
+   ],
+   [
+    "Làm việc bằng văn bản",
+    "Việc ảnh hưởng đến chi phí, thời hạn, thiết kế, chất lượng, an toàn phải có văn bản hoặc biên bản."
+   ],
+   [
+    "Theo dõi đến khi hoàn thành",
+    "Việc chuyển văn bản không được coi là đã giải quyết xong. Mỗi vướng mắc có người phụ trách, hạn và ngày đóng."
+   ],
+   [
+    "Cảnh báo sớm",
+    "Khi phát hiện nguy cơ, báo cáo ngay, không chờ kỳ báo cáo."
+   ],
+   [
+    "Kiểm tra độc lập",
+    "Người lập hồ sơ không tự kiểm tra hồ sơ của mình. TVGS và QLDA giữ ý kiến riêng, kể cả khi cùng thuộc TEXO."
+   ]
+  ],
+  "vuong_mac": [
+   [
+    "1",
+    "Không ảnh hưởng chi phí, thời hạn, thiết kế",
+    "TVGS hoặc chuyên gia QLDA xử lý tại chỗ, ghi sổ",
+    "Trong 02 ngày"
+   ],
+   [
+    "2",
+    "Ảnh hưởng một phần việc hoặc một nhà thầu",
+    "Giám đốc QLDA chủ trì họp xử lý, báo Chủ đầu tư trong báo cáo tuần",
+    "Trong 01 tuần"
+   ],
+   [
+    "3",
+    "Ảnh hưởng thiết kế, chi phí, mốc hợp đồng",
+    "TEXO trình báo cáo gồm nguyên nhân, các phương án, chi phí, thời gian và kiến nghị. Chủ đầu tư quyết định",
+    "Trình trong 03 ngày làm việc"
+   ],
+   [
+    "4",
+    "Tai nạn, sự cố, nguy cơ pháp lý, dừng thi công",
+    "Báo ngay bằng điện thoại, văn bản trong ngày. Họp khẩn với lãnh đạo hai bên",
+    "Ngay"
+   ]
+  ],
+  "tham_quyen": [
+   [
+    "Điều hành họp giao ban, yêu cầu nhà thầu nộp hồ sơ, sửa sai, lập kế hoạch bù tiến độ",
+    "T",
+    "T",
+    "T"
+   ],
+   [
+    "Yêu cầu dừng phần việc mất an toàn hoặc sai thiết kế",
+    "TB",
+    "TB",
+    "TB"
+   ],
+   [
+    "Duyệt kế hoạch tuần, tháng của nhà thầu",
+    "D",
+    "T",
+    "T"
+   ],
+   [
+    "Duyệt biện pháp thi công, bản vẽ triển khai không làm đổi thiết kế, chi phí",
+    "D",
+    "D",
+    "U"
+   ],
+   [
+    "Duyệt mẫu vật liệu, thiết bị",
+    "D",
+    "D",
+    "D"
+   ],
+   [
+    "Duyệt tiến độ tổng thể, gia hạn hợp đồng",
+    "D",
+    "D",
+    "D"
+   ],
+   [
+    "Quyết định phát sinh chi phí",
+    "D",
+    "D",
+    "H"
+   ],
+   [
+    "Xác nhận giá trị thanh toán",
+    "X",
+    "X",
+    "X"
+   ],
+   [
+    "Phê duyệt thiết kế, thay đổi thiết kế",
+    "K",
+    "K",
+    "K"
+   ],
+   [
+    "Ký hợp đồng, phụ lục, quyết định phạt, chấm dứt hợp đồng",
+    "D",
+    "D",
+    "D"
+   ],
+   [
+    "Tổ chức nghiệm thu hoàn thành, đưa vào sử dụng",
+    "G",
+    "G",
+    "G"
+   ]
+  ],
+  "tq_nghia": {
+   "T": "TEXO quyết định",
+   "TB": "TEXO quyết định, báo Chủ đầu tư ngay",
+   "D": "TEXO đề xuất, Chủ đầu tư quyết định",
+   "U": "TEXO duyệt theo văn bản ủy quyền",
+   "H": "TEXO quyết định trong hạn mức được ủy quyền. Vượt hạn mức thì Chủ đầu tư quyết định",
+   "X": "TEXO kiểm tra, xác nhận. Chủ đầu tư duyệt chi",
+   "K": "Chủ đầu tư quyết định, không ủy quyền",
+   "G": "Chủ đầu tư tổ chức, TEXO giúp chuẩn bị"
+  },
+  "phan_cong": [
+   [
+    "Tiến độ tổng thể",
+    "Duyệt",
+    "Lập, cập nhật",
+    "Góp ý",
+    "Góp ý",
+    "Cung cấp số liệu",
+    "TIENDO"
+   ],
+   [
+    "Tiến độ nhà thầu",
+    "Duyệt",
+    "Đối chiếu tiến độ tổng thể",
+    "Kiểm tra khả năng thi công",
+    "",
+    "Lập, thực hiện",
+    "TIENDO"
+   ],
+   [
+    "Thiết kế, thay đổi thiết kế",
+    "Duyệt",
+    "Điều phối, đánh giá chi phí, thời gian",
+    "Phát hiện sai sót",
+    "Lập, sửa",
+    "Đề nghị làm rõ",
+    "THIETKE"
+   ],
+   [
+    "Bản vẽ triển khai",
+    "Chấp thuận",
+    "Kiểm tra phối hợp",
+    "Kiểm tra theo thiết kế",
+    "Ý kiến khi có thay đổi",
+    "Lập",
+    "THIETKE"
+   ],
+   [
+    "Biện pháp thi công",
+    "Chấp thuận",
+    "Xem ảnh hưởng tiến độ, chi phí",
+    "Kiểm tra",
+    "Ý kiến khi ảnh hưởng kết cấu",
+    "Lập, thực hiện",
+    "CHATLUONG"
+   ],
+   [
+    "Vật liệu, thiết bị",
+    "Duyệt mẫu",
+    "Theo dõi cung ứng",
+    "Kiểm tra, nghiệm thu",
+    "Ý kiến khi được hỏi",
+    "Trình mẫu, cung cấp",
+    "CHATLUONG"
+   ],
+   [
+    "Nghiệm thu công việc",
+    "",
+    "Kiểm tra xác suất",
+    "Kiểm tra, ký",
+    "",
+    "Nghiệm thu nội bộ, đề nghị",
+    "CHATLUONG"
+   ],
+   [
+    "Công việc không phù hợp",
+    "Được báo cáo",
+    "Theo dõi, tổng hợp",
+    "Lập, đóng phiếu",
+    "Ý kiến khi cần",
+    "Sửa chữa",
+    "CHATLUONG"
+   ],
+   [
+    "Khối lượng, thanh toán",
+    "Duyệt chi",
+    "Kiểm tra giá trị",
+    "Xác nhận khối lượng",
+    "",
+    "Lập hồ sơ",
+    "THANHTOAN"
+   ],
+   [
+    "Thay đổi, phát sinh",
+    "Quyết định",
+    "Đánh giá, trình",
+    "Xác nhận hiện trạng",
+    "Ý kiến kỹ thuật",
+    "Đề nghị, thực hiện",
+    "THAYDOI"
+   ],
+   [
+    "Hợp đồng nhà thầu",
+    "Ký, quyết định phạt",
+    "Theo dõi, đề xuất",
+    "Cung cấp số liệu",
+    "",
+    "Thực hiện",
+    "HOPDONG"
+   ],
+   [
+    "Chi phí dự án",
+    "Duyệt",
+    "Theo dõi, dự báo",
+    "Cung cấp khối lượng",
+    "",
+    "",
+    "CHIPHI"
+   ],
+   [
+    "An toàn, môi trường, PCCC",
+    "Chỉ đạo chung",
+    "Lập kế hoạch chung",
+    "Kiểm tra hằng ngày",
+    "",
+    "Chịu trách nhiệm, thực hiện",
+    "ANTOAN"
+   ],
+   [
+    "Báo cáo dự án",
+    "Nhận, chỉ đạo",
+    "Tổng hợp, gửi",
+    "Báo cáo phần giám sát",
+    "",
+    "Báo cáo phần mình",
+    "BAOCAO"
+   ],
+   [
+    "Nghiệm thu hoàn thành",
+    "Tổ chức, ký",
+    "Chuẩn bị, tập hợp hồ sơ",
+    "Kiểm tra, ký",
+    "Tham gia, ký",
+    "Lập hồ sơ, ký",
+    "BANGIAO"
+   ],
+   [
+    "Quyết toán",
+    "Phê duyệt",
+    "Kiểm tra, lập hồ sơ theo phạm vi",
+    "Xác nhận khối lượng",
+    "",
+    "Lập",
+    "QUYETTOAN"
+   ]
+  ],
+  "bao_cao": [
+   [
+    "Báo cáo ngày",
+    "Trước 17h00 hoặc 8h00 hôm sau",
+    "Nhân lực, máy, việc làm, sự cố, thời tiết"
+   ],
+   [
+    "Báo cáo tuần",
+    "Theo hợp đồng",
+    "Tiến độ, chất lượng, an toàn, vướng mắc, kế hoạch tuần tới"
+   ],
+   [
+    "Báo cáo tháng",
+    "Theo hợp đồng",
+    "Tổng hợp đủ tiến độ, chất lượng, hợp đồng, chi phí, an toàn, hồ sơ, rủi ro"
+   ],
+   [
+    "Báo cáo đột xuất",
+    "Ngay khi có sự việc hoặc khi CĐT yêu cầu",
+    "Sự việc, ảnh hưởng, phương án, kiến nghị"
+   ],
+   [
+    "Báo cáo kết thúc",
+    "Khi hoàn thành dịch vụ",
+    "Kết quả thực hiện, tồn tại, danh mục hồ sơ bàn giao"
+   ]
+  ],
+  "giai_doan": [
+   [
+    "Khởi động",
+    "Tháng đầu",
+    "Tiếp nhận hồ sơ, thông báo bộ máy, rà soát đầu vào, tiến độ tổng thể, quy trình, biểu mẫu"
+   ],
+   [
+    "Thi công",
+    "Theo tiến độ",
+    "Điều phối nhà thầu, thiết kế, tiến độ, chất lượng, chi phí, thanh toán, an toàn"
+   ],
+   [
+    "Hoàn thiện, chạy thử",
+    "Theo tiến độ",
+    "Kế hoạch bàn giao, chạy thử, sửa tồn tại, thủ tục đưa vào sử dụng"
+   ],
+   [
+    "Quyết toán",
+    "Sau nghiệm thu",
+    "Hồ sơ hoàn thành, quyết toán hợp đồng, báo cáo kết thúc"
+   ]
+  ],
+  "can_cu": [
+   "135/2025/QH15",
+   "217/2026",
+   "207/2026",
+   "206/2026",
+   "210/2026",
+   "212/2026",
+   "32/2026/TT-BXD",
+   "84/2015/QH13",
+   "QCVN 18:2021",
+   "55/2024/QH15",
+   "105/2025",
+   "347/2026",
+   "72/2020/QH14"
+  ],
+  "rui_ro": [
+   [
+    "Thiết kế phát hành chậm hoặc không khớp giữa các bộ môn",
+    "Cao",
+    "Lớn",
+    "Kế hoạch phát hành bản vẽ, họp thiết kế hằng tuần",
+    "THIETKE"
+   ],
+   [
+    "Nhà thầu thiếu nhân lực, thiếu vốn",
+    "Vừa",
+    "Lớn",
+    "Đếm nhân lực hằng ngày, theo dõi thanh toán, cảnh báo sớm",
+    "TIENDO"
+   ],
+   [
+    "Thiết bị đặt hàng chậm",
+    "Vừa",
+    "Lớn",
+    "Bảng theo dõi đặt hàng, chốt ngày trình mẫu",
+    "TIENDO"
+   ],
+   [
+    "Phát sinh chi phí không được duyệt trước",
+    "Cao",
+    "Vừa",
+    "Áp dụng trình tự thay đổi, ghi ngay phát sinh đang chờ",
+    "THAYDOI"
+   ],
+   [
+    "Bảo lãnh hết hạn",
+    "Vừa",
+    "Lớn",
+    "Bảng theo dõi, nhắc trước 30 ngày",
+    "HOPDONG"
+   ],
+   [
+    "Hố đào, công trình lân cận bị ảnh hưởng",
+    "Vừa",
+    "Lớn",
+    "Khảo sát hiện trạng, quan trắc, ngưỡng dừng thi công theo thiết kế",
+    "ham"
+   ],
+   [
+    "Chậm thủ tục nghiệm thu, đưa vào sử dụng",
+    "Cao",
+    "Lớn",
+    "Lập danh mục thủ tục sớm, giao người theo dõi từng mục",
+    "BANGIAO"
+   ],
+   [
+    "Hồ sơ hoàn thành thiếu, chậm tập hợp",
+    "Cao",
+    "Vừa",
+    "Kiểm tra hằng tháng, gắn với thanh toán",
+    "HOSO"
+   ],
+   [
+    "Tai nạn lao động khi nhiều nhà thầu làm chung",
+    "Vừa",
+    "Lớn",
+    "Kế hoạch an toàn chung, kiểm tra liên nhà thầu",
+    "ANTOAN"
+   ],
+   [
+    "Chi phí nhà ở xã hội không tách được khi quyết toán",
+    "Vừa",
+    "Lớn",
+    "Tách khối lượng từ kỳ thanh toán đầu",
+    "noxh"
+   ]
+  ]
+ },
+ "nhom": [
+  {
+   "ma": "KHOIDONG",
+   "ten": "Khởi động và rà soát đầu vào",
+   "mac_dinh": 1,
+   "muc_tieu": "Trước khi điều hành, TEXO xác định hiện trạng dự án: hồ sơ đã có, hợp đồng đã ký, nội dung chưa giải quyết. Công việc này thực hiện trong tháng đầu tiên.",
+   "viec": [
+    {
+     "v": "Thông báo bộ máy, nhiệm vụ, quyền hạn của người đại diện và các thành viên QLDA cho Chủ đầu tư và các nhà thầu",
+     "sp": "Văn bản thông báo kèm quyết định thành lập",
+     "khi": "Ngay khi được huy động",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Tiếp nhận hồ sơ pháp lý, thiết kế, hợp đồng, tiến độ từ Chủ đầu tư",
+     "sp": "Biên bản giao nhận kèm danh mục hồ sơ",
+     "khi": "Tuần 1–2",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    },
+    {
+     "v": "Rà soát hồ sơ đầu vào, lập danh sách thiếu và mâu thuẫn",
+     "sp": "Báo cáo rà soát đầu vào",
+     "khi": "Trong tháng đầu",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Lập danh mục gói thầu: đã ký, đang đàm phán, chưa chọn",
+     "sp": "Bảng theo dõi gói thầu",
+     "khi": "Trong tháng đầu",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra điều kiện khởi công",
+     "sp": "Bảng kiểm tra điều kiện khởi công",
+     "khi": "Trước khởi công",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Họp khởi động, thống nhất cách làm việc và biểu mẫu",
+     "sp": "Biên bản họp khởi động; bộ biểu mẫu được Chủ đầu tư đồng ý",
+     "khi": "Trong tháng đầu",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Hồ sơ cần tiếp nhận",
+     "b": [
+      "Pháp lý: quyết định phê duyệt dự án, giấy tờ đất, giấy phép xây dựng hoặc văn bản được miễn, hồ sơ môi trường, thẩm định thiết kế về PCCC, thỏa thuận đấu nối điện, nước, thoát nước, giao thông.",
+      "Thiết kế: bản vẽ thi công được duyệt, chỉ dẫn kỹ thuật, thuyết minh, báo cáo khảo sát, báo cáo thẩm tra, danh mục tiêu chuẩn áp dụng.",
+      "Hợp đồng: hợp đồng và phụ lục đã ký với nhà thầu, tư vấn; bảo lãnh, bảo hiểm; biên bản đàm phán còn hiệu lực.",
+      "Kế hoạch: tổng mức đầu tư, dự toán, kế hoạch lựa chọn nhà thầu, tiến độ tổng thể Chủ đầu tư đã chốt."
+     ]
+    },
+    {
+     "h": "Cách rà soát",
+     "b": [
+      "Đối chiếu tên dự án, địa điểm, quy mô giữa quyết định phê duyệt, giấy phép và thiết kế. Có sai khác thì ghi rõ và hỏi Chủ đầu tư bằng văn bản.",
+      "Đối chiếu phạm vi giữa các hợp đồng để tìm việc bị bỏ sót hoặc giao trùng cho hai nhà thầu.",
+      "Lập bảng mốc thời hạn từ hợp đồng: bàn giao mặt bằng, nộp hồ sơ, thanh toán, hết hạn bảo lãnh.",
+      "Hồ sơ thiếu thì ghi rõ ai bổ sung, hạn nào, ảnh hưởng đến việc gì. TEXO theo dõi đến khi đủ."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Chưa đủ điều kiện khởi công theo pháp luật về xây dựng thì TEXO kiến nghị bằng văn bản, không cho triển khai phần việc liên quan.",
+    "Bản vẽ chưa được Chủ đầu tư phê duyệt thì không phát hành ra công trường."
+   ],
+   "bieu_mau": [
+    "BM01",
+    "BM02"
+   ]
+  },
+  {
+   "ma": "THIETKE",
+   "ten": "Quản lý thiết kế trong giai đoạn thi công",
+   "mac_dinh": 1,
+   "muc_tieu": "Bảo đảm nhà thầu luôn có bản vẽ đúng, đủ, kịp lúc và mọi thay đổi thiết kế đều được Chủ đầu tư quyết định trước khi thi công.",
+   "viec": [
+    {
+     "v": "Lập và theo dõi kế hoạch phát hành bản vẽ theo tiến độ thi công",
+     "sp": "Kế hoạch phát hành bản vẽ",
+     "khi": "Tháng đầu, cập nhật hằng tháng",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra sự khớp nhau giữa kiến trúc, kết cấu, cơ điện, PCCC",
+     "sp": "Danh mục điểm không khớp và kết quả xử lý",
+     "khi": "Trước khi thi công từng phần",
+     "ai": "Chuyên gia xây dựng, Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Tiếp nhận, chuyển và theo dõi phiếu yêu cầu làm rõ thiết kế",
+     "sp": "Sổ theo dõi làm rõ thiết kế",
+     "khi": "Hằng ngày",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    },
+    {
+     "v": "Điều phối việc trình, kiểm tra và duyệt bản vẽ triển khai thi công",
+     "sp": "Danh mục bản vẽ triển khai và tình trạng duyệt",
+     "khi": "Theo tiến độ",
+     "ai": "Chuyên gia xây dựng, Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Đánh giá đề nghị thay đổi thiết kế về kỹ thuật, tiến độ, chi phí",
+     "sp": "Phiếu đánh giá thay đổi",
+     "khi": "Khi phát sinh",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Theo dõi việc giám sát tác giả của tư vấn thiết kế",
+     "sp": "Biên bản, nhật ký giám sát tác giả",
+     "khi": "Theo hợp đồng thiết kế",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Quản lý mô hình thông tin công trình (BIM) khi dự án có áp dụng",
+     "sp": "Biên bản phối hợp mô hình",
+     "khi": "Theo kế hoạch BIM",
+     "ai": "Chuyên gia cơ điện",
+     "nc": 1
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Kế hoạch phát hành bản vẽ",
+     "b": [
+      "Lấy ngày bắt đầu thi công từng phần việc, trừ thời gian đặt hàng, thời gian lập và duyệt bản vẽ triển khai để ra ngày chậm nhất phải có bản vẽ.",
+      "Bản vẽ có nguy cơ trễ được đưa vào họp tuần với tư vấn thiết kế, không chờ đến khi công trường phải dừng."
+     ]
+    },
+    {
+     "h": "Kiểm soát bản vẽ đang dùng",
+     "b": [
+      "Mỗi bản vẽ có số hiệu, lần phát hành, ngày phát hành. Danh mục bản vẽ hiện hành cập nhật trong ngày khi có bản mới.",
+      "Bản cũ được đóng dấu “Hết hiệu lực” và rút khỏi nơi làm việc. TVGS kiểm tra đột xuất bản vẽ nhà thầu đang dùng."
+     ]
+    },
+    {
+     "h": "Thẩm quyền",
+     "b": [
+      "Chủ đầu tư phê duyệt thiết kế và thay đổi thiết kế. Theo khoản 3 Điều 42 Nghị định số 217/2026/NĐ-CP, khi thuê tư vấn quản lý dự án, Chủ đầu tư không ủy quyền cho tư vấn phê duyệt thiết kế.",
+      "Tư vấn thiết kế chịu trách nhiệm về giải pháp thiết kế. TEXO góp ý và đánh giá ảnh hưởng, không sửa thay thiết kế."
+     ]
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự làm rõ thiết kế",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Gửi phiếu yêu cầu làm rõ",
+       "cach": "Nêu vị trí, số bản vẽ, nội dung chưa rõ, phương án đề xuất, ngày cần trả lời.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Kiểm tra tại hiện trường",
+       "cach": "Xác nhận vướng mắc có thật và phiếu đủ thông tin. Chưa đủ thì trả lại.",
+       "han": "{H_DU}",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Ghi sổ, chuyển thiết kế",
+       "cach": "Chuyển đúng đơn vị thiết kế, ghi hạn trả lời, báo ngay nếu ảnh hưởng tiến độ.",
+       "han": "{H_DU}",
+       "tra": null
+      },
+      {
+       "ai": "Thiết kế",
+       "viec": "Trả lời, ký xác nhận",
+       "cach": "Trả lời rõ, kèm bản vẽ hoặc phác thảo có số hiệu.",
+       "han": "{H_RFI}",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Xem có tăng chi phí, thời gian",
+       "cach": "Có ảnh hưởng thì chuyển sang trình tự xử lý thay đổi, chưa cho làm.",
+       "han": "{H_DU}",
+       "tra": null
+      },
+      {
+       "ai": "Nhà thầu",
+       "viec": "Thực hiện theo trả lời",
+       "cach": "TVGS kiểm tra việc thực hiện. QLDA đóng phiếu trong sổ.",
+       "han": "",
+       "tra": null
+      }
+     ]
+    },
+    {
+     "ten": "Trình tự duyệt bản vẽ triển khai thi công",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Lập, trình bản vẽ",
+       "cach": "Nộp theo kế hoạch trình duyệt, kèm bảng phối hợp giữa các bộ môn.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Kiểm tra theo thiết kế",
+       "cach": "Đối chiếu bản vẽ thi công, chỉ dẫn kỹ thuật, kích thước hiện trường.",
+       "han": "{H_BV}",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Kiểm tra phối hợp, tiến độ",
+       "cach": "Xem chỗ tiếp giáp với gói thầu khác, có thay đổi thiết kế hoặc chi phí không.",
+       "han": "{H_BV}",
+       "tra": 1
+      },
+      {
+       "ai": "Thiết kế",
+       "viec": "Cho ý kiến khi có thay đổi",
+       "cach": "Chỉ thực hiện khi bản vẽ triển khai khác thiết kế hoặc bổ sung chi tiết chịu lực.",
+       "han": "{H_RFI}",
+       "tra": null
+      },
+      {
+       "ai": "CĐT",
+       "viec": "Chấp thuận",
+       "cach": "Chấp thuận theo thẩm quyền hoặc theo văn bản ủy quyền.",
+       "han": "{H_CDT}",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Phát hành bản được duyệt",
+       "cach": "Đóng dấu, gửi các bên, cập nhật danh mục bản vẽ hiện hành.",
+       "han": "{H_DU}",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "Phiếu làm rõ thiết kế quá hạn trả lời được nêu tên trong báo cáo tuần.",
+    "Không thi công theo ý kiến miệng của thiết kế."
+   ],
+   "bieu_mau": [
+    "BM06"
+   ]
+  },
+  {
+   "ma": "LUACHON",
+   "ten": "Giúp lựa chọn nhà thầu và ký hợp đồng các gói còn lại",
+   "mac_dinh": 0,
+   "muc_tieu": "Áp dụng khi hợp đồng giao TEXO giúp Chủ đầu tư chọn nhà thầu cho các gói chưa ký.",
+   "viec": [
+    {
+     "v": "Rà soát cách chia gói thầu, ranh giới công việc và thời điểm cần có nhà thầu",
+     "sp": "Kế hoạch các gói còn lại",
+     "khi": "Tháng đầu",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Lập hoặc góp ý hồ sơ mời thầu, yêu cầu kỹ thuật, bảng khối lượng mời thầu",
+     "sp": "Hồ sơ hoặc văn bản góp ý",
+     "khi": "Theo kế hoạch",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Phân tích hồ sơ dự thầu, lập bảng so sánh kỹ thuật và giá",
+     "sp": "Báo cáo phân tích",
+     "khi": "Theo kế hoạch",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Tham gia làm rõ, đàm phán hợp đồng",
+     "sp": "Biên bản làm rõ, đàm phán",
+     "khi": "Theo kế hoạch",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Rà soát dự thảo hợp đồng trước khi Chủ đầu tư ký",
+     "sp": "Văn bản góp ý hợp đồng",
+     "khi": "Trước khi ký",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Yêu cầu khi thực hiện",
+     "b": [
+      "TEXO phân tích và kiến nghị, Chủ đầu tư quyết định nhà thầu trúng thầu và ký hợp đồng.",
+      "Dự án dùng vốn thuộc phạm vi Luật Đấu thầu thì theo đúng trình tự của luật. Dự án vốn tư nhân thì theo quy chế của Chủ đầu tư.",
+      "Bảng so sánh giá phải đưa các hồ sơ về cùng phạm vi công việc, ghi rõ phần thiếu, phần chào khác.",
+      "Người tham gia đánh giá không được có quan hệ lợi ích với nhà thầu dự thầu và phải giữ bí mật hồ sơ."
+     ]
+    },
+    {
+     "h": "Điểm cần chốt trong hợp đồng nhà thầu",
+     "b": [
+      "Phạm vi, ranh giới với gói thầu bên cạnh, ai làm phần tiếp giáp.",
+      "Mốc tiến độ bị phạt, mức phạt, căn cứ gia hạn.",
+      "Hình thức giá, cách tính phát sinh, điều kiện và hồ sơ thanh toán.",
+      "Bảo lãnh, bảo hiểm, thời hạn hiệu lực. Nghĩa vụ nộp hồ sơ hoàn thành và quyết toán."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Không cho nhà thầu vào thi công khi chưa có hợp đồng hoặc văn bản giao việc hợp lệ của Chủ đầu tư."
+   ],
+   "bieu_mau": []
+  },
+  {
+   "ma": "TIENDO",
+   "ten": "Quản lý tiến độ",
+   "mac_dinh": 1,
+   "muc_tieu": "Phát hiện sớm công việc có nguy cơ chậm, xác định nguyên nhân, trách nhiệm và có biện pháp trước khi ảnh hưởng ngày hoàn thành.",
+   "viec": [
+    {
+     "v": "Lập, cập nhật tiến độ tổng thể gồm thiết kế, mua sắm, thi công, chạy thử, thủ tục",
+     "sp": "Tiến độ tổng thể",
+     "khi": "Tháng đầu, cập nhật hằng tháng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra, trình duyệt tiến độ của từng nhà thầu",
+     "sp": "Tiến độ nhà thầu được duyệt",
+     "khi": "Trước khi thi công",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Lập kế hoạch 4 tuần tới và kiểm tra điều kiện để làm được",
+     "sp": "Kế hoạch 4 tuần",
+     "khi": "Hằng tuần",
+     "ai": "Chuyên gia xây dựng, Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Đo tiến độ thực tế, xác định chậm và nguyên nhân",
+     "sp": "Báo cáo tiến độ",
+     "khi": "Hằng tuần",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Yêu cầu và theo dõi biện pháp bù tiến độ",
+     "sp": "Kế hoạch bù tiến độ của nhà thầu",
+     "khi": "Khi chậm quá ngưỡng",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Đánh giá đề nghị gia hạn hợp đồng",
+     "sp": "Báo cáo đánh giá gia hạn",
+     "khi": "Khi có đề nghị",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Lập đường cong khối lượng kế hoạch và thực tế",
+     "sp": "Biểu đồ kế hoạch, thực tế",
+     "khi": "Hằng tháng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 1
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Các loại tiến độ",
+     "t": {
+      "w": [
+       2.1,
+       3.6,
+       1.8,
+       1.8
+      ],
+      "head": [
+       "Loại",
+       "Nội dung",
+       "Người lập",
+       "Cập nhật"
+      ],
+      "rows": [
+       [
+        "Tiến độ tổng thể",
+        "Toàn dự án: thiết kế, mua sắm, thi công, thủ tục, chạy thử, bàn giao. Có mốc hợp đồng và đường găng.",
+        "QLDA",
+        "Hằng tháng"
+       ],
+       [
+        "Tiến độ nhà thầu",
+        "Từng gói thầu, có nhân lực, máy, vật tư chính.",
+        "Nhà thầu",
+        "Hằng tháng"
+       ],
+       [
+        "Kế hoạch 4 tuần",
+        "Việc sẽ làm trong 4 tuần tới, theo tầng hoặc khu vực.",
+        "Nhà thầu",
+        "Hằng tuần"
+       ],
+       [
+        "Kế hoạch trình duyệt, đặt hàng",
+        "Bản vẽ triển khai, mẫu vật liệu, thiết bị đặt lâu ngày.",
+        "Nhà thầu",
+        "Hai tuần một lần"
+       ],
+       [
+        "Kế hoạch hoàn thiện, chạy thử",
+        "Chạy thử, nghiệm thu, sửa tồn tại, bàn giao.",
+        "QLDA và nhà thầu",
+        "Hằng tuần, từ trước nghiệm thu {T_HOANTHIEN}"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Kiểm tra tiến độ nhà thầu trình",
+     "b": [
+      "Đủ việc, đúng thứ tự, đúng mốc hợp đồng.",
+      "Có thời gian lập và duyệt bản vẽ, đặt hàng, thí nghiệm, bảo dưỡng bê tông, ngày nghỉ, mùa mưa.",
+      "Nhân lực, máy, số ca đủ để đạt năng suất đã tính.",
+      "Chỗ tiếp giáp với nhà thầu khác: ai bàn giao mặt bằng cho ai, ngày nào."
+     ]
+    },
+    {
+     "h": "Mức cảnh báo",
+     "t": {
+      "w": [
+       1.6,
+       3.6,
+       4.2
+      ],
+      "head": [
+       "Mức",
+       "Dấu hiệu",
+       "Biện pháp của TEXO"
+      ],
+      "rows": [
+       [
+        "Theo dõi",
+        "Chậm dưới {NG1} hoặc việc chưa nằm trên đường găng.",
+        "Nhắc trong họp tuần, ghi biên bản."
+       ],
+       [
+        "Cảnh báo",
+        "Chậm từ {NG1} so với kế hoạch, hoặc việc găng chậm từ {NG2}.",
+        "Gửi văn bản, yêu cầu kế hoạch bù tiến độ trong {H_BU}."
+       ],
+       [
+        "Nghiêm trọng",
+        "Kế hoạch bù không đạt trong 2 tuần, hoặc mốc hợp đồng không còn khả năng đạt.",
+        "Báo cáo riêng Chủ đầu tư, đề xuất tăng ca, chuyển việc, phạt hoặc thay nhà thầu phụ."
+       ]
+      ]
+     }
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự theo dõi và xử lý chậm tiến độ",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Báo cáo tiến độ tuần",
+       "cach": "Ghi khối lượng, nhân lực, máy thực tế và kế hoạch tuần tới.",
+       "han": "Hằng tuần",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Xác nhận số liệu",
+       "cach": "Đối chiếu với hiện trường, nêu nguyên nhân chậm nhìn thấy được.",
+       "han": "Hằng tuần",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "So với tiến độ tổng thể",
+       "cach": "Tính số ngày chậm, xem có ảnh hưởng việc găng và nhà thầu khác không.",
+       "han": "Hằng tuần",
+       "tra": null
+      },
+      {
+       "ai": "Nhà thầu",
+       "viec": "Trình kế hoạch bù",
+       "cach": "Nêu tăng người, máy, ca, đổi trình tự và ngày đạt lại tiến độ.",
+       "han": "{H_BU}",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Đánh giá, trình CĐT",
+       "cach": "Kế hoạch thiếu căn cứ thì trả lại. Việc vượt thẩm quyền thì trình Chủ đầu tư.",
+       "han": "{H_DU}",
+       "tra": 4
+      },
+      {
+       "ai": "CĐT",
+       "viec": "Quyết định",
+       "cach": "Quyết định tăng nguồn lực, điều chỉnh, xử phạt.",
+       "han": "{H_CDT}",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Theo dõi đến khi đạt tiến độ",
+       "cach": "Cập nhật kết quả trong báo cáo tuần.",
+       "han": "",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "Quyết định của Chủ đầu tư có hạn được lập danh sách riêng, nhắc trước 7 ngày.",
+    "Đề nghị gia hạn chỉ xem xét khi nhà thầu nộp đúng thời hạn thông báo của hợp đồng và có số liệu chứng minh.",
+    "TEXO không xác nhận nguyên nhân khách quan khi chưa đối chiếu nhật ký, văn bản và thời tiết thực tế."
+   ],
+   "bieu_mau": [
+    "BM07"
+   ]
+  },
+  {
+   "ma": "CHATLUONG",
+   "ten": "Quản lý chất lượng",
+   "mac_dinh": 1,
+   "muc_tieu": "TVGS kiểm soát chất lượng từng công việc tại hiện trường. QLDA kiểm soát việc tổ chức thực hiện: phân công kiểm tra, quy định áp dụng, kết quả khắc phục và tình trạng hồ sơ phục vụ nghiệm thu.",
+   "viec": [
+    {
+     "v": "Soạn quy định quản lý chất lượng và biểu mẫu của dự án, trình Chủ đầu tư ban hành",
+     "sp": "Quy định và bộ biểu mẫu",
+     "khi": "Tháng đầu",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Xem xét kế hoạch chất lượng, kế hoạch thí nghiệm của nhà thầu sau khi TVGS kiểm tra",
+     "sp": "Ý kiến bằng văn bản",
+     "khi": "Trước khi thi công",
+     "ai": "Chuyên gia xây dựng, Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Theo dõi phiếu không phù hợp và danh mục sửa chữa",
+     "sp": "Sổ theo dõi phiếu không phù hợp",
+     "khi": "Hằng tuần",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra việc thực hiện của TVGS và nhà thầu",
+     "sp": "Biên bản kiểm tra",
+     "khi": "Hằng tháng",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Điều phối đơn vị thí nghiệm, kiểm định, quan trắc",
+     "sp": "Kế hoạch và báo cáo kết quả",
+     "khi": "Theo tiến độ",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra tình trạng hồ sơ chất lượng theo khối lượng đã làm",
+     "sp": "Báo cáo tình trạng hồ sơ",
+     "khi": "Hằng tháng",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Phân biệt việc của TVGS và QLDA",
+     "t": {
+      "w": [
+       2,
+       3.7,
+       3.7
+      ],
+      "head": [
+       "Nội dung",
+       "TVGS",
+       "QLDA"
+      ],
+      "rows": [
+       [
+        "Vật liệu, thiết bị",
+        "Kiểm tra, lấy mẫu, nghiệm thu đầu vào",
+        "Theo dõi danh mục trình duyệt, kế hoạch cung ứng"
+       ],
+       [
+        "Công việc xây dựng",
+        "Giám sát, nghiệm thu, ký biên bản",
+        "Không ký thay TVGS. Kiểm tra xác suất hồ sơ và hiện trường"
+       ],
+       [
+        "Lỗi chất lượng",
+        "Lập phiếu, kiểm tra sửa chữa",
+        "Theo dõi đến khi đóng, xử lý lỗi lặp lại, báo Chủ đầu tư"
+       ],
+       [
+        "Hồ sơ",
+        "Lập, kiểm tra hồ sơ phần giám sát",
+        "Kiểm tra đủ, đúng trước khi thanh toán và nghiệm thu"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Khi TVGS là đơn vị khác",
+     "dk": "tvgs_ngoai",
+     "b": [
+      "QLDA kiểm tra đề cương, nhân sự, nhật ký và báo cáo của TVGS theo hợp đồng Chủ đầu tư ký với đơn vị đó.",
+      "Ý kiến của QLDA gửi qua TVGS trưởng, không giao việc trực tiếp cho giám sát viên."
+     ]
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự xử lý công việc không phù hợp",
+     "buoc": [
+      {
+       "ai": "TVGS",
+       "viec": "Lập phiếu không phù hợp",
+       "cach": "Ghi vị trí, nội dung sai, quy định bị vi phạm, ảnh. Dừng phần việc liên quan nếu cần.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "Nhà thầu",
+       "viec": "Nêu nguyên nhân, cách sửa",
+       "cach": "Trình biện pháp sửa và cách tránh lặp lại.",
+       "han": "{H_NCR}",
+       "tra": null
+      },
+      {
+       "ai": "Thiết kế",
+       "viec": "Cho ý kiến kỹ thuật",
+       "cach": "Chỉ khi lỗi ảnh hưởng chịu lực, công năng hoặc phải đổi thiết kế.",
+       "han": "{H_RFI}",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Duyệt cách sửa",
+       "cach": "Biện pháp chưa đạt thì yêu cầu làm lại.",
+       "han": "{H_DU}",
+       "tra": 2
+      },
+      {
+       "ai": "Nhà thầu",
+       "viec": "Sửa chữa",
+       "cach": "Thực hiện đúng biện pháp, chịu chi phí lỗi của mình.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Nghiệm thu, đóng phiếu",
+       "cach": "Kiểm tra lại, lưu ảnh trước và sau.",
+       "han": "{H_DU}",
+       "tra": 5
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Tổng hợp, báo cáo",
+       "cach": "Phân tích lỗi lặp lại, đề xuất xử lý nhà thầu.",
+       "han": "Hằng tháng",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "Chưa đóng phiếu không phù hợp thì chưa nghiệm thu, chưa thanh toán phần việc đó.",
+    "Lỗi giống nhau lặp lại lần thứ ba thì họp riêng với chỉ huy trưởng nhà thầu."
+   ],
+   "bieu_mau": [
+    "BM08"
+   ]
+  },
+  {
+   "ma": "HOPDONG",
+   "ten": "Quản lý hợp đồng",
+   "mac_dinh": 1,
+   "muc_tieu": "Theo dõi việc thực hiện nghĩa vụ của Chủ đầu tư, nhà thầu và tư vấn theo hợp đồng, phát hiện sớm nguy cơ tranh chấp.",
+   "viec": [
+    {
+     "v": "Lập bảng nghĩa vụ và mốc thời hạn của từng hợp đồng",
+     "sp": "Sổ theo dõi hợp đồng",
+     "khi": "Tháng đầu, khi có hợp đồng mới",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Theo dõi bảo lãnh, bảo hiểm và ngày hết hạn",
+     "sp": "Bảng theo dõi bảo lãnh, bảo hiểm",
+     "khi": "Hằng tuần",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Soạn văn bản nhắc, cảnh báo nhà thầu vi phạm",
+     "sp": "Văn bản",
+     "khi": "Khi vi phạm",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Đánh giá phạt, bồi thường và trình Chủ đầu tư",
+     "sp": "Báo cáo kèm bằng chứng",
+     "khi": "Khi vi phạm",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Xem xét khiếu nại, đề xuất cách giải quyết",
+     "sp": "Báo cáo phân tích khiếu nại",
+     "khi": "Khi phát sinh",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra thầu phụ so với hợp đồng và chấp thuận của Chủ đầu tư",
+     "sp": "Danh sách thầu phụ được chấp thuận",
+     "khi": "Trước khi thầu phụ vào làm",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Nội dung theo dõi từng hợp đồng",
+     "b": [
+      "Giá, hình thức giá, tạm ứng, giữ lại, điều kiện thanh toán.",
+      "Thời hạn thông báo khi có phát sinh, gia hạn, khiếu nại. Quá hạn này nhà thầu có thể mất quyền.",
+      "Bảo lãnh thực hiện hợp đồng, bảo lãnh tạm ứng, bảo lãnh bảo hành, bảo hiểm công trình: giá trị, ngân hàng, ngày hết hạn.",
+      "Nhân sự chủ chốt, thiết bị chính nhà thầu đã cam kết."
+     ]
+    },
+    {
+     "h": "Xử lý vi phạm và khiếu nại",
+     "b": [
+      "Ghi nhận sự việc bằng biên bản có ngày, có ảnh và chữ ký các bên ngay khi xảy ra.",
+      "Báo cáo cho Chủ đầu tư nêu rõ: điều khoản áp dụng, bằng chứng, cách tính, phương án xử lý và hệ quả từng phương án.",
+      "TEXO không hứa hẹn, không xác nhận trách nhiệm thay Chủ đầu tư khi trao đổi với nhà thầu.",
+      "Chủ đầu tư quyết định phạt, khấu trừ, gia hạn, chấm dứt hợp đồng."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Bảo lãnh, bảo hiểm còn 30 ngày hết hạn thì yêu cầu gia hạn. Còn 7 ngày mà chưa gia hạn thì báo Chủ đầu tư để làm việc với ngân hàng.",
+    "Không đề nghị thanh toán khi bảo lãnh bắt buộc đã hết hạn."
+   ],
+   "bieu_mau": [
+    "BM03"
+   ]
+  },
+  {
+   "ma": "CHIPHI",
+   "ten": "Kiểm soát chi phí",
+   "mac_dinh": 1,
+   "muc_tieu": "Cung cấp cho Chủ đầu tư ba số liệu được cập nhật thường xuyên: chi phí được duyệt, chi phí đã cam kết và chi phí dự báo khi hoàn thành.",
+   "viec": [
+    {
+     "v": "Lập bảng kế hoạch chi phí theo gói thầu từ tổng mức đầu tư, dự toán được duyệt",
+     "sp": "Bảng kế hoạch chi phí",
+     "khi": "Tháng đầu",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Cập nhật giá trị hợp đồng, phát sinh đã duyệt, phát sinh đang chờ, giá trị đã thanh toán",
+     "sp": "Bảng theo dõi chi phí",
+     "khi": "Hằng tháng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Dự báo chi phí đến khi hoàn thành và cảnh báo vượt",
+     "sp": "Mục chi phí trong báo cáo tháng",
+     "khi": "Hằng tháng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Lập kế hoạch vốn 3 tháng tới",
+     "sp": "Kế hoạch thanh toán",
+     "khi": "Hằng tháng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra dự toán gói thầu, dự toán bổ sung",
+     "sp": "Báo cáo kiểm tra dự toán",
+     "khi": "Khi có yêu cầu",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Tập hợp chi phí riêng cho nhà ở xã hội, nhà thương mại và phần dùng chung",
+     "sp": "Bảng phân bổ chi phí theo tiêu chí Chủ đầu tư ban hành",
+     "khi": "Hằng tháng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": "noxh"
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Cấu trúc bảng theo dõi",
+     "t": {
+      "w": [
+       2.4,
+       6.6
+      ],
+      "head": [
+       "Cột",
+       "Ý nghĩa"
+      ],
+      "rows": [
+       [
+        "Chi phí được duyệt",
+        "Lấy theo tổng mức đầu tư hoặc dự toán được duyệt, chia theo gói thầu. Giữ nguyên bản gốc để so sánh."
+       ],
+       [
+        "Giá trị hợp đồng",
+        "Giá đã ký, gồm phụ lục."
+       ],
+       [
+        "Phát sinh đã duyệt",
+        "Có văn bản của Chủ đầu tư."
+       ],
+       [
+        "Phát sinh đang chờ",
+        "Nhà thầu đã đề nghị hoặc TEXO nhận thấy sẽ xảy ra. Ghi ngay khi biết, dù chưa chốt giá."
+       ],
+       [
+        "Dự báo khi hoàn thành",
+        "Hợp đồng cộng phát sinh đã duyệt, phát sinh đang chờ và phần việc chưa ký."
+       ],
+       [
+        "Còn lại",
+        "Chi phí được duyệt trừ dự báo khi hoàn thành. Âm là vượt."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Dùng chi phí dự phòng",
+     "b": [
+      "Mỗi lần dùng dự phòng ghi rõ lý do, giá trị, văn bản duyệt.",
+      "Báo cáo tháng nêu số dự phòng còn lại so với phần việc còn lại."
+     ]
+    },
+    {
+     "h": "Chi phí nhà ở xã hội",
+     "dk": "noxh",
+     "b": [
+      "Tách ba nhóm: khối nhà ở xã hội, khối nhà ở thương mại, phần dùng chung như tầng hầm, hạ tầng, trạm kỹ thuật.",
+      "Tiêu chí phân bổ phần dùng chung do Chủ đầu tư ban hành. TEXO tập hợp số liệu theo tiêu chí đó, không tự đặt tỷ lệ.",
+      "Khối lượng nghiệm thu, thanh toán ghi theo từng nhóm ngay từ đầu để không phải tách lại khi quyết toán."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Dự báo vượt chi phí được duyệt của gói thầu từ {NG_CP} thì báo cáo riêng, kèm nguyên nhân và cách giảm.",
+    "Số liệu chi phí chỉ gửi cho người được Chủ đầu tư chỉ định."
+   ],
+   "bieu_mau": [
+    "BM04"
+   ]
+  },
+  {
+   "ma": "THANHTOAN",
+   "ten": "Quản lý khối lượng, tạm ứng và thanh toán",
+   "mac_dinh": 1,
+   "muc_tieu": "Thanh toán đúng khối lượng hoàn thành được nghiệm thu, đúng hợp đồng và đúng thời hạn.",
+   "viec": [
+    {
+     "v": "Soạn quy trình và biểu mẫu thanh toán, trình Chủ đầu tư ban hành",
+     "sp": "Quy trình, biểu mẫu thanh toán",
+     "khi": "Tháng đầu",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra hồ sơ tạm ứng, bảo lãnh tạm ứng và theo dõi thu hồi",
+     "sp": "Phiếu kiểm tra; bảng thu hồi tạm ứng",
+     "khi": "Khi có đề nghị",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra hồ sơ thanh toán sau khi TVGS xác nhận khối lượng",
+     "sp": "Phiếu kiểm tra hồ sơ thanh toán",
+     "khi": "Mỗi kỳ",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Trình Chủ đầu tư giá trị thanh toán",
+     "sp": "Tờ trình",
+     "khi": "Mỗi kỳ",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Theo dõi giá trị lũy kế, giữ lại, khấu trừ",
+     "sp": "Sổ thanh toán từng hợp đồng",
+     "khi": "Mỗi kỳ",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Nguyên tắc xác nhận khối lượng",
+     "b": [
+      "Chỉ tính khối lượng đã nghiệm thu chất lượng, có biên bản và bản vẽ tương ứng.",
+      "Hợp đồng trọn gói: thanh toán theo mốc hoặc tỷ lệ công việc hoàn thành ghi trong hợp đồng, không đo lại từng khối lượng nếu hợp đồng không yêu cầu.",
+      "Hợp đồng theo đơn giá: thanh toán theo khối lượng thực tế được nghiệm thu. Phần vượt bảng khối lượng phải có văn bản duyệt.",
+      "Khối lượng làm lại do lỗi nhà thầu không được tính."
+     ]
+    },
+    {
+     "h": "Nội dung kiểm tra của TVGS và QLDA",
+     "t": {
+      "w": [
+       4.6,
+       4.6
+      ],
+      "head": [
+       "TVGS",
+       "QLDA"
+      ],
+      "rows": [
+       [
+        "Khối lượng khớp bản vẽ và hiện trường",
+        "Đơn giá, công thức, cộng dồn các kỳ trước"
+       ],
+       [
+        "Biên bản nghiệm thu đủ, đúng ngày",
+        "Phù hợp mốc và điều kiện thanh toán của hợp đồng"
+       ],
+       [
+        "Kết quả thí nghiệm đủ, đạt",
+        "Bảo lãnh, bảo hiểm còn hạn"
+       ],
+       [
+        "Không còn phiếu không phù hợp chưa đóng",
+        "Thu hồi tạm ứng, giữ lại, phạt, khấu trừ"
+       ],
+       [
+        "Hoàn công phần việc đề nghị thanh toán",
+        "Phát sinh đã có văn bản duyệt"
+       ]
+      ]
+     }
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự thanh toán theo kỳ",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Nộp hồ sơ thanh toán",
+       "cach": "Giấy đề nghị, bảng khối lượng, biên bản nghiệm thu, tính giá trị.",
+       "han": "{KY_TT}",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Xác nhận khối lượng",
+       "cach": "Đối chiếu bản vẽ, nghiệm thu, đo tại hiện trường. Sai thì trả lại một lần, nêu đủ các lỗi.",
+       "han": "{H_TT_GS}",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Kiểm tra giá trị, điều kiện",
+       "cach": "Theo phiếu kiểm tra hồ sơ thanh toán. Ghi rõ số đề nghị, số chấp nhận, lý do chênh lệch.",
+       "han": "{H_TT_QL}",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Trình CĐT",
+       "cach": "Tờ trình kèm phiếu kiểm tra và tình hình chi phí của gói thầu.",
+       "han": "{H_DU}",
+       "tra": null
+      },
+      {
+       "ai": "CĐT",
+       "viec": "Duyệt, thanh toán",
+       "cach": "Theo thời hạn hợp đồng với nhà thầu.",
+       "han": "Theo hợp đồng",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Cập nhật sổ thanh toán",
+       "cach": "Ghi giá trị, ngày trả, thu hồi tạm ứng, còn lại.",
+       "han": "",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "Hồ sơ thiếu thì chưa tính thời hạn kiểm tra. TEXO báo nhà thầu bằng văn bản ngay khi phát hiện.",
+    "TVGS và QLDA cùng thuộc TEXO vẫn phải kiểm tra bằng hai người khác nhau."
+   ],
+   "bieu_mau": [
+    "BM05"
+   ]
+  },
+  {
+   "ma": "THAYDOI",
+   "ten": "Quản lý thay đổi và phát sinh",
+   "mac_dinh": 1,
+   "muc_tieu": "Mọi thay đổi ảnh hưởng đến chi phí, thời gian hoặc thiết kế đều được Chủ đầu tư quyết định trước khi thực hiện.",
+   "viec": [
+    {
+     "v": "Mở sổ theo dõi thay đổi, đánh số từng đề nghị",
+     "sp": "Sổ theo dõi thay đổi",
+     "khi": "Khi phát sinh",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Đánh giá sự cần thiết, căn cứ hợp đồng, tiến độ, chi phí",
+     "sp": "Phiếu đánh giá thay đổi",
+     "khi": "{H_TDOI}",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra khối lượng, đơn giá, cả phần việc được bỏ bớt",
+     "sp": "Bảng kiểm tra giá trị",
+     "khi": "{H_TDOI}",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Trình Chủ đầu tư quyết định và soạn phụ lục hợp đồng",
+     "sp": "Tờ trình; dự thảo phụ lục",
+     "khi": "Sau khi thống nhất",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Nguồn phát sinh thay đổi",
+     "b": [
+      "Chủ đầu tư đổi yêu cầu sử dụng, vật liệu, phạm vi.",
+      "Thiết kế sai, thiếu hoặc không khớp giữa các bộ môn.",
+      "Hiện trường khác khảo sát, điều kiện bất khả kháng.",
+      "Nhà thầu đề nghị đổi vật liệu, biện pháp thi công."
+     ]
+    },
+    {
+     "h": "Cách xác định đơn giá",
+     "b": [
+      "Đã có đơn giá trong hợp đồng thì dùng đơn giá đó.",
+      "Chưa có thì theo cách hợp đồng quy định. Hợp đồng không quy định thì các bên thỏa thuận trước khi làm.",
+      "Thay đổi có phần bỏ bớt thì phải tính giảm trừ."
+     ]
+    },
+    {
+     "h": "Trường hợp khẩn cấp",
+     "b": [
+      "Có nguy cơ mất an toàn hoặc hư hỏng công trình thì cho xử lý ngay phần cần thiết, lập biên bản hiện trường và báo Chủ đầu tư trong ngày. Hồ sơ thay đổi hoàn thiện sau."
+     ]
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự xử lý thay đổi, phát sinh",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Đề nghị thay đổi",
+       "cach": "Nêu lý do, căn cứ, bản vẽ, khối lượng, giá, số ngày ảnh hưởng. Chủ đầu tư, thiết kế, TVGS cũng có thể đề nghị.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Xác nhận hiện trạng",
+       "cach": "Lập biên bản hiện trường, xác nhận khối lượng và sự cần thiết.",
+       "han": "{H_NGHIEMTHU}",
+       "tra": 1
+      },
+      {
+       "ai": "Thiết kế",
+       "viec": "Cho ý kiến kỹ thuật",
+       "cach": "Khẳng định giải pháp và phát hành bản vẽ sửa đổi khi được yêu cầu.",
+       "han": "{H_RFI}",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Đánh giá chi phí, thời gian",
+       "cach": "Đối chiếu hợp đồng, kiểm tra giá, so với chi phí còn lại, nêu phương án khác nếu có.",
+       "han": "{H_TDOI}",
+       "tra": 1
+      },
+      {
+       "ai": "CĐT",
+       "viec": "Quyết định",
+       "cach": "Đồng ý, không đồng ý hoặc yêu cầu phương án khác.",
+       "han": "{H_CDT}",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Phát hành, soạn phụ lục",
+       "cach": "Gửi quyết định cho các bên. Cập nhật tiến độ, chi phí, bản vẽ.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "Nhà thầu",
+       "viec": "Thực hiện",
+       "cach": "TVGS giám sát, nghiệm thu và ghi riêng khối lượng thay đổi.",
+       "han": "",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "Làm trước khi có văn bản đồng ý của Chủ đầu tư thì nhà thầu tự chịu chi phí, trừ trường hợp khẩn cấp nêu trên.",
+    "Báo cáo tháng liệt kê riêng các đề nghị đã quá hạn trả lời."
+   ],
+   "bieu_mau": [
+    "BM09"
+   ]
+  },
+  {
+   "ma": "ANTOAN",
+   "ten": "Quản lý an toàn, môi trường và phòng cháy, chữa cháy",
+   "mac_dinh": 1,
+   "muc_tieu": "Nhà thầu chịu trách nhiệm an toàn cho phần việc của mình. TVGS kiểm tra hằng ngày. QLDA điều phối các nội dung chung giữa các nhà thầu trên cùng công trường.",
+   "viec": [
+    {
+     "v": "Lập kế hoạch an toàn, môi trường, PCCC chung và quy định phối hợp giữa các nhà thầu",
+     "sp": "Kế hoạch an toàn chung",
+     "khi": "Trước khởi công",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Xem xét tổng mặt bằng, đường đi, bãi vật tư, cẩu, điện nước tạm",
+     "sp": "Tổng mặt bằng được chấp thuận",
+     "khi": "Trước mỗi giai đoạn thi công",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Tổ chức kiểm tra an toàn liên nhà thầu",
+     "sp": "Biên bản kiểm tra",
+     "khi": "Hằng tháng",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Theo dõi khắc phục vi phạm, tai nạn, sự cố",
+     "sp": "Sổ theo dõi",
+     "khi": "Khi phát sinh",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    },
+    {
+     "v": "Tổng hợp tình hình an toàn",
+     "sp": "Mục an toàn trong báo cáo",
+     "khi": "Tuần, tháng",
+     "ai": "Chuyên gia xây dựng",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Nội dung kế hoạch chung",
+     "b": [
+      "Ranh giới trách nhiệm từng nhà thầu, người phụ trách an toàn, số điện thoại khẩn cấp.",
+      "Việc nguy hiểm phải có biện pháp và giấy phép làm việc của nhà thầu: trên cao, hố đào sâu, cẩu lắp, hàn cắt, điện, không gian kín.",
+      "Đường thoát nạn, chỗ tập trung, phương tiện chữa cháy theo từng giai đoạn thi công.",
+      "Kiểm soát bụi, ồn, nước thải, chất thải, rửa xe và bảo vệ công trình lân cận."
+     ]
+    },
+    {
+     "h": "Khi có tai nạn, sự cố",
+     "b": [
+      "Cứu người, dừng việc, giữ hiện trường và gọi cơ quan chức năng.",
+      "Báo Chủ đầu tư ngay bằng điện thoại, sau đó bằng văn bản.",
+      "Nhà thầu và Chủ đầu tư khai báo theo quy định. TEXO cung cấp hồ sơ, không tự kết luận nguyên nhân thay cơ quan điều tra.",
+      "Chỉ cho làm lại khi đã xử lý nguyên nhân và được chấp thuận."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Khi phát hiện nguy cơ mất an toàn nghiêm trọng thì yêu cầu dừng ngay phần việc đó và báo Chủ đầu tư.",
+    "Giấy phép làm việc nguy hiểm do nhà thầu lập và cấp. TVGS kiểm tra việc thực hiện."
+   ],
+   "bieu_mau": []
+  },
+  {
+   "ma": "VATTU",
+   "ten": "Theo dõi cung ứng vật tư, thiết bị",
+   "mac_dinh": 0,
+   "muc_tieu": "Áp dụng khi Chủ đầu tư cấp vật tư, mua thiết bị trực tiếp hoặc dự án có nhiều thiết bị đặt lâu ngày.",
+   "viec": [
+    {
+     "v": "Lập danh mục vật tư, thiết bị đặt lâu ngày",
+     "sp": "Bảng theo dõi đặt hàng",
+     "khi": "Tháng đầu",
+     "ai": "Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Theo dõi duyệt mẫu, đặt hàng, chế tạo, vận chuyển, giao hàng",
+     "sp": "Cập nhật bảng theo dõi",
+     "khi": "Hai tuần một lần",
+     "ai": "Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Điều phối kiểm tra xuất xưởng, giao nhận, bảo quản",
+     "sp": "Biên bản",
+     "khi": "Theo lịch",
+     "ai": "Chuyên gia cơ điện",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Cách tính ngày phải đặt hàng",
+     "b": [
+      "Lấy ngày cần có tại công trường, trừ thời gian vận chuyển, chế tạo, duyệt mẫu, lập hồ sơ. Kết quả là ngày chậm nhất phải trình mẫu.",
+      "Thiết bị nhập khẩu cộng thêm thời gian thủ tục, kiểm định."
+     ]
+    },
+    {
+     "h": "Vật tư do Chủ đầu tư cấp",
+     "b": [
+      "Ghi rõ ai bốc dỡ, ai bảo quản, ai chịu hao hụt.",
+      "Giao nhận có biên bản ba bên: nhà cung cấp, nhà thầu, TVGS."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Quá ngày chậm nhất mà chưa trình mẫu hoặc chưa đặt hàng thì chuyển sang mức cảnh báo tiến độ."
+   ],
+   "bieu_mau": []
+  },
+  {
+   "ma": "RUIRO",
+   "ten": "Quản lý rủi ro",
+   "mac_dinh": 1,
+   "muc_tieu": "Nhận biết trước các rủi ro, phân công người phụ trách và chuẩn bị biện pháp xử lý.",
+   "viec": [
+    {
+     "v": "Lập sổ rủi ro khi bắt đầu",
+     "sp": "Sổ rủi ro",
+     "khi": "Tháng đầu",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Rà soát, cập nhật sổ rủi ro",
+     "sp": "Sổ rủi ro cập nhật",
+     "khi": "Hằng tháng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Báo ngay rủi ro ở mức cao",
+     "sp": "Báo cáo nhanh",
+     "khi": "Khi xuất hiện",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Cách chấm mức rủi ro",
+     "b": [
+      "Khả năng xảy ra: thấp, vừa, cao. Mức thiệt hại: nhỏ, vừa, lớn, xét theo an toàn, tiến độ, chi phí, chất lượng, pháp lý.",
+      "Rủi ro có khả năng cao và thiệt hại lớn thì phải có biện pháp, người phụ trách, ngày xong và được đưa vào họp tháng.",
+      "Rủi ro đã xảy ra thì chuyển sang sổ theo dõi vướng mắc để xử lý."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Mỗi rủi ro chỉ có một người chịu trách nhiệm theo dõi."
+   ],
+   "bieu_mau": [
+    "BM10"
+   ]
+  },
+  {
+   "ma": "HOSO",
+   "ten": "Quản lý hồ sơ và thông tin",
+   "mac_dinh": 1,
+   "muc_tieu": "Các bên sử dụng đúng tài liệu đang có hiệu lực. Hồ sơ hoàn thành công trình được tập hợp dần theo tiến độ thi công.",
+   "viec": [
+    {
+     "v": "Lập quy định mã hóa, giao nhận, lưu trữ hồ sơ",
+     "sp": "Quy định hồ sơ dự án",
+     "khi": "Tháng đầu",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    },
+    {
+     "v": "Ghi sổ, phân luồng, theo dõi hạn xử lý văn bản đến và đi",
+     "sp": "Sổ văn bản",
+     "khi": "Hằng ngày",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    },
+    {
+     "v": "Quét, lưu bản mềm và bản giấy",
+     "sp": "Kho hồ sơ dự án",
+     "khi": "Hằng ngày",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra hồ sơ hoàn thành công trình theo danh mục",
+     "sp": "Bảng tình trạng hồ sơ hoàn thành",
+     "khi": "Hằng tháng",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Mã hồ sơ",
+     "p": "Mã gồm: ngày phát hành, mã dự án, đơn vị phát hành, loại hồ sơ, số thứ tự, lần phát hành. Ví dụ: {VD_MA}. Danh mục mã đơn vị và loại hồ sơ gửi các bên tại họp khởi động."
+    },
+    {
+     "h": "Hình thức trao đổi",
+     "t": {
+      "w": [
+       2.4,
+       3.7,
+       3.1
+      ],
+      "head": [
+       "Hình thức",
+       "Dùng khi",
+       "Giá trị"
+      ],
+      "rows": [
+       [
+        "Văn bản có số",
+        "Phê duyệt, chỉ đạo, cảnh báo, chi phí, thời hạn, thay đổi",
+        "Căn cứ hợp đồng"
+       ],
+       [
+        "Biên bản họp, biên bản hiện trường",
+        "Kết luận chung, ghi nhận sự việc",
+        "Căn cứ khi các bên đã ký"
+       ],
+       [
+        "Phiếu theo biểu mẫu",
+        "Làm rõ thiết kế, trình duyệt, nghiệm thu, không phù hợp",
+        "Căn cứ khi đã có trả lời"
+       ],
+       [
+        "Thư điện tử",
+        "Gửi hồ sơ, trao đổi công việc",
+        "Căn cứ nếu hợp đồng thừa nhận"
+       ],
+       [
+        "Điện thoại, nhóm nhắn tin",
+        "Báo nhanh, nhắc việc",
+        "Không thay văn bản"
+       ]
+      ]
+     }
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự xử lý hồ sơ đến",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Nộp hồ sơ",
+       "cach": "Nộp bản giấy và bản mềm kèm phiếu giao nhận. Các bên khác nộp theo cùng cách.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Kiểm tra đủ, ghi sổ",
+       "cach": "Thiếu thì trả lại ngay. Đủ thì ghi mã, ngày nhận, hạn trả.",
+       "han": "Trong ngày",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Phân luồng",
+       "cach": "Chất lượng chuyển TVGS. Tiến độ, chi phí, hợp đồng, thiết kế giao chuyên gia QLDA.",
+       "han": "Trong ngày",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Xử lý phần giám sát",
+       "cach": "Cho ý kiến, ký theo thẩm quyền.",
+       "han": "Theo từng loại",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Tổng hợp, trình hoặc trả lời",
+       "cach": "Việc thuộc thẩm quyền Chủ đầu tư thì trình.",
+       "han": "Theo từng loại",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Phát hành, lưu, thu hồi bản cũ",
+       "cach": "Gửi các bên, lấy ký nhận, đóng dấu bản cũ, cập nhật danh mục.",
+       "han": "Trong ngày",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "Hồ sơ quá hạn được nêu tên người giữ trong họp tuần.",
+    "Kết thúc mỗi giai đoạn, hồ sơ phần đó phải đủ trước khi chuyển sang giai đoạn sau."
+   ],
+   "bieu_mau": [
+    "BM11"
+   ]
+  },
+  {
+   "ma": "BAOCAO",
+   "ten": "Họp và báo cáo",
+   "mac_dinh": 1,
+   "muc_tieu": "Cung cấp cho Chủ đầu tư thông tin chính xác về tình hình dự án, các nội dung cần quyết định và thời hạn quyết định.",
+   "viec": [
+    {
+     "v": "Báo cáo định kỳ và đột xuất",
+     "sp": "Báo cáo ngày, tuần, tháng, đột xuất",
+     "khi": "Theo bảng hạn nộp",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Chủ trì họp giao ban, họp điều phối các nhà thầu",
+     "sp": "Chương trình họp; biên bản họp",
+     "khi": "Hằng tuần",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Họp với Chủ đầu tư",
+     "sp": "Biên bản họp",
+     "khi": "Hằng tháng",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Theo dõi thực hiện kết luận họp",
+     "sp": "Sổ theo dõi vướng mắc",
+     "khi": "Hằng tuần",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Yêu cầu với báo cáo",
+     "b": [
+      "Trang đầu nêu: tình hình chung, các vấn đề trọng yếu, nội dung cần Chủ đầu tư quyết định và thời hạn quyết định.",
+      "So sánh kế hoạch với thực tế bằng số. Nêu nguyên nhân, người chịu trách nhiệm, biện pháp, ngày xong.",
+      "Phần QLDA và phần TVGS tách riêng, số liệu phải khớp nhau."
+     ]
+    },
+    {
+     "h": "Yêu cầu với họp",
+     "b": [
+      "Gửi nội dung họp trước {H_HOP}.",
+      "Biên bản ghi việc, người làm, ngày xong. Gửi trong 24 giờ sau họp.",
+      "Đầu mỗi cuộc họp kiểm tra kết quả các việc đã giao lần trước."
+     ]
+    }
+   ],
+   "quy_trinh": [],
+   "kiem_soat": [
+    "Không ghi “đang thực hiện” mà không kèm số liệu và ngày hoàn thành."
+   ],
+   "bieu_mau": [
+    "BM12",
+    "BM13"
+   ]
+  },
+  {
+   "ma": "BANGIAO",
+   "ten": "Chạy thử, nghiệm thu và bàn giao",
+   "mac_dinh": 1,
+   "muc_tieu": "Bàn giao cho Chủ đầu tư công trình đủ điều kiện sử dụng, đủ hồ sơ và đã khắc phục tồn tại.",
+   "viec": [
+    {
+     "v": "Lập kế hoạch chạy thử, nghiệm thu, bàn giao",
+     "sp": "Kế hoạch bàn giao",
+     "khi": "Trước nghiệm thu {T_HOANTHIEN}",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Lập danh mục thủ tục cần có trước khi đưa vào sử dụng",
+     "sp": "Bảng theo dõi thủ tục",
+     "khi": "Cùng kế hoạch bàn giao",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Điều phối chạy thử từng hệ thống và chạy thử liên động",
+     "sp": "Biên bản chạy thử",
+     "khi": "Theo kế hoạch",
+     "ai": "Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Tổ chức kiểm tra trước, lập danh mục tồn tại, theo dõi sửa",
+     "sp": "Danh mục tồn tại",
+     "khi": "Trước nghiệm thu",
+     "ai": "Chuyên gia xây dựng, Chuyên gia cơ điện",
+     "nc": 0
+    },
+    {
+     "v": "Giúp Chủ đầu tư tổ chức nghiệm thu hoàn thành",
+     "sp": "Hồ sơ, biên bản nghiệm thu",
+     "khi": "Theo kế hoạch",
+     "ai": "Giám đốc QLDA",
+     "nc": 0
+    },
+    {
+     "v": "Điều phối bàn giao tài liệu vận hành, bảo trì, chìa khóa, vật tư dự phòng",
+     "sp": "Biên bản bàn giao",
+     "khi": "Khi bàn giao",
+     "ai": "Phụ trách hồ sơ",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Thủ tục thường phải có",
+     "b": [
+      "Nghiệm thu về PCCC: Chủ đầu tư tổ chức nghiệm thu, chịu trách nhiệm kết quả và khai báo dữ liệu theo Nghị định số 105/2025/NĐ-CP, được sửa đổi bởi Nghị định số 347/2026/NĐ-CP.",
+      "Kiểm tra công tác nghiệm thu của cơ quan chuyên môn về xây dựng, với công trình thuộc diện phải kiểm tra theo Nghị định số 207/2026/NĐ-CP.",
+      "Hồ sơ môi trường theo giấy phép của dự án; kiểm định thang máy, thiết bị áp lực; đóng điện, đấu nối nước, thoát nước.",
+      "Hồ sơ hoàn thành công trình, quy trình bảo trì."
+     ]
+    },
+    {
+     "h": "Thứ tự thực hiện",
+     "b": [
+      "Chạy thử từng thiết bị, từng hệ thống, sau đó chạy thử liên động gồm tình huống có cháy và mất điện.",
+      "Kiểm tra từng căn, từng tầng, từng khu vực. Lập danh mục tồn tại có người sửa và ngày xong.",
+      "Nghiệm thu khi tồn tại ảnh hưởng an toàn và công năng đã sửa xong. Tồn tại nhỏ được liệt kê, có hạn sửa."
+     ]
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự nghiệm thu hoàn thành và bàn giao",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Nghiệm thu nội bộ, báo cáo hoàn thành",
+       "cach": "Kèm hoàn công, kết quả thí nghiệm, chạy thử.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Kiểm tra hiện trường, hồ sơ",
+       "cach": "Lập danh mục tồn tại và báo cáo hoàn thành công tác giám sát.",
+       "han": "Theo kế hoạch",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Kiểm tra thủ tục, hồ sơ",
+       "cach": "Đối chiếu bảng thủ tục và danh mục hồ sơ hoàn thành. Báo Chủ đầu tư khi đủ điều kiện.",
+       "han": "Theo kế hoạch",
+       "tra": 1
+      },
+      {
+       "ai": "CĐT",
+       "viec": "Tổ chức nghiệm thu",
+       "cach": "Chủ trì, có thiết kế, TVGS, nhà thầu tham gia. TEXO giúp chuẩn bị.",
+       "han": "Theo kế hoạch",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Điều phối bàn giao",
+       "cach": "Bàn giao công trình, tài liệu, hướng dẫn vận hành do nhà thầu, nhà cung cấp thực hiện.",
+       "han": "Theo kế hoạch",
+       "tra": null
+      },
+      {
+       "ai": "Nhà thầu",
+       "viec": "Sửa tồn tại, bảo hành",
+       "cach": "TVGS và QLDA theo dõi trong thời gian hợp đồng của TEXO.",
+       "han": "",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "Chủ đầu tư là bên tổ chức nghiệm thu hoàn thành. TEXO không ký thay Chủ đầu tư nếu không có văn bản ủy quyền.",
+    "Chưa đủ thủ tục bắt buộc thì TEXO kiến nghị chưa đưa vào sử dụng."
+   ],
+   "bieu_mau": [
+    "BM02"
+   ]
+  },
+  {
+   "ma": "QUYETTOAN",
+   "ten": "Quyết toán và kết thúc hợp đồng",
+   "mac_dinh": 1,
+   "muc_tieu": "Xác định đúng giá trị quyết toán từng hợp đồng và hoàn chỉnh hồ sơ để Chủ đầu tư quyết toán dự án.",
+   "viec": [
+    {
+     "v": "Lập kế hoạch quyết toán từng hợp đồng",
+     "sp": "Kế hoạch quyết toán",
+     "khi": "Trước khi thi công xong {T_HOANTHIEN}",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Kiểm tra hồ sơ quyết toán của nhà thầu, tư vấn",
+     "sp": "Báo cáo kiểm tra quyết toán",
+     "khi": "Theo kế hoạch",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Làm rõ, thống nhất chênh lệch",
+     "sp": "Biên bản đối chiếu",
+     "khi": "Theo kế hoạch",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Lập hồ sơ quyết toán vốn theo phạm vi hợp đồng giao",
+     "sp": "Hồ sơ quyết toán",
+     "khi": "Theo hợp đồng",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    },
+    {
+     "v": "Giúp Chủ đầu tư giải trình với kiểm toán, cơ quan thẩm tra",
+     "sp": "Văn bản giải trình",
+     "khi": "Khi có yêu cầu",
+     "ai": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+     "nc": 0
+    }
+   ],
+   "noi_dung": [
+    {
+     "h": "Kiểm tra hồ sơ quyết toán",
+     "b": [
+      "Giá hợp đồng, phụ lục, phát sinh có văn bản duyệt.",
+      "Khối lượng theo hoàn công và biên bản nghiệm thu, đối chiếu tổng các kỳ đã thanh toán.",
+      "Giảm trừ: việc không làm, phạt, vật tư Chủ đầu tư cấp, điện nước dùng chung, tạm ứng chưa thu hồi.",
+      "Tiền giữ lại hoặc bảo lãnh bảo hành, thời hạn bảo hành."
+     ]
+    },
+    {
+     "h": "Chuẩn bị quyết toán trong quá trình thi công",
+     "b": [
+      "Mỗi hợp đồng có tập hồ sơ quyết toán mở từ kỳ thanh toán đầu tiên.",
+      "Phát sinh chưa chốt giá được xử lý trong tháng, không để đến khi quyết toán."
+     ]
+    }
+   ],
+   "quy_trinh": [
+    {
+     "ten": "Trình tự quyết toán hợp đồng nhà thầu",
+     "buoc": [
+      {
+       "ai": "Nhà thầu",
+       "viec": "Nộp hồ sơ quyết toán",
+       "cach": "Theo danh mục đã thống nhất, trong thời hạn hợp đồng.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "TVGS",
+       "viec": "Xác nhận khối lượng, hoàn công",
+       "cach": "Đối chiếu bản vẽ hoàn công và nghiệm thu.",
+       "han": "{H_QT}",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Kiểm tra giá trị",
+       "cach": "Lập bảng so sánh: đề nghị, chấp nhận, chênh lệch, lý do.",
+       "han": "{H_QT}",
+       "tra": 1
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Họp thống nhất chênh lệch",
+       "cach": "Mời nhà thầu và Chủ đầu tư. Điểm chưa thống nhất ghi riêng.",
+       "han": "",
+       "tra": null
+      },
+      {
+       "ai": "CĐT",
+       "viec": "Duyệt, ký quyết toán",
+       "cach": "Theo quy chế của Chủ đầu tư, có kiểm toán nếu cần.",
+       "han": "Theo hợp đồng",
+       "tra": null
+      },
+      {
+       "ai": "QLDA",
+       "viec": "Lưu hồ sơ, theo dõi bảo hành",
+       "cach": "Bàn giao bộ hồ sơ quyết toán cho Chủ đầu tư.",
+       "han": "",
+       "tra": null
+      }
+     ]
+    }
+   ],
+   "kiem_soat": [
+    "TEXO lập và kiểm tra hồ sơ. Chủ đầu tư chịu trách nhiệm về giá trị quyết toán và phê duyệt."
+   ],
+   "bieu_mau": []
+  }
+ ],
+ "bieu_mau": [
+  {
+   "ma": "BM01",
+   "ten": "Bảng theo dõi gói thầu",
+   "loai": "bang",
+   "w": [
+    0.6,
+    2.4,
+    1.8,
+    1.4,
+    1.4,
+    1.8
+   ],
+   "head": [
+    "TT",
+    "Gói thầu",
+    "Nhà thầu",
+    "Tình trạng",
+    "Ngày cần có",
+    "Phần tiếp giáp với gói khác"
+   ],
+   "trong": 5
+  },
+  {
+   "ma": "BM02",
+   "ten": "Bảng kiểm tra điều kiện khởi công và thủ tục",
+   "loai": "kiem",
+   "head": [
+    "TT",
+    "Nội dung",
+    "Đủ / chưa",
+    "Người phụ trách",
+    "Hạn",
+    "Ghi chú"
+   ],
+   "w": [
+    0.6,
+    4,
+    1.1,
+    1.4,
+    1.1,
+    1.4
+   ],
+   "rows": [
+    "Mặt bằng để thi công",
+    "Giấy phép xây dựng hoặc văn bản được miễn",
+    "Bản vẽ thi công được Chủ đầu tư phê duyệt",
+    "Hợp đồng với nhà thầu thi công",
+    "Biện pháp bảo đảm an toàn, bảo vệ môi trường",
+    "Thông báo khởi công gửi cơ quan quản lý xây dựng địa phương",
+    "Bảo hiểm công trình, bảo hiểm trách nhiệm theo quy định",
+    "Khảo sát hiện trạng công trình lân cận",
+    "Kế hoạch thí nghiệm, phòng thí nghiệm đủ điều kiện",
+    "Thẩm định thiết kế về PCCC",
+    "Kiểm định thang máy, thiết bị áp lực",
+    "Đấu nối điện, nước, thoát nước",
+    "Nghiệm thu về PCCC và khai báo dữ liệu",
+    "Kiểm tra công tác nghiệm thu của cơ quan chuyên môn",
+    "Hồ sơ môi trường trước khi vận hành"
+   ]
+  },
+  {
+   "ma": "BM03",
+   "ten": "Sổ theo dõi hợp đồng, bảo lãnh, bảo hiểm",
+   "loai": "bang",
+   "w": [
+    0.6,
+    1.8,
+    1.5,
+    1.4,
+    1.6,
+    1.4,
+    1.3
+   ],
+   "head": [
+    "TT",
+    "Hợp đồng",
+    "Giá trị",
+    "Mốc hoàn thành",
+    "Bảo lãnh, bảo hiểm",
+    "Ngày hết hạn",
+    "Việc cần nhắc"
+   ],
+   "trong": 5
+  },
+  {
+   "ma": "BM04",
+   "ten": "Bảng theo dõi chi phí",
+   "loai": "bang",
+   "w": [
+    0.5,
+    1.6,
+    1.2,
+    1.2,
+    1.2,
+    1.2,
+    1.4,
+    1.1
+   ],
+   "head": [
+    "TT",
+    "Gói thầu",
+    "Được duyệt (1)",
+    "Hợp đồng (2)",
+    "Phát sinh đã duyệt (3)",
+    "Phát sinh đang chờ (4)",
+    "Dự báo (5) = (2) + (3) + (4) + chưa ký",
+    "Còn lại (1)–(5)"
+   ],
+   "trong": 5
+  },
+  {
+   "ma": "BM05",
+   "ten": "Phiếu kiểm tra hồ sơ thanh toán",
+   "loai": "kiem",
+   "head": [
+    "TT",
+    "Nội dung kiểm tra",
+    "Đạt",
+    "Chưa đạt",
+    "Ghi chú"
+   ],
+   "w": [
+    0.6,
+    5.2,
+    0.9,
+    1.1,
+    1.8
+   ],
+   "rows": [
+    "Giấy đề nghị đúng hợp đồng, đúng kỳ",
+    "TVGS đã xác nhận khối lượng",
+    "Biên bản nghiệm thu đủ, đúng ngày",
+    "Kết quả thí nghiệm đủ, đạt",
+    "Bản vẽ hoàn công phần việc đề nghị thanh toán",
+    "Không còn phiếu không phù hợp chưa đóng",
+    "Đơn giá đúng hợp đồng",
+    "Lũy kế khớp các kỳ trước",
+    "Phát sinh có văn bản duyệt",
+    "Thu hồi tạm ứng, giữ lại, phạt, khấu trừ đúng",
+    "Bảo lãnh, bảo hiểm còn hạn",
+    "Chi phí tách theo nhóm nếu dự án yêu cầu"
+   ],
+   "cuoi": [
+    "Giá trị nhà thầu đề nghị:",
+    "Giá trị TEXO chấp nhận:",
+    "Lý do chênh lệch:"
+   ]
+  },
+  {
+   "ma": "BM06",
+   "ten": "Phiếu yêu cầu làm rõ thiết kế",
+   "loai": "phieu",
+   "rows": [
+    [
+     "Số phiếu, ngày",
+     ""
+    ],
+    [
+     "Nhà thầu, gói thầu",
+     ""
+    ],
+    [
+     "Vị trí, số bản vẽ",
+     ""
+    ],
+    [
+     "Nội dung chưa rõ",
+     ""
+    ],
+    [
+     "Phương án đề xuất",
+     ""
+    ],
+    [
+     "Ngày cần trả lời; ảnh hưởng nếu chậm",
+     ""
+    ],
+    [
+     "Ý kiến TVGS",
+     ""
+    ],
+    [
+     "Trả lời của thiết kế",
+     ""
+    ],
+    [
+     "QLDA: ảnh hưởng chi phí, thời gian",
+     ""
+    ]
+   ]
+  },
+  {
+   "ma": "BM07",
+   "ten": "Kế hoạch 4 tuần",
+   "loai": "bang",
+   "w": [
+    0.6,
+    2.4,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    2.2
+   ],
+   "head": [
+    "TT",
+    "Công việc, khu vực",
+    "Tuần 1",
+    "Tuần 2",
+    "Tuần 3",
+    "Tuần 4",
+    "Điều kiện còn thiếu (bản vẽ, vật tư, mặt bằng, người)"
+   ],
+   "trong": 5
+  },
+  {
+   "ma": "BM08",
+   "ten": "Sổ theo dõi phiếu không phù hợp",
+   "loai": "bang",
+   "w": [
+    0.6,
+    1,
+    2.6,
+    1.4,
+    1.2,
+    1.2,
+    1.2
+   ],
+   "head": [
+    "TT",
+    "Số phiếu",
+    "Nội dung, vị trí",
+    "Nhà thầu",
+    "Ngày lập",
+    "Hạn sửa",
+    "Ngày đóng"
+   ],
+   "trong": 5
+  },
+  {
+   "ma": "BM09",
+   "ten": "Phiếu đánh giá thay đổi, phát sinh",
+   "loai": "phieu",
+   "rows": [
+    [
+     "Số, ngày, bên đề nghị",
+     ""
+    ],
+    [
+     "Nội dung thay đổi",
+     ""
+    ],
+    [
+     "Lý do, sự cần thiết",
+     ""
+    ],
+    [
+     "Điều khoản hợp đồng áp dụng",
+     ""
+    ],
+    [
+     "Khối lượng tăng, giảm (TVGS xác nhận)",
+     ""
+    ],
+    [
+     "Giá trị: đề nghị / TEXO kiểm tra",
+     ""
+    ],
+    [
+     "Ảnh hưởng tiến độ (ngày)",
+     ""
+    ],
+    [
+     "Ảnh hưởng an toàn, chất lượng, gói thầu khác",
+     ""
+    ],
+    [
+     "Phương án khác",
+     ""
+    ],
+    [
+     "Kiến nghị của TEXO",
+     ""
+    ],
+    [
+     "Quyết định của Chủ đầu tư",
+     ""
+    ]
+   ]
+  },
+  {
+   "ma": "BM10",
+   "ten": "Sổ rủi ro",
+   "loai": "ruiro",
+   "w": [
+    0.6,
+    2.8,
+    1,
+    1,
+    3,
+    1.4
+   ],
+   "head": [
+    "TT",
+    "Rủi ro",
+    "Khả năng",
+    "Thiệt hại",
+    "Biện pháp",
+    "Người theo dõi"
+   ]
+  },
+  {
+   "ma": "BM11",
+   "ten": "Danh mục hồ sơ dự án",
+   "loai": "bang",
+   "w": [
+    0.6,
+    2,
+    2.8,
+    1.1,
+    1.3,
+    1.4
+   ],
+   "head": [
+    "TT",
+    "Mã hồ sơ",
+    "Tên hồ sơ",
+    "Lần phát hành",
+    "Ngày",
+    "Tình trạng"
+   ],
+   "trong": 5
+  },
+  {
+   "ma": "BM12",
+   "ten": "Biên bản họp và sổ theo dõi việc",
+   "loai": "bang",
+   "w": [
+    0.6,
+    3.6,
+    1.6,
+    1.2,
+    1.2,
+    1.3
+   ],
+   "head": [
+    "TT",
+    "Việc, kết luận",
+    "Người làm",
+    "Hạn",
+    "Ngày xong",
+    "Tình trạng"
+   ],
+   "trong": 5
+  },
+  {
+   "ma": "BM13",
+   "ten": "Nội dung báo cáo tháng",
+   "loai": "dan",
+   "rows": [
+    "Tóm tắt một trang: tình hình chung, các vấn đề trọng yếu, nội dung cần Chủ đầu tư quyết định và thời hạn",
+    "Tiến độ: kế hoạch, thực tế, số ngày chậm, nguyên nhân, biện pháp",
+    "Thiết kế: bản vẽ phát hành, phiếu làm rõ còn mở",
+    "Chất lượng: nghiệm thu, thí nghiệm, phiếu không phù hợp",
+    "Hợp đồng: vi phạm, khiếu nại, bảo lãnh sắp hết hạn",
+    "Chi phí, thanh toán: bảng BM04, kế hoạch vốn 3 tháng",
+    "Thay đổi, phát sinh: đã duyệt, đang chờ",
+    "An toàn, môi trường, PCCC",
+    "Hồ sơ, thủ tục pháp lý",
+    "Rủi ro và vướng mắc",
+    "Kế hoạch tháng tới",
+    "Ảnh hiện trường có ngày, vị trí"
+   ]
+  }
+ ]
+}

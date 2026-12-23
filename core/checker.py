@@ -87,7 +87,7 @@ def _values(blocks, label_rx):
             if m:
                 v = re.sub(r"\s+", " ", m.group(1)).strip(" .;:")
                 vn = unaccent(v)
-                if v and 4 <= len(v) <= 120 and not re.search(r"texo|chu ky|ten,|giam sat truong|tong giam doc|dai dien|xac nhan", vn) \
+                if v and 4 <= len(v) <= 120 and not re.search(r"texo|chu ky|ten,|giam sat truong|tong giam doc|dai dien|xac nhan|^quyet dinh, phe duyet", vn) \
                         and not re.fullmatch(r"(don vi )?(tu van giam sat|chu dau tu|nha thau.*|tu van thiet ke)", vn.strip()):
                     vals.append(v)
     return vals
@@ -97,6 +97,20 @@ def _norm_name(v):
     v = unaccent(v)
     v = re.sub(r"[^a-z0-9 ]", " ", v)
     return re.sub(r"\s+", " ", v).strip()
+
+
+def _la_khao_sat(blocks, pats):
+    """Tên gói thầu hoặc tiêu đề ở bìa nêu giám sát khảo sát (không xét mục lục, thân bài)."""
+    t = []
+    for b in blocks[:40]:
+        if b["k"] == "p":
+            if b.get("toc") or re.search(r"^m[uụ]c l[uụ]c", b["t"].strip(), re.I):
+                break
+            t.append(b["t"])
+        else:
+            t += [" ".join(" ".join(c) for c in r) for r in b["rows"]]
+    t = unaccent("\n".join(t))
+    return any(re.search(p, t) for p in pats)
 
 
 def check(blocks, meta, opts=None):
@@ -128,6 +142,14 @@ def check(blocks, meta, opts=None):
     # Đề cương không ghi ngày hoặc đã viện dẫn văn bản 2026 → coi như lập sau mốc hiệu lực (áp dụng nghiêm)
     co_vb_2026 = bool(re.search(r"(135/2025/QH15|207/2026/N[ĐD]-CP|217/2026/N[ĐD]-CP|212/2026/N[ĐD]-CP)", ex.full_text(blocks)))
     sau_moc = (ngay is None and dt.date.today() >= moc) or bool(ngay and ngay >= moc) or co_vb_2026 or opts.get("ap_dung_2026", False)
+
+    # --- đề cương giám sát khảo sát phục vụ thiết kế: dùng bộ tiêu chí riêng khai trong khung_tieuchi.json
+    KS = K.get("khao_sat") or {}
+    khao_sat = opts.get("khao_sat")
+    if khao_sat is None:
+        khao_sat = _la_khao_sat(blocks, KS.get("nhan_dien", []))
+    if khao_sat:
+        K["tieu_chi"] = [dict(c, **KS["doi"].get(c["id"], {})) for c in K["tieu_chi"] if c["id"] not in KS["bo"]]
 
     # --- tiêu chí khung
     res = []
@@ -207,6 +229,8 @@ def check(blocks, meta, opts=None):
     expected = set(opts.get("hang_muc") or [])
     hm = []
     for m in LIB:
+        if khao_sat and m["id"] not in ("NANGLUC_KS", "ATLD_KS", "KSDIAHINH", "KHOANKS"):
+            continue                       # đề cương khảo sát không xét hạng mục thi công
         kws = [_rx(k) for k in m["tu_khoa"]]
         in_head = next((h for h, hn in zip(heads, heads_n) if any(k.search(hn) for k in kws) and re.search(r"giam sat|kiem tra|thi cong|lap dat|cong tac|nghiem thu", hn)), None)
         body_hits = sum(len(k.findall(body_n)) for k in kws)
@@ -217,7 +241,7 @@ def check(blocks, meta, opts=None):
             st = "Có nhắc, chưa thành mục chi tiết"
         else:
             st = "Không có"
-        need = m["id"] in expected or (not expected and in_desc and m["nhom"] not in ("Chung",) and m["id"] not in ("TRACDAC", "KHOANKS"))
+        need = m["id"] in expected or (not expected and in_desc and m["nhom"] not in ("Chung",) and m["id"] not in ("TRACDAC", "KHOANKS", "KSDIAHINH"))
         if st == "Không có" and not need:
             continue
         if need and st != "Có mục giám sát chi tiết":
@@ -310,7 +334,7 @@ def check(blocks, meta, opts=None):
 
     from . import version as _v
     _vi = _v.info()
-    return dict(phien_ban=_vi["phien_ban"], pl_ngay=_vi["phap_ly_ngay"], muc_mau=level, muc_mau_tu_nhan=auto_level, ngay=ngay.isoformat() if ngay else None, sau_moc=sau_moc,
+    return dict(khao_sat=bool(khao_sat), phien_ban=_vi["phien_ban"], pl_ngay=_vi["phap_ly_ngay"], muc_mau=level, muc_mau_tu_nhan=auto_level, ngay=ngay.isoformat() if ngay else None, sau_moc=sau_moc,
                 diem=diem, diem_cong=bonus, ket_luan=ket_luan, mau=mau, so_viec_phai_xu_ly=n_high,
                 tieu_chi=res, nhom=K["nhom"], hang_muc=hm, phap_ly=dict(het=het, ra_soat=ra_soat, co_moi=co_moi),
                 chat_luong=chat_luong, meta={k: v for k, v in meta.items() if k != "files"}, files=meta.get("files", []))

@@ -282,7 +282,7 @@
   ],
   [
    "p",
-   "Thời gian làm việc, trực hiện trường và ngoài giờ theo hợp đồng, tiến độ được duyệt và kế hoạch thi công công trường được Ban QLDA/CĐT thống nhất phê duyệt. TVGS dự họp giao ban định kỳ; họp đột xuất khi có nguy cơ ảnh hưởng chất lượng, tiến độ, an toàn, môi trường hoặc giao diện. Biên bản nêu nội dung, đầu mối, thời hạn và trạng thái; vấn đề khẩn cấp báo ngay, không chờ kỳ báo cáo."
+   "Thời gian làm việc, trực hiện trường và ngoài giờ theo hợp đồng, tiến độ được duyệt và kế hoạch thi công công trường được Ban QLDA/CĐT thống nhất phê duyệt. TVGS dự họp giao ban định kỳ; họp đột xuất khi có nguy cơ ảnh hưởng chất lượng, tiến độ, an toàn, môi trường hoặc phần tiếp giáp giữa các nhà thầu. Biên bản nêu nội dung, đầu mối, thời hạn và trạng thái; vấn đề khẩn cấp báo ngay, không chờ kỳ báo cáo."
   ]
  ],
  "dinh_chi": [
@@ -450,7 +450,7 @@
     [
      "Shopdrawing",
      "Từ 02–05 ngày làm việc theo độ phức tạp/số bộ môn và mức độ kỹ thuật.",
-     "Kiểm tra revision, giao diện, căn cứ thiết kế; ghi ý kiến rõ để trình lại."
+     "Kiểm tra lần sửa đổi, phần tiếp giáp giữa các bộ môn, căn cứ thiết kế; ghi ý kiến rõ để trình lại."
     ],
     [
      "Biện pháp thi công / ITP",
@@ -961,7 +961,7 @@
     ],
     [
      "3",
-     "Đo kiểm các thông số trọng yếu; kiểm tra giao diện và công tác che khuất.",
+     "Đo kiểm các thông số trọng yếu; kiểm tra phần tiếp giáp và công tác che khuất.",
      "Tư vấn giám sát TEXO + Nhà thầu",
      "Checklist/phiếu đo/ảnh"
     ],
@@ -1059,7 +1059,7 @@
   ],
   [
    "p",
-   "Nhà thầu lập kế hoạch cuốn chiếu 3–4 tuần và cập nhật hàng tuần, gắn với tiến độ tổng thể/mốc hợp đồng. Thể hiện khu vực, công việc, trình tự/giao diện, khối lượng, nhân lực, thiết bị, vật tư, bản vẽ/shopdrawing, biện pháp, nghiệm thu, ràng buộc và ngày cần quyết định. TVGS rà soát tính khả thi, nhận diện đường găng/rủi ro, cảnh báo sớm, yêu cầu người phụ trách và thời hạn xử lý vướng mắc; công việc chậm phải có biện pháp khôi phục, nguồn lực và mốc kiểm tra hiệu quả."
+   "Nhà thầu lập kế hoạch cuốn chiếu 3–4 tuần và cập nhật hàng tuần, gắn với tiến độ tổng thể/mốc hợp đồng. Thể hiện khu vực, công việc, trình tự, phần tiếp giáp, khối lượng, nhân lực, thiết bị, vật tư, bản vẽ/shopdrawing, biện pháp, nghiệm thu, ràng buộc và ngày cần quyết định. TVGS rà soát tính khả thi, nhận diện đường găng/rủi ro, cảnh báo sớm, yêu cầu người phụ trách và thời hạn xử lý vướng mắc; công việc chậm phải có biện pháp khôi phục, nguồn lực và mốc kiểm tra hiệu quả."
   ],
   [
    "p",
@@ -1083,7 +1083,7 @@
   ],
   [
    "b",
-   "Căn cứ theo dõi: tiến độ tổng thể và tiến độ chi tiết đã được phê duyệt, đường găng, các mốc hợp đồng/mốc bàn giao, quan hệ giữa các công tác, khối lượng kế hoạch và thực hiện, nguồn lực, tình trạng hồ sơ/vật tư/thiết bị và các điểm nghẽn giao diện. Nhà thầu cập nhật dự báo hoàn thành theo dữ liệu thực tế; TVGS đối chiếu tại hiện trường và trong báo cáo định kỳ."
+   "Căn cứ theo dõi: tiến độ tổng thể và tiến độ chi tiết đã được phê duyệt, đường găng, các mốc hợp đồng/mốc bàn giao, quan hệ giữa các công tác, khối lượng kế hoạch và thực hiện, nguồn lực, tình trạng hồ sơ/vật tư/thiết bị và các điểm vướng tại phần tiếp giáp. Nhà thầu cập nhật dự báo hoàn thành theo dữ liệu thực tế; TVGS đối chiếu tại hiện trường và trong báo cáo định kỳ."
   ],
   [
    "b",
@@ -1099,7 +1099,7 @@
   ],
   [
    "b",
-   "Biện pháp xử lý có thể gồm điều chỉnh trình tự/biện pháp thi công, bổ sung hoặc điều chuyển nhân lực và thiết bị, tổ chức thêm ca khi được phép, ưu tiên mua sắm/giao hàng, tháo gỡ vướng mắc mặt bằng/hồ sơ/giao diện và tăng cường kiểm soát năng suất. Mọi giải pháp phải bảo đảm chất lượng, an toàn, môi trường và tuân thủ hợp đồng; thay đổi phạm vi, thiết kế, chi phí hoặc mốc hợp đồng phải được cấp có thẩm quyền chấp thuận trước khi thực hiện."
+   "Biện pháp xử lý có thể gồm điều chỉnh trình tự/biện pháp thi công, bổ sung hoặc điều chuyển nhân lực và thiết bị, tổ chức thêm ca khi được phép, ưu tiên mua sắm/giao hàng, tháo gỡ vướng mắc mặt bằng, hồ sơ, phần tiếp giáp và tăng cường kiểm soát năng suất. Mọi giải pháp phải bảo đảm chất lượng, an toàn, môi trường và tuân thủ hợp đồng; thay đổi phạm vi, thiết kế, chi phí hoặc mốc hợp đồng phải được cấp có thẩm quyền chấp thuận trước khi thực hiện."
   ],
   [
    "b",
@@ -1217,7 +1217,7 @@
   ],
   [
    "p",
-   "Áp dụng đối với hồ sơ khối lượng do nhà thầu lập cho các công việc xây dựng và lắp đặt thiết bị thuộc phạm vi hợp đồng, theo kỳ, giai đoạn, hạng mục hoặc hoàn thành; gồm khối lượng theo hợp đồng và khối lượng phát sinh được kiểm tra, ghi nhận theo căn cứ thực hiện hợp lệ; việc xác nhận khối lượng phát sinh phục vụ thanh toán phải đáp ứng điều kiện tại Mục G.1. Đối tượng kiểm tra gồm số liệu đo bóc/tính toán, xác nhận hiện trường, bản vẽ hoàn công, biên bản nghiệm thu, nhật ký, phiếu giao nhận, kết quả thí nghiệm/kiểm tra và hồ sơ thay đổi có liên quan."
+   "Áp dụng đối với hồ sơ khối lượng do nhà thầu lập cho các công việc xây dựng và lắp đặt thiết bị thuộc phạm vi hợp đồng, theo kỳ, giai đoạn, hạng mục hoặc hoàn thành; gồm khối lượng theo hợp đồng và khối lượng phát sinh được kiểm tra, ghi nhận theo căn cứ thực hiện hợp lệ; việc xác nhận khối lượng phát sinh phục vụ thanh toán phải đáp ứng điều kiện nêu tại mục Khối lượng phát sinh so với hồ sơ thiết kế. Đối tượng kiểm tra gồm số liệu đo bóc/tính toán, xác nhận hiện trường, bản vẽ hoàn công, biên bản nghiệm thu, nhật ký, phiếu giao nhận, kết quả thí nghiệm/kiểm tra và hồ sơ thay đổi có liên quan."
   ],
   [
    "p",
@@ -1301,7 +1301,7 @@
     ],
     [
      "2",
-     "TVGS đối chiếu khối lượng với hợp đồng, phụ lục hợp đồng có hiệu lực, hồ sơ thiết kế, shopdrawing được chấp thuận, hồ sơ nghiệm thu và khối lượng thực tế. Đối với phát sinh, phân biệt ghi nhận khối lượng thi công với xác nhận khối lượng đủ điều kiện thanh toán theo Mục G.1.",
+     "TVGS đối chiếu khối lượng với hợp đồng, phụ lục hợp đồng có hiệu lực, hồ sơ thiết kế, shopdrawing được chấp thuận, hồ sơ nghiệm thu và khối lượng thực tế. Đối với phát sinh, phân biệt ghi nhận khối lượng thi công với xác nhận khối lượng đủ điều kiện thanh toán theo mục Khối lượng phát sinh so với hồ sơ thiết kế.",
      "Tư vấn giám sát TEXO",
      "Bảng kiểm tra/ý kiến"
     ],
@@ -2050,7 +2050,7 @@
   ],
   [
    "b",
-   "Mục tiêu: 0 tai nạn tại dự án thi công."
+   "Mục tiêu: phòng ngừa tai nạn lao động; mọi nguy cơ được nhận diện và có biện pháp kiểm soát trước khi thi công."
   ],
   [
    "b",

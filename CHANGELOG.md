@@ -1,5 +1,29 @@
 # Nhật ký phiên bản – Bộ công cụ Đề cương TVGS
 
+## 1.9.1 – 23/12/2026
+- Đưa bản 1.9.0 vào bộ công cụ và hai app: neo đất, O-cell, BTCT lắp ghép, nền xưởng, mái – tường bao, cầu trục – bệ máy, giám sát khảo sát địa hình, địa chất; hợp nhất kết cấu thép, cáp dự ứng lực; file Word không còn hỏi cập nhật trường, mục lục có số trang
+
+## 1.8.1 – 22/12/2026
+- Đổi nốt 23 dòng TCVN 4085:2011 dẫn mục sang 2025; quy tắc: đề cương xuất ra không in ghi chú về tra cứu hiệu lực
+
+## 1.8.0 – 22/12/2026
+- Rà hiệu lực: tra thêm 113 văn bản, tiêu chuẩn; đổi ký hiệu 10 tiêu chuẩn hết hiệu lực sang bản hiện hành, không sửa nội dung chi tiết; trả lại hai chỗ sửa nội dung của 1.7.0; trang đăng nhập giống app Lập Biên bản Hiện trường
+
+## 1.7.0 – 21/12/2026
+- Cập nhật hiệu lực: thống nhất một bản cho TCVN 9360, 9364, 8859, 5308, 2622, QCVN 06; sửa tần suất thử độ chặt cấp phối đá dăm theo TCVN 8859:2023; app Kiểm tra bắt thêm 6 nhóm bản cũ
+
+## 1.6.0 – 21/12/2026
+- Phiếu thử kín, thử áp, lắp đặt thang máng cáp không còn dồn cột: bề rộng cột tính theo nội dung; in đủ mọi phiếu kiểm tra, tiêu chuẩn của hạng mục (trước chỉ in 4 phiếu đầu). Thêm sổ hiệu lực văn bản, tiêu chuẩn (core/hieu_luc.py, so_hieu_luc.json)
+
+## 1.5.1 – 21/12/2026
+- Đầu trang, chân trang in đủ tên dự án, tên gói thầu, không cắt theo số ký tự; bìa và tờ lót phê duyệt của TVGS, QLDA, bản gộp dùng chung một mẫu; ô gợi ý trên app và file mẫu không còn số liệu của dự án thật
+
+## 1.5.0 – 21/12/2026
+- Hai app có phần QLDA: app Tạo chọn TVGS, QLDA hoặc cả hai (hai tập, một tập), chọn từng đầu mục và biểu mẫu, lưu và mở lại thông tin dự án; app Kiểm tra tự nhận loại đề cương, chấm cả hai phần. Làm sạch thư viện TVGS: dẫn chiếu mục không có, nhận xét riêng của dự án nguồn ở mục tường vây, TCVN 4519:1988, từ "giao diện", câu "0 tai nạn"
+
+## 1.4.0 – 21/12/2026
+- Gộp đề cương QLDA (giai đoạn thực hiện dự án) vào bộ công cụ: lập TVGS, QLDA hoặc cả hai (hai tập, hoặc một tập khi thêm --gop); chấm đề cương QLDA và đề cương gộp, có phiếu Word; phiếu và đề cương không lẫn tên phòng ở đầu trang khi chạy liền nhau; bỏ nhận nhầm ô "Quyết định, phê duyệt" thành tên Chủ đầu tư
+
 ## 1.3.3 – 08/12/2026
 - Gạch đầu dòng ngoài bảng không còn treo dòng: dòng đầu lùi 0,63 cm, các dòng sau về sát lề trái (trước đây thụt theo chữ sau dấu "-", anh em phải sửa tay)
 - Mục "Giải thích và thuật ngữ" (CĐT, TEXO, NT, Ngày) không còn bị đánh số thành tiêu đề 8.1.7…; thay đủ {CDT}, {DU_AN} ở mọi tiêu đề

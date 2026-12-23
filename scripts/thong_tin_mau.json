@@ -1,13 +1,13 @@
 {
- "du_an": "Khu nhà ở cao tầng …",
- "cong_trinh": "Tòa nhà CT1",
+ "du_an": "Tên dự án theo quyết định phê duyệt …",
+ "cong_trinh": "",
  "goi_thau": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị",
- "dia_diem": "Phường …, TP. Hà Nội",
+ "dia_diem": "…",
  "chu_dau_tu": "Công ty Cổ phần …",
  "dai_dien_cdt": "",
  "hop_dong": "Số …/2026/HĐTV ngày …",
- "nguon_von": "Vốn doanh nghiệp",
- "trung_tam": "Trung tâm Tư vấn 10",
+ "nguon_von": "",
+ "trung_tam": "",
  "tvgs_truong": "",
  "thoi_gian": 18,
  "ngay": "2026-10-23",
@@ -23,13 +23,16 @@
  "ket_cau": [
   "BTCT toàn khối"
  ],
+ "neo_dat": false,
+ "o_cell": false,
+ "cau_truc": false,
  "noi_that": false,
  "thang_may": true,
  "tba": true,
  "xlnt": false,
  "ha_tang_ngoai_nha": true,
  "cdt_yeu_cau_cao": false,
- "mo_ta_quy_mo": "Khối đế 2 tầng dịch vụ\nTầng hầm để xe",
+ "mo_ta_quy_mo": "",
  "cac_ben": [
   [
    "Tư vấn thiết kế",
@@ -39,5 +42,5 @@
  "mau": "",
  "hang_muc": [],
  "nhan_su": [],
- "_ghi_chu": "trung_tam chỉ để quản lý nội bộ – không in ra đề cương. Đề cương phát hành chỉ mang tên Công ty Cổ phần TEXO Tư vấn và Đầu tư."
+ "_ghi_chu": "trung_tam chỉ để quản lý nội bộ – không in ra đề cương. Đề cương phát hành chỉ mang tên Công ty Cổ phần TEXO Tư vấn và Đầu tư. neo_dat: có neo đất giữ tường hố đào; o_cell: có cọc thí nghiệm bằng hộp tải trọng; cau_truc: nhà xưởng có cầu trục, bệ máy. ket_cau nhận: BTCT toàn khối, Cáp dự ứng lực, Kết cấu thép, BTCT lắp ghép. Gói khảo sát phục vụ thiết kế: đặt loai_ct là 'Gói chuyên đề – khảo sát địa hình', 'Gói chuyên đề – khoan khảo sát địa chất' hoặc 'Gói chuyên đề – khảo sát địa hình và địa chất'."
 }

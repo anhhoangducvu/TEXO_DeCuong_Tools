@@ -1,0 +1,2418 @@
+{
+ "ghi_chu": "Hạng mục soạn tay – nguồn sửa. Sửa ở đây rồi chạy: python -m core.them_hang_muc ghep",
+ "nguoi_xay_dung": "Hoàng Đức Vũ – Trưởng phòng Kỹ thuật, Công ty CP TEXO Tư vấn và Đầu tư",
+ "hang_muc": [
+  {
+   "id": "NANGLUC_KS",
+   "sau": "NANGLUC",
+   "ten": "Kiểm tra sự phù hợp năng lực của nhà thầu khảo sát",
+   "nhom": "Chung",
+   "tu_khoa": [
+    "năng lực.{0,20}nhà thầu khảo sát"
+   ],
+   "nguon": [
+    "Đề cương giám sát khảo sát địa hình (06/2026)"
+   ],
+   "tieu_chuan_tham_chieu": [],
+   "tieu_chuan": [],
+   "hang": [
+    {
+     "nhom": "",
+     "muc": "Nhiệm vụ khảo sát và phương án kỹ thuật khảo sát",
+     "tc": [
+      "Nghị định số 217/2026/NĐ-CP"
+     ],
+     "hs": [
+      "Phiếu kiểm tra phương án kỹ thuật khảo sát"
+     ],
+     "pp": [
+      "Nhiệm vụ khảo sát do Chủ đầu tư phê duyệt, nêu đủ mục đích, phạm vi, tiêu chuẩn áp dụng, khối lượng, thời gian thực hiện.",
+      "Phương án kỹ thuật do nhà thầu khảo sát lập, phù hợp nhiệm vụ được duyệt, được Chủ đầu tư phê duyệt trước khi triển khai; là căn cứ kiểm tra, nghiệm thu.",
+      "Nội dung phương án phải có: cơ sở lập; thành phần, khối lượng công tác; phương pháp, thiết bị, phòng thí nghiệm; quy chuẩn, tiêu chuẩn áp dụng; tổ chức thực hiện và biện pháp kiểm soát chất lượng; tiến độ; biện pháp bảo đảm an toàn cho người, thiết bị, công trình hạ tầng, công trình lân cận, bảo vệ môi trường, phục hồi hiện trạng.",
+      "TVGS kiểm tra, nêu ý kiến bằng văn bản để Chủ đầu tư xem xét phê duyệt."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "",
+     "muc": "Nhân lực khảo sát",
+     "tc": [
+      "Nghị định số 212/2026/NĐ-CP",
+      "Nghị định số 217/2026/NĐ-CP"
+     ],
+     "hs": [
+      "Biên bản kiểm tra nhân lực"
+     ],
+     "pp": [
+      "Chủ nhiệm khảo sát có chứng chỉ hành nghề khảo sát xây dựng phù hợp lĩnh vực, cấp công trình; đúng người nêu trong hợp đồng, thay đổi phải được Chủ đầu tư chấp thuận.",
+      "Kiểm tra quyết định phân công, sơ đồ tổ chức, danh sách tổ khảo sát; bằng cấp, chứng chỉ của cán bộ kỹ thuật, người vận hành thiết bị; hợp đồng lao động, huấn luyện an toàn, bảo hộ lao động."
+     ],
+     "diem": "RP"
+    },
+    {
+     "nhom": "",
+     "muc": "Máy, thiết bị khảo sát",
+     "tc": [
+      "Nghị định số 217/2026/NĐ-CP",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Biên bản kiểm tra thiết bị"
+     ],
+     "pp": [
+      "Chủng loại, số lượng, tính năng đúng phương án được duyệt và hợp đồng; tình trạng hoạt động tốt; giấy kiểm định, hiệu chuẩn còn hiệu lực đối với thiết bị phải kiểm định, hiệu chuẩn; thay đổi thiết bị phải được chấp thuận."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "",
+     "muc": "Phòng thí nghiệm (khi có thí nghiệm mẫu)",
+     "tc": [
+      "Nghị định số 217/2026/NĐ-CP"
+     ],
+     "hs": [
+      "Biên bản kiểm tra phòng thí nghiệm"
+     ],
+     "pp": [
+      "Phòng thí nghiệm đủ điều kiện hoạt động với các chỉ tiêu cần thí nghiệm; thiết bị còn hạn kiểm định, hiệu chuẩn; đúng phòng thí nghiệm nêu trong phương án được duyệt."
+     ],
+     "diem": "RP"
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "ATLD_KS",
+   "sau": "ATLD",
+   "ten": "Giám sát an toàn lao động, vệ sinh môi trường trong công tác khảo sát",
+   "nhom": "Chung",
+   "tu_khoa": [
+    "an toàn.{0,60}khảo sát"
+   ],
+   "nguon": [
+    "Đề cương giám sát khảo sát địa hình (06/2026)"
+   ],
+   "tieu_chuan_tham_chieu": [],
+   "tieu_chuan": [
+    "QCVN 18:2021/BXD"
+   ],
+   "hang": [
+    {
+     "nhom": "",
+     "muc": "An toàn cho người và thiết bị",
+     "tc": [
+      "Luật An toàn, vệ sinh lao động số 84/2015/QH13",
+      "QCVN 18:2021/BXD"
+     ],
+     "hs": [
+      "Phiếu kiểm tra an toàn"
+     ],
+     "pp": [
+      "Kiểm tra bảo hộ lao động, huấn luyện an toàn, thiết bị sơ cứu, liên lạc của tổ khảo sát.",
+      "Có người cảnh giới, biển báo khi làm việc gần đường giao thông, đường dây điện, khu vực đang hoạt động.",
+      "Có áo phao, phương tiện nổi, phương án cứu hộ khi khảo sát ao hồ, sông suối; có biện pháp riêng ở địa hình dốc, khu vực có nguy cơ sạt trượt; dừng khảo sát ngoài trời khi có giông, sét.",
+      "Thiết bị khoan, máy nổ, thiết bị điện được kiểm tra trước ca; che chắn bộ phận quay; có phương tiện chữa cháy tại vị trí có nhiên liệu."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "",
+     "muc": "Bảo vệ công trình hiện hữu, môi trường, phục hồi hiện trạng",
+     "tc": [
+      "Nghị định số 217/2026/NĐ-CP",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Biên bản xác nhận phục hồi hiện trạng"
+     ],
+     "pp": [
+      "Xác định công trình ngầm, đường ống, cáp trước khi khoan, đào, chôn mốc; bảo vệ mốc, tài sản, cây trồng trong khu vực khảo sát.",
+      "Thu gom dung dịch khoan, mùn khoan, dầu thải, rác; lấp hố khoan, hố đào theo phương án được duyệt; phục hồi hiện trạng và bàn giao mặt bằng sau khảo sát."
+     ],
+     "diem": "WP"
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "OCELL",
+   "sau": "TNCOC",
+   "ten": "Giám sát thí nghiệm cọc bằng hộp tải trọng (O-cell)",
+   "nhom": "Nền móng",
+   "tu_khoa": [
+    "o.?cell",
+    "hộp tải trọng",
+    "hai chiều bằng hộp tải"
+   ],
+   "nguon": [
+    "Đề cương chung 23/12/2026 – cọc thí nghiệm O-cell"
+   ],
+   "tieu_chuan_tham_chieu": [
+    "TCVN 9395:2012 – Cọc khoan nhồi – Thi công và nghiệm thu.",
+    "TCVN 9393:2026 – thí nghiệm cọc tại hiện trường bằng tải trọng tĩnh ép dọc trục; tiêu chuẩn viết cho phương pháp nén từ đầu cọc, với hộp tải trọng dùng làm tham chiếu.",
+    "TCVN 9396:2012 – Cọc khoan nhồi – Xác định tính đồng nhất của bê tông bằng phương pháp xung siêu âm.",
+    "ASTM D8169/D8169M – thí nghiệm tải trọng tĩnh hai chiều; chỉ áp dụng khi Chủ đầu tư, Tư vấn thiết kế chấp thuận.",
+    "Hồ sơ thiết kế, chỉ dẫn kỹ thuật và đề cương thí nghiệm được phê duyệt."
+   ],
+   "tieu_chuan": [
+    "TCVN 9395:2012",
+    "TCVN 9393:2026",
+    "TCVN 9396:2012",
+    "ASTM D8169/D8169M (khi được chấp thuận áp dụng)"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Đề cương thí nghiệm",
+     "tc": [
+      "Hồ sơ thiết kế; hồ sơ khảo sát địa chất"
+     ],
+     "hs": [
+      "Đề cương thí nghiệm được phê duyệt"
+     ],
+     "pp": [
+      "Đề cương được Tư vấn thiết kế thống nhất, Chủ đầu tư phê duyệt trước khi khoan cọc; nêu rõ số lượng, vị trí cọc, tải trọng thí nghiệm lớn nhất, cao độ đặt hộp tải, sơ đồ thiết bị đo, cấp tải, thời gian giữ tải, tiêu chí dừng.",
+      "Cao độ hộp tải được tính theo hồ sơ khảo sát địa chất, sao cho sức kháng phần cọc trên và phần cọc dưới gần cân bằng.",
+      "Đối chiếu yêu cầu của thiết kế với đề cương của đơn vị thí nghiệm về thời gian nghỉ, cấp tải, tiêu chí dừng; có khác nhau thì đề nghị Tư vấn thiết kế chốt trước khi khoan.",
+      "Khi đổi từ nén tĩnh chất tải sang hộp tải trọng phải có văn bản chấp thuận của Tư vấn thiết kế, Chủ đầu tư và bản vẽ cọc thí nghiệm sửa đổi."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Năng lực đơn vị thí nghiệm, phân công thực hiện",
+     "tc": [],
+     "hs": [
+      "Biên bản kiểm tra năng lực"
+     ],
+     "pp": [
+      "Phòng thí nghiệm đủ điều kiện hoạt động với phép thử tương ứng; người thực hiện có kinh nghiệm về thí nghiệm bằng hộp tải trọng.",
+      "Phân công rõ đơn vị khoan cọc, đơn vị lắp thiết bị, đơn vị đo và người ra lệnh dừng thí nghiệm.",
+      "Biện pháp thi công cọc thí nghiệm được duyệt, có bản vẽ gia cường lồng thép tại vị trí hộp tải và cách đưa ống đổ bê tông qua hộp tải."
+     ],
+     "diem": "RP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Hộp tải trọng, kích, đồng hồ áp lực",
+     "tc": [
+      "Đề cương thí nghiệm được duyệt"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu thiết bị; giấy hiệu chuẩn"
+     ],
+     "pp": [
+      "Kiểm tra số lượng kích, sức nâng, hành trình theo đề cương được duyệt; tấm thép trên, dưới có lỗ cho ống đổ bê tông, ống siêu âm và lỗ thoát bê tông.",
+      "Giấy hiệu chuẩn còn hiệu lực, đúng số máy; có biểu đồ quan hệ áp lực – lực; hệ thủy lực không rò rỉ. Không thử áp làm mở hộp tải đã lắp."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Đầu đo biến dạng, thanh đo chuyển vị, dầm chuẩn",
+     "tc": [],
+     "hs": [
+      "Phiếu kiểm tra từng đầu đo"
+     ],
+     "pp": [
+      "Đầu đo đúng chủng loại, số sê-ri, hệ số hiệu chuẩn; đọc thử từng đầu đo, số đọc ban đầu ổn định trước khi lắp.",
+      "Thanh đo thẳng, ống bảo vệ kín, đủ điểm đo tại đầu cọc, tấm trên, tấm dưới hộp tải và mũi cọc theo đề cương.",
+      "Đồng hồ, cảm biến chuyển vị còn hạn hiệu chuẩn, đủ hành trình; dầm chuẩn độc lập với cọc và vùng nền bị ảnh hưởng, được che nắng, gió, mưa."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Gia công lồng thép, lắp hộp tải và thiết bị đo",
+     "tc": [
+      "Bản vẽ cọc thí nghiệm được duyệt"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu lồng thép, hộp tải, thiết bị đo"
+     ],
+     "pp": [
+      "Gia cường vùng hộp tải đúng bản vẽ; cốt thép chủ tại khe tách xử lý theo đề cương để hai phần cọc tách rời khi gia tải.",
+      "Hộp tải đúng cao độ, tâm trùng tâm lồng, mặt hộp vuông góc trục cọc, đủ đường hàn liên kết, có phễu dẫn hướng ống đổ bê tông.",
+      "Đường dầu, dây đo đi dọc cốt chủ, có bảo vệ, chừa độ chùng tại khe tách, có đường dầu dự phòng; đánh số từng dây; thử thông dầu và đọc tín hiệu sau khi lắp."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Nghiệm thu lỗ khoan, hạ lồng thép có hộp tải",
+     "tc": [
+      "TCVN 9395:2012"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu lỗ khoan, hạ lồng thép"
+     ],
+     "pp": [
+      "Đường kính, chiều sâu, độ thẳng đứng, dung dịch khoan, bề dày cặn lắng theo thiết kế và TCVN 9395:2012; đo hình dạng thành hố bằng siêu âm khi đề cương yêu cầu.",
+      "Cẩu nhiều điểm, không để lồng cong tại hộp tải; kiểm tra mối nối lồng, ống siêu âm, thanh đo tại từng đoạn; ghi cao độ thực tế của hộp tải.",
+      "Đọc lại đầu đo và thử thông đường dầu lần hai sau khi hạ lồng."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Đo lại cặn lắng, đổ bê tông",
+     "tc": [
+      "TCVN 9395:2012"
+     ],
+     "hs": [
+      "Phiếu theo dõi đổ bê tông; biên bản lấy mẫu"
+     ],
+     "pp": [
+      "Đo cặn lắng nhiều điểm sau khi hạ lồng, lắp ống đổ; không đạt thì thổi rửa, đo lại đạt mới cho đổ.",
+      "Ống đổ qua được hộp tải trước khi đổ; khống chế tốc độ khi bê tông dâng qua hộp tải; ống đổ luôn ngập trong bê tông; ghi khối lượng theo chiều sâu.",
+      "Lấy thêm mẫu để xác định cường độ bê tông tại ngày thí nghiệm."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Thời gian nghỉ, kiểm tra thân cọc trước thí nghiệm",
+     "tc": [
+      "TCVN 9393:2026",
+      "TCVN 9396:2012"
+     ],
+     "hs": [
+      "Kết quả siêu âm, kết quả nén mẫu"
+     ],
+     "pp": [
+      "Bảo vệ đầu dây, ống dầu, đánh dấu cọc; thời gian nghỉ theo thiết kế, đề cương và TCVN 9393:2026; bê tông đạt cường độ quy định.",
+      "Siêu âm thân cọc trước khi thí nghiệm; nghi có khuyết tật thì báo Tư vấn thiết kế trước khi gia tải.",
+      "Khoan lõi kiểm tra tiếp xúc mũi cọc khi đề cương yêu cầu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Kiểm tra trước khi gia tải, tách hộp tải",
+     "tc": [
+      "Đề cương thí nghiệm được duyệt"
+     ],
+     "hs": [
+      "Phiếu kiểm tra trước khi gia tải"
+     ],
+     "pp": [
+      "Đủ biên bản nghiệm thu các bước trước; ghi số đọc ban đầu của toàn bộ thiết bị; dầm chuẩn ổn định; có vùng cấm và nguồn điện dự phòng.",
+      "Nén thử kiểm tra thiết bị theo đề cương; bơm đến khi hai tấm hộp tải có chuyển vị, ghi áp lực lúc mở, hạ tải và ghi lại số đọc gốc."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Gia tải, giữ tải, dỡ tải",
+     "tc": [
+      "Đề cương thí nghiệm được duyệt; ASTM D8169/D8169M khi áp dụng"
+     ],
+     "hs": [
+      "Bảng số liệu gốc có chữ ký các bên"
+     ],
+     "pp": [
+      "Chứng kiến toàn bộ quá trình; cấp tải, thời gian giữ, tiêu chí ổn định và tiêu chí dừng theo đúng đề cương; không tự thay đổi khi chưa có ý kiến của Tư vấn thiết kế.",
+      "Theo dõi đồng thời áp lực, chuyển vị tấm trên, tấm dưới, đầu cọc, mũi cọc, biến dạng thân cọc và độ ổn định của dầm chuẩn; các bên ký bảng số liệu gốc tại hiện trường."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Báo cáo kết quả, bơm vữa lấp hộp tải",
+     "tc": [],
+     "hs": [
+      "Báo cáo thí nghiệm; ý kiến của Tư vấn thiết kế"
+     ],
+     "pp": [
+      "Báo cáo có số liệu gốc, biểu đồ tải trọng – chuyển vị của hai phần cọc, đường cong nén tương đương ở đầu cọc và cách quy đổi, sức kháng từng lớp đất khi có đầu đo.",
+      "Không dùng độ mở hộp tải thay cho độ lún đầu cọc khi đánh giá.",
+      "Cọc thí nghiệm dùng làm cọc công trình phải bơm vữa lấp khe hộp tải theo quy trình được thiết kế chấp thuận.",
+      "Chỉ thi công cọc đại trà sau khi Tư vấn thiết kế có ý kiến về kết quả thí nghiệm."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ KHI KHÔNG ĐẠT",
+     "muc": "Số liệu, thiết bị hoặc cọc có bất thường",
+     "tc": [],
+     "hs": [
+      "Biên bản hiện trường; phiếu NCR khi cần"
+     ],
+     "pp": [
+      "Áp lực tụt, rò dầu, mất tín hiệu đầu đo, dầm chuẩn xê dịch: tạm dừng, ghi thời điểm, tìm nguyên nhân; chỉ tiếp tục khi các bên thống nhất.",
+      "Một phần cọc đạt giới hạn trước khi đủ tải: dừng theo tiêu chí của đề cương, báo Tư vấn thiết kế đánh giá kết quả và quyết định thí nghiệm bổ sung.",
+      "Đầu đo hỏng, cọc có khuyết tật: lập biên bản, không tự loại số liệu khỏi báo cáo."
+     ]
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "NEODAT",
+   "sau": "TUONGVAY",
+   "ten": "Giám sát thi công neo đất giữ tường vây, tường cừ hố đào",
+   "nhom": "Nền móng",
+   "tu_khoa": [
+    "neo đất",
+    "neo trong đất",
+    "khoan neo"
+   ],
+   "nguon": [
+    "Đề cương chung 23/12/2026 – neo đất",
+    "Đề cương chi tiết tường vây, neo đất"
+   ],
+   "tieu_chuan_tham_chieu": [
+    "TCVN 8870:2011 – Thi công và nghiệm thu neo trong đất dùng trong công trình giao thông vận tải; với hố đào công trình dân dụng chỉ áp dụng khi thiết kế, chỉ dẫn kỹ thuật viện dẫn.",
+    "TCVN 10568:2017 – Bộ neo cáp cường độ cao – Neo tròn T13, T15 và neo dẹt D13, D15.",
+    "TCVN 11971:2018 – Vữa chèn cáp dự ứng lực; ASTM A416/A416M – cáp thép bảy sợi; áp dụng khi thiết kế chỉ định.",
+    "QCVN 18:2021/BXD – An toàn trong thi công xây dựng; hồ sơ thiết kế, chỉ dẫn kỹ thuật, biện pháp và kế hoạch kiểm tra, thí nghiệm được duyệt."
+   ],
+   "tieu_chuan": [
+    "TCVN 8870:2011 (khi thiết kế viện dẫn)",
+    "TCVN 10568:2017",
+    "TCVN 11971:2018 (khi thiết kế viện dẫn)",
+    "ASTM A416/A416M (khi thiết kế chỉ định)",
+    "TCVN 9398:2026"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Hồ sơ thiết kế neo, biện pháp thi công",
+     "tc": [
+      "Hồ sơ thiết kế; biện pháp thi công được duyệt"
+     ],
+     "hs": [
+      "Biên bản kiểm tra biện pháp thi công"
+     ],
+     "pp": [
+      "Thiết kế neo được phê duyệt, nêu rõ loại neo tạm hoặc lâu dài, vị trí, góc nghiêng, chiều dài đoạn tự do, chiều dài bầu neo, tải trọng thiết kế, tải trọng khóa, tải trọng thử.",
+      "Trình tự đào đất – khoan neo – căng kéo được chấp thuận và phù hợp với sơ đồ tính hố đào.",
+      "Đề cương thí nghiệm neo được phê duyệt trước khi khoan neo thử."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Khảo sát lân cận, quan trắc ban đầu",
+     "tc": [],
+     "hs": [
+      "Biên bản khảo sát hiện trạng; số liệu quan trắc ban đầu"
+     ],
+     "pp": [
+      "Khảo sát công trình ngầm, móng, hầm của công trình lân cận trên hướng khoan; neo đi vào phạm vi đất liền kề phải có văn bản thỏa thuận.",
+      "Hệ thống quan trắc tường, mực nước ngầm, công trình lân cận đã lắp và có số đọc ban đầu trước khi đào."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Cáp, thanh neo, đầu neo, nêm, bản đệm",
+     "tc": [
+      "ASTM A416/A416M khi thiết kế chỉ định",
+      "TCVN 10568:2017"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu, biên bản lấy mẫu vật liệu"
+     ],
+     "pp": [
+      "Đường kính, số tao, giới hạn bền, giới hạn chảy, độ giãn dài đúng thiết kế; chứng chỉ theo lô; lấy mẫu thí nghiệm theo chỉ dẫn kỹ thuật, tiêu chuẩn sản phẩm.",
+      "Cáp không gỉ rỗ, không dập xoắn; bảo quản nơi khô, có mái che; không cắt bằng hồ quang.",
+      "Đầu neo, nêm đúng loại cáp, không nứt, không gỉ; độ cứng và hiệu suất neo theo TCVN 10568:2017 hoặc chỉ dẫn kỹ thuật."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Vữa xi măng, phụ gia, phụ kiện bó neo",
+     "tc": [
+      "TCVN 8870:2011",
+      "TCVN 11971:2018 khi thiết kế viện dẫn"
+     ],
+     "hs": [
+      "Kết quả thí nghiệm cấp phối"
+     ],
+     "pp": [
+      "Cấp phối vữa được duyệt qua thí nghiệm: tỷ lệ nước/xi măng, độ chảy, độ tách nước, cường độ theo thiết kế.",
+      "Phụ gia được chấp thuận trước khi dùng; không dùng phụ gia đông cứng nhanh gốc CaCl2 hoặc loại gây ăn mòn thép.",
+      "Ống bọc kín đoạn tự do; con kê định tâm, ống bơm vữa đủ số lượng, đủ chiều dài."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Máy khoan, máy bơm vữa, kích, đồng hồ",
+     "tc": [],
+     "hs": [
+      "Giấy hiệu chuẩn, kiểm định"
+     ],
+     "pp": [
+      "Kích và đồng hồ hiệu chuẩn cùng bộ, còn hiệu lực, đúng số máy; hành trình kích, dải đo phù hợp tải thử; máy khoan, máy bơm phù hợp biện pháp được duyệt."
+     ],
+     "diem": "RP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Đào đến cao độ tầng neo, định vị lỗ khoan",
+     "tc": [
+      "TCVN 9398:2026",
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu cao độ đào, định vị neo"
+     ],
+     "pp": [
+      "Không đào vượt cao độ quy định trong biện pháp; mặt bằng máy khoan ổn định, thoát nước tốt.",
+      "Kiểm tra vị trí, cao độ, góc nghiêng, góc bằng của từng lỗ bằng máy toàn đạc, thước đo góc; sai số theo thiết kế, chỉ dẫn kỹ thuật."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Khoan qua tường, khoan tạo lỗ, làm sạch lỗ",
+     "tc": [
+      "TCVN 8870:2011",
+      "Biện pháp thi công được duyệt"
+     ],
+     "hs": [
+      "Nhật ký khoan từng neo"
+     ],
+     "pp": [
+      "Xác định cốt thép tường, ống chờ trước khi khoan rút lõi; không cắt cốt chủ khi thiết kế chưa chấp thuận; có nắp hoặc van chặn nước, cát tại miệng lỗ.",
+      "Đường kính, chiều dài không nhỏ hơn thiết kế; ghi nhật ký lớp đất, nước ngầm, mất nước, sập thành; dùng ống vách khi đất dễ sạt.",
+      "Thổi rửa sạch mùn khoan, kiểm tra lại chiều dài sau khi làm sạch; thí nghiệm ép nước khi thiết kế yêu cầu."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Gia công, lắp đặt bó neo",
+     "tc": [
+      "TCVN 8870:2011"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu bó neo"
+     ],
+     "pp": [
+      "Nghiệm thu từng bó trước khi lắp: chiều dài đoạn tự do, đoạn bầu, đoạn chờ căng; ống bọc đoạn tự do bịt kín hai đầu; con kê, ống vữa đúng vị trí; chống ăn mòn theo loại neo.",
+      "Kiểm tra lại lỗ khoan ngay trước khi lắp; đưa bó neo vào đều tay, không xoắn, không rách ống bọc, đủ chiều sâu; ống bơm vữa thông suốt sau khi lắp."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Bơm vữa",
+     "tc": [
+      "TCVN 8870:2011",
+      "Cấp phối, biện pháp được duyệt"
+     ],
+     "hs": [
+      "Phiếu bơm vữa từng neo; biên bản lấy mẫu"
+     ],
+     "pp": [
+      "Trộn bằng máy, cân đong đúng cấp phối, lọc bỏ cục vón; đo độ chảy, lấy mẫu theo tần suất được duyệt.",
+      "Bơm liên tục từ đáy lỗ ra đến khi vữa đặc trào miệng lỗ; miệng ống bơm luôn ngập trong vữa; bù vữa sau khi rút ống vách; bơm lần hai khi thiết kế yêu cầu.",
+      "Ghi lượng vữa, áp lực, thời gian và so với thể tích lỗ; lượng vữa tăng bất thường thì dừng, tìm nguyên nhân."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Chờ vữa đạt cường độ, lắp đầu neo",
+     "tc": [
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Kết quả nén mẫu vữa"
+     ],
+     "pp": [
+      "Chỉ căng kéo khi vữa và dầm biên đạt cường độ thiết kế quy định; trong thời gian chờ không rung, không va chạm đầu neo.",
+      "Bản đệm vuông góc trục neo, tiếp xúc kín với tường hoặc dầm biên; lỗ côn, nêm sạch."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Căng kéo, khóa neo",
+     "tc": [
+      "Hồ sơ thiết kế; đề cương thí nghiệm neo",
+      "QCVN 18:2021/BXD"
+     ],
+     "hs": [
+      "Phiếu căng kéo từng neo"
+     ],
+     "pp": [
+      "Đúng trình tự, cấp lực, thời gian giữ tải theo thiết kế, đề cương; ghi lực và độ giãn dài từng cấp, so với trị số tính toán; đo độ tụt nêm, ghi lực khóa.",
+      "Khi so sánh phải tách phần chuyển vị dư, biến dạng của bản đệm, dầm biên khỏi độ giãn dài đàn hồi.",
+      "Rào vùng sau kích; không ai đứng theo trục neo phía sau kích; sàn thao tác, giá treo kích chắc chắn."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Cho đào tầng tiếp theo, bảo vệ đầu neo, tháo neo",
+     "tc": [
+      "Biện pháp thi công được duyệt"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu cho phép đào tầng tiếp theo"
+     ],
+     "pp": [
+      "Chỉ đào khi các neo của phân đoạn đã nghiệm thu, khóa đủ lực; phiếu cho đào ghi số hiệu neo và kết quả nén vữa kèm theo.",
+      "Neo lâu dài: bịt vữa, chụp bảo vệ chống gỉ. Neo tạm: chỉ xả lực, tháo khi kết cấu thay thế đủ khả năng chịu lực và theo trình tự thiết kế."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Neo thí nghiệm trước khi thi công đại trà",
+     "tc": [
+      "Đề cương thí nghiệm được duyệt"
+     ],
+     "hs": [
+      "Báo cáo neo thí nghiệm"
+     ],
+     "pp": [
+      "Số lượng, vị trí, tải trọng lớn nhất theo thiết kế, đề cương; cùng địa chất, cùng công nghệ với neo đại trà; chứng kiến toàn bộ.",
+      "Tư vấn thiết kế đánh giá kết quả, điều chỉnh chiều dài bầu neo khi cần rồi mới thi công đại trà."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Thí nghiệm nghiệm thu neo đại trà, theo dõi lực neo",
+     "tc": [
+      "Đề cương thí nghiệm, phương án quan trắc được duyệt"
+     ],
+     "hs": [
+      "Biên bản thí nghiệm nghiệm thu; báo cáo quan trắc"
+     ],
+     "pp": [
+      "Mọi neo được gia tải kiểm tra trước khi khóa, trừ khi thiết kế quy định khác; kết luận đạt khi đủ ba điều kiện: đạt tải thử, chuyển vị theo thời gian ổn định, độ giãn dài đàn hồi nằm trong giới hạn của thiết kế.",
+      "Thí nghiệm từ biến khi thiết kế yêu cầu, nhất là neo trong đất sét hoặc neo lâu dài.",
+      "Lắp thiết bị đo lực ở các neo do thiết kế quan trắc chỉ định; đọc theo từng giai đoạn đào."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ KHI KHÔNG ĐẠT",
+     "muc": "Neo không đạt, nước hoặc cát chảy qua lỗ neo, lực neo thay đổi",
+     "tc": [],
+     "hs": [
+      "Biên bản hiện trường; phiếu NCR"
+     ],
+     "pp": [
+      "Neo không đạt tải thử hoặc độ giãn dài ngoài giới hạn: không khóa ở tải thiết kế; kiểm tra kích, nêm, đoạn tự do; Tư vấn thiết kế quyết định hạ tải, bơm lại hoặc khoan bổ sung; tăng số neo kiểm tra trong khu vực.",
+      "Nước, cát chảy vào hố đào: dừng khoan, bịt lỗ ngay, bơm vữa xử lý, tăng tần suất quan trắc lún mặt đất.",
+      "Lực neo vượt ngưỡng cảnh báo: dừng đào phân đoạn liên quan, báo Tư vấn thiết kế. Vướng công trình ngầm: dừng khoan, chỉ đổi vị trí, góc khi thiết kế chấp thuận."
+     ]
+    },
+    {
+     "nhom": "HỒ SƠ",
+     "muc": "Hồ sơ nghiệm thu và hoàn công",
+     "tc": [],
+     "hs": [],
+     "pp": [
+      "Thiết kế neo, biện pháp, đề cương thí nghiệm; chứng chỉ, kết quả thí nghiệm cáp, đầu neo, vữa; hiệu chuẩn kích; nhật ký khoan, phiếu bơm vữa, phiếu căng kéo từng neo; báo cáo thí nghiệm; báo cáo quan trắc; bản vẽ hoàn công vị trí, chiều dài, lực khóa."
+     ]
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "DUL",
+   "sau": "",
+   "ten": "Giám sát thi công cáp dự ứng lực",
+   "nhom": "Kết cấu",
+   "tu_khoa": [
+    "dự ứng lực",
+    "ứng lực trước",
+    "\\bdul\\b"
+   ],
+   "nguon": [
+    "TT09 – dự án Đà Nẵng (10/2026)",
+    "Đề cương chung 23/12/2026 – cáp dự ứng lực"
+   ],
+   "tieu_chuan_tham_chieu": [
+    "TCVN 5574:2018 - Kết cấu bê tông và bê tông cốt thép - Yêu cầu thiết kế; dùng để hiểu yêu cầu thiết kế khi kiểm tra.",
+    "TCVN 4453:1995 chỉ tham khảo cho cốp pha, cốt thép thường; không dùng quy định tháo cốp pha của tiêu chuẩn này cho kết cấu ứng lực trước.",
+    "TCVN 6284-1:1997 và TCVN 6284-4:1997 - thép cốt bê tông dự ứng lực và dảnh; ASTM A416/A416M; áp dụng theo đúng loại cáp được thiết kế, phê duyệt.",
+    "TCVN 10568:2017 - Bộ neo cáp cường độ cao; chỉ áp dụng khi loại neo, tao cáp và kích thước thuộc phạm vi tiêu chuẩn.",
+    "TCVN 11971:2018 - Vữa chèn cáp dự ứng lực; chỉ áp dụng cho hệ cáp căng sau có bám dính.",
+    "QCVN 18:2021/BXD về an toàn trong thi công xây dựng; hồ sơ thiết kế, chỉ dẫn kỹ thuật, biện pháp, kế hoạch kiểm tra, thí nghiệm và tài liệu của hệ cáp, neo được phê duyệt."
+   ],
+   "tieu_chuan": [
+    "TCVN 5574:2018",
+    "TCVN 6284-1:1997 và TCVN 6284-4:1997",
+    "ASTM A416/A416M (khi thiết kế chỉ định)",
+    "TCVN 10568:2017",
+    "TCVN 11971:2018",
+    "TCVN 8828:2011",
+    "QCVN 18:2021"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Hồ sơ, thiết kế và điều kiện trước thi công",
+     "tc": [
+      "Hồ sơ thiết kế, chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Biên bản kiểm tra hồ sơ, biện pháp"
+     ],
+     "pp": [
+      "Bản vẽ thi công cáp được duyệt: mặt bằng, cao độ cáp, loại neo, trình tự và lực kéo, độ giãn dài tính toán từng đường cáp.",
+      "Các trị số cường độ bê tông khi kéo, dung sai cao độ cáp, dung sai độ giãn dài phải ghi thống nhất trong bản vẽ, biện pháp và kế hoạch kiểm tra, thí nghiệm; còn khác nhau thì đề nghị Tư vấn thiết kế chốt trước lần kéo đầu tiên.",
+      "Biện pháp thi công, tính toán hệ chống đỡ, kể cả tải trọng phân bố lại sau khi kéo căng, được chấp thuận.",
+      "Lỗ mở, ống chờ cơ điện đã phối hợp với đường cáp."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Năng lực nhà thầu dự ứng lực",
+     "tc": [],
+     "hs": [
+      "Biên bản kiểm tra năng lực"
+     ],
+     "pp": [
+      "Kiểm tra năng lực đơn vị thi công, danh sách thợ kéo căng đã huấn luyện kỹ thuật và an toàn, người chỉ huy kéo căng."
+     ],
+     "diem": "RP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Cáp dự ứng lực",
+     "tc": [
+      "TCVN 6284-1:1997, TCVN 6284-4:1997",
+      "ASTM A416/A416M khi thiết kế chỉ định"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu, lấy mẫu vật liệu"
+     ],
+     "pp": [
+      "Chứng chỉ khớp số cuộn, số lô; đường kính, diện tích, giới hạn chảy, lực kéo đứt, mô đun đàn hồi, độ chùng theo thiết kế; lấy mẫu theo chỉ dẫn kỹ thuật hoặc kế hoạch thí nghiệm được duyệt.",
+      "Kê cao, che kín, khô sạch; loại bỏ cáp gỉ rỗ, dập, xoắn, xước hoặc nhiễm bẩn."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Neo, nêm, ống gen và phụ kiện",
+     "tc": [
+      "TCVN 10568:2017"
+     ],
+     "hs": [
+      "Chứng chỉ, kết quả thí nghiệm theo lô"
+     ],
+     "pp": [
+      "Đồng bộ với loại cáp; ren, lỗ côn sạch, không nứt; độ cứng, hiệu suất neo theo TCVN 10568:2017.",
+      "Ống gen không thủng, không móp, đủ tiết diện để luồn cáp và bơm vữa, mối nối kín; con kê đúng chiều cao từng vị trí; van bơm có nắp; lò xo, lưới thép gia cường đầu neo đúng bản vẽ."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Vữa bơm ống gen",
+     "tc": [
+      "TCVN 11971:2018"
+     ],
+     "hs": [
+      "Kết quả thí nghiệm cấp phối"
+     ],
+     "pp": [
+      "Cấp phối được duyệt qua thí nghiệm: độ chảy, độ tách nước, thay đổi thể tích, cường độ, hàm lượng ion clo theo TCVN 11971:2018 và chỉ dẫn kỹ thuật."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Thiết bị kéo và hiệu chuẩn",
+     "tc": [],
+     "hs": [
+      "Giấy hiệu chuẩn"
+     ],
+     "pp": [
+      "Kích, bơm, đồng hồ hiệu chuẩn cùng bộ, còn hiệu lực trong suốt thời gian kéo; đối chiếu bảng quan hệ áp lực – lực kéo của đúng tổ hợp kích, đồng hồ trước khi sử dụng."
+     ],
+     "diem": "RP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Định vị đường cáp, lắp ống gen, neo và thép gia cường",
+     "tc": [
+      "Bản vẽ cáp được duyệt"
+     ],
+     "hs": [
+      "Phiếu kiểm tra cao độ cáp"
+     ],
+     "pp": [
+      "Cốp pha, cốt thép lớp dưới đã nghiệm thu; đánh dấu trục cáp, vị trí con kê, tên đường cáp, đầu kéo, đầu chết trên cốp pha.",
+      "Kiểm tra tim, cao độ, đường cong cáp, bán kính uốn, khoảng cách con kê; đo tại mọi điểm cao nhất, thấp nhất và xác suất điểm giữa; sai lệch theo thiết kế, chú ý phương đứng.",
+      "Thân neo vuông góc trục cáp, bắt chặt vào cốp pha thành, lỗ bơm vữa quay lên, khe hở bịt kín; đủ thép gia cường vùng neo."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Luồn cáp và cố định",
+     "tc": [],
+     "hs": [
+      "Nhật ký luồn cáp"
+     ],
+     "pp": [
+      "Đối chiếu số lượng tao, mã tuyến, chiều dài, ghi số cuộn dùng cho từng đường cáp; cắt bằng máy cắt mài, không dùng hồ quang, ô xy; không làm gập, xoắn, xước cáp; đủ đoạn chờ kéo và bịt bảo vệ đầu chờ."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Nghiệm thu trước khi đổ bê tông",
+     "tc": [],
+     "hs": [
+      "Biên bản nghiệm thu trước khi đổ bê tông"
+     ],
+     "pp": [
+      "Kiểm tra chung các bên: cáp, ống gen, neo, thép gia cường, lỗ bơm, lỗ thoát khí, cốt thép, ống cơ điện, chi tiết chờ; ống cơ điện không kê lên cáp; ống gen hỏng phải thay hoặc bọc kín.",
+      "Kiểm tra lại cao độ cáp ngay trước khi đổ; chụp ảnh, ghi số đo phần bị che khuất."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Đổ và bảo dưỡng bê tông",
+     "tc": [
+      "TCVN 8828:2011",
+      "Chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Phiếu theo dõi đổ bê tông; biên bản lấy mẫu"
+     ],
+     "pp": [
+      "Có người trực cáp; không đổ thẳng vào ống gen, không giẫm lên cáp; đầm kỹ vùng đầu neo, không chạm ống.",
+      "Lấy thêm tổ mẫu bảo dưỡng cùng điều kiện với kết cấu để xác định cường độ khi kéo căng; bảo dưỡng ẩm theo TCVN 8828:2011."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Điều kiện và trình tự kéo căng",
+     "tc": [
+      "Hồ sơ thiết kế",
+      "QCVN 18:2021/BXD"
+     ],
+     "hs": [
+      "Phiếu cho phép kéo căng"
+     ],
+     "pp": [
+      "Chỉ kéo khi có phiếu cho phép kéo kèm kết quả nén mẫu đạt cường độ thiết kế quy định; vùng neo không rỗ, hốc neo sạch.",
+      "Kéo khử chùng, đánh dấu, rồi kéo đúng trình tự, cấp lực, tính đối xứng trong hồ sơ được duyệt.",
+      "Lập vùng cấm sau kích, sau đầu neo; sàn thao tác chắc chắn."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Kiểm soát lực kéo và độ giãn dài",
+     "tc": [
+      "Hồ sơ thiết kế",
+      "TCVN 5574:2018"
+     ],
+     "hs": [
+      "Phiếu kéo căng, bảng độ giãn dài"
+     ],
+     "pp": [
+      "Ghi áp lực, lực quy đổi, độ giãn dài từng cấp, độ tụt nêm từng tao, thời gian, mã tuyến, người thực hiện; quy đổi về toàn bộ lực kéo khi đánh dấu sau bước khử chùng.",
+      "Lập bảng so sánh với trị số tính toán ngay trong ngày kéo; giới hạn sai lệch theo thiết kế.",
+      "Không kéo quá lực để bù độ giãn dài thiếu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Cắt cáp thừa, xử lý đầu neo",
+     "tc": [],
+     "hs": [
+      "Biên bản chấp thuận kết quả kéo"
+     ],
+     "pp": [
+      "Chỉ cắt khi kết quả kéo căng được chấp thuận; cắt cơ học, chừa đoạn theo quy định của nhà cung cấp neo; làm sạch, chống ăn mòn và bịt hốc neo bằng vữa không co theo thiết kế."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Bơm vữa ống gen (hệ có bám dính)",
+     "tc": [
+      "TCVN 11971:2018"
+     ],
+     "hs": [
+      "Phiếu bơm vữa từng đường cáp; kết quả nén mẫu"
+     ],
+     "pp": [
+      "Bơm sớm sau khi chấp thuận kết quả kéo, trong thời hạn của biện pháp được duyệt; thổi thông ống trước khi bơm; đo độ chảy, lấy mẫu mỗi đợt.",
+      "Bơm liên tục từ một đầu đến khi vữa ra các van đặc như vữa trong máy trộn; đóng lần lượt các van, giữ áp rồi khóa; so lượng vữa với thể tích tính toán.",
+      "Với cáp không bám dính: không bơm vữa, kiểm tra thêm vỏ bọc và mỡ bảo vệ theo chỉ dẫn kỹ thuật."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Tháo cây chống, chống lại",
+     "tc": [
+      "Biện pháp thi công được duyệt"
+     ],
+     "hs": [
+      "Lệnh cho tháo chống"
+     ],
+     "pp": [
+      "Tháo theo thiết kế và trình tự kéo căng, chỉ khi có lệnh; không tháo khi chưa kéo xong phân đoạn; chống lại đúng vị trí, số tầng được chấp thuận; không chất vật liệu vượt tải."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Nghiệm thu kéo căng, bơm vữa, kiểm tra kết cấu sau kéo",
+     "tc": [],
+     "hs": [
+      "Biên bản nghiệm thu công việc"
+     ],
+     "pp": [
+      "Đối chiếu phiếu kéo với biểu đồ hiệu chuẩn kích, phiếu bơm, cường độ mẫu vữa; quan sát vết nứt vùng đầu neo, đo độ võng, độ vồng; lập bản đồ vết nứt nếu có."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ KHI KHÔNG ĐẠT",
+     "muc": "Rỗ vùng neo, độ giãn dài ngoài giới hạn, đứt cáp, tắc ống",
+     "tc": [],
+     "hs": [
+      "Phiếu NCR; ý kiến Tư vấn thiết kế"
+     ],
+     "pp": [
+      "Rỗ bê tông vùng đầu neo: không kéo; xử lý bằng vật liệu được duyệt, đạt cường độ mới kéo.",
+      "Độ giãn dài ngoài giới hạn: dừng, kiểm tra kích, đồng hồ, chiều dài cáp, ma sát, đầu chết; Tư vấn thiết kế quyết định biện pháp.",
+      "Đứt, tuột tao cáp: khoanh vùng, dừng kéo; Tư vấn thiết kế kiểm tra khả năng chịu lực và phương án bù.",
+      "Tắc ống khi bơm: bơm từ van kế tiếp theo biện pháp được duyệt; đường cáp chưa đầy vữa phải lập biên bản, xử lý riêng."
+     ]
+    },
+    {
+     "nhom": "HỒ SƠ",
+     "muc": "Hồ sơ nghiệm thu và hoàn công",
+     "tc": [],
+     "hs": [],
+     "pp": [
+      "Phê duyệt vật liệu, hệ neo; chứng chỉ, kết quả thử, hiệu chuẩn; biên bản nghiệm thu trước đổ; phiếu cho phép kéo, phiếu kéo, bảng độ giãn dài; phiếu bơm vữa, kết quả mẫu; hồ sơ xử lý sai lệch; bản vẽ hoàn công đường cáp và vùng cấm khoan, đục giao cho nhà thầu cơ điện, hoàn thiện, đơn vị vận hành."
+     ]
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "LAPGHEP",
+   "sau": "BTCT",
+   "ten": "Giám sát thi công kết cấu bê tông cốt thép lắp ghép",
+   "nhom": "Kết cấu",
+   "tu_khoa": [
+    "lắp ghép",
+    "đúc sẵn.{0,30}lắp dựng",
+    "\\bprecast\\b"
+   ],
+   "nguon": [
+    "Đề cương chung 23/12/2026 – BTCT lắp ghép"
+   ],
+   "tieu_chuan_tham_chieu": [
+    "TCVN 9115:2019 – Kết cấu bê tông và bê tông cốt thép lắp ghép – Thi công và nghiệm thu.",
+    "TCVN 9114:2019 – Sản phẩm bê tông ứng lực trước – Yêu cầu kỹ thuật và kiểm tra chấp nhận; áp dụng với cấu kiện ứng lực trước.",
+    "TCVN 9204:2012 – Vữa xi măng khô trộn sẵn không co.",
+    "TCVN 4453:1995 chỉ áp dụng cho phần bê tông đổ tại chỗ không ứng lực trước.",
+    "QCVN 18:2021/BXD – An toàn trong thi công xây dựng; hồ sơ thiết kế, chỉ dẫn kỹ thuật được duyệt."
+   ],
+   "tieu_chuan": [
+    "TCVN 9115:2019",
+    "TCVN 9114:2019",
+    "TCVN 9204:2012",
+    "TCVN 1651-1:2018, TCVN 1651-2:2018",
+    "TCVN 3105:2022, TCVN 3106:2022",
+    "TCVN 8828:2011",
+    "TCVN 9398:2026"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Bản vẽ cấu kiện, bản vẽ lắp dựng, chi tiết mối nối",
+     "tc": [
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Danh mục bản vẽ được duyệt"
+     ],
+     "pp": [
+      "Bản vẽ được duyệt, có vị trí móc cẩu, điểm kê, thép chờ, lỗ chờ, chi tiết đặt sẵn.",
+      "Móng, gối tựa đã nghiệm thu, có bản vẽ hoàn công tim, cao độ, thép chờ."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Biện pháp lắp ghép, làm mẫu mối nối",
+     "tc": [
+      "TCVN 9115:2019",
+      "QCVN 18:2021/BXD"
+     ],
+     "hs": [
+      "Biện pháp được duyệt; biên bản nghiệm thu mối nối mẫu"
+     ],
+     "pp": [
+      "Biện pháp nêu trình tự lắp, tầm với và sức nâng cần trục tại từng vị trí, chống đỡ tạm, trị số cường độ cho từng giai đoạn tháo chống, lắp tiếp, chất tải.",
+      "Lắp thử hoặc làm mẫu một mối nối đại diện trước khi thi công hàng loạt.",
+      "Thiết bị nâng, cáp cẩu, đòn nâng có kiểm định còn hiệu lực; thợ lắp ghép, thợ hàn, thợ rót vữa được huấn luyện, có chứng chỉ phù hợp."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Năng lực nhà máy sản xuất cấu kiện",
+     "tc": [],
+     "hs": [
+      "Biên bản kiểm tra nhà máy"
+     ],
+     "pp": [
+      "Kiểm tra trạm trộn, khuôn, bệ căng (nếu có), phòng thí nghiệm, quy trình kiểm soát chất lượng; giám sát sản xuất tại nhà máy khi hợp đồng TVGS có phạm vi này."
+     ],
+     "diem": "RP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Cấu kiện đúc sẵn",
+     "tc": [
+      "TCVN 9115:2019",
+      "TCVN 9114:2019 với cấu kiện ứng lực trước"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu cấu kiện"
+     ],
+     "pp": [
+      "Có chứng nhận xuất xưởng, ký hiệu, ngày đúc; đủ cường độ để vận chuyển, lắp ghép.",
+      "Kiểm tra ngoại quan toàn bộ, đo kích thước xác suất theo lô; thép chờ, lỗ chờ, chi tiết đặt sẵn đúng bản vẽ; không nứt, sứt quá giới hạn."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Vữa không co, bê tông chèn, ống nối, bản mã, gối kê",
+     "tc": [
+      "TCVN 9204:2012",
+      "Chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Chứng chỉ, kết quả thí nghiệm"
+     ],
+     "pp": [
+      "Vữa, bê tông chèn đúng sản phẩm, cấp phối được duyệt; thí nghiệm độ chảy, độ tách nước, cường độ, thay đổi chiều cao; lấy mẫu theo ca.",
+      "Ống nối, thép nối đúng hệ nối được duyệt, có kết quả kéo mẫu mối nối.",
+      "Vật liệu hàn, bản mã, sơn chống gỉ, gối kê, vật liệu chèn khe đúng thiết kế, có chứng chỉ."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Vận chuyển, xếp kho",
+     "tc": [
+      "TCVN 9115:2019"
+     ],
+     "hs": [],
+     "pp": [
+      "Kê đúng điểm, các lớp kê thẳng hàng; lối đi, khoảng cách giữa các chồng theo biện pháp được duyệt và TCVN 9115:2019; tấm tường xếp trên giá chuyên dụng; không xếp trên đường cần trục."
+     ],
+     "diem": "RP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Định vị trục, cao độ",
+     "tc": [
+      "TCVN 9398:2026"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu định vị"
+     ],
+     "pp": [
+      "Kiểm tra trục, cao độ gối, vị trí và chiều dài thép chờ; vạch dấu trên cấu kiện và kết cấu đỡ; ghi rõ hướng lắp với cấu kiện dễ nhầm chiều."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Cẩu lắp",
+     "tc": [
+      "QCVN 18:2021/BXD",
+      "Biện pháp được duyệt"
+     ],
+     "hs": [
+      "Nhật ký lắp ghép"
+     ],
+     "pp": [
+      "Móc cẩu, góc cáp, đòn nâng theo biện pháp; không ai đứng dưới cấu kiện; chỉ tháo cẩu khi cấu kiện đã định vị và cố định tạm chắc chắn.",
+      "Giám sát liên tục ngày đầu, sau đó theo từng ca; cuối ca mọi cấu kiện đã lắp phải được cố định, không để treo hoặc tựa tạm qua đêm."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Lắp cột, tường, vách",
+     "tc": [
+      "TCVN 9115:2019"
+     ],
+     "hs": [
+      "Phiếu kiểm tra từng cấu kiện"
+     ],
+     "pp": [
+      "Đúng ký hiệu, hướng; tấm đệm chỉnh cao độ; độ thẳng đứng theo hai phương; đủ thanh chống xiên; khe hở đứng, ngang; thép chờ vào ống nối đủ chiều sâu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Lắp dầm, giằng, dàn, tấm sàn",
+     "tc": [
+      "TCVN 9115:2019",
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Phiếu đo gối tựa"
+     ],
+     "pp": [
+      "Đo chiều dài gối tựa thực tế ở từng đầu, không suy từ dung sai của từng cấu kiện; liên kết tạm trước khi tháo cẩu; độ kín khe, chênh lệch mặt dưới giữa các tấm sàn; hệ chống tạm; xử lý vênh trước khi đổ bù."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Vệ sinh, cốt thép, cốp pha mối nối",
+     "tc": [],
+     "hs": [
+      "Biên bản nghiệm thu mối nối trước khi rót"
+     ],
+     "pp": [
+      "Nghiệm thu riêng bước vệ sinh, có ảnh; mặt tiếp giáp sạch, tạo nhám, làm ẩm; cốt thép mối nối đủ; cốp pha kín."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Rót vữa, đổ bê tông mối nối",
+     "tc": [
+      "TCVN 9115:2019",
+      "Hướng dẫn của nhà sản xuất"
+     ],
+     "hs": [
+      "Nhật ký rót vữa; biên bản lấy mẫu"
+     ],
+     "pp": [
+      "Trộn đúng tỷ lệ nước, đo độ chảy; rót hoặc bơm liên tục đến khi vữa trào ở từng lỗ thoát; đánh số lỗ, lỗ không trào là mối nối chưa đạt.",
+      "Lấy mẫu bảo dưỡng tiêu chuẩn để đánh giá vữa và mẫu bảo dưỡng cùng điều kiện mối nối để quyết định tháo chống, chất tải; ghi vị trí, thời gian, người làm."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Hàn liên kết",
+     "tc": [
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Nhật ký hàn; sơ đồ mối hàn có mã thợ"
+     ],
+     "pp": [
+      "Thợ hàn có chứng chỉ; không hàn vào thép ứng lực trước; làm sạch, chống gỉ sau hàn; kiểm tra từng mối nối."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Lớp bê tông đổ bù, bảo dưỡng, chống thấm khe",
+     "tc": [
+      "TCVN 8828:2011"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu trước khi đổ; biên bản thử nước"
+     ],
+     "pp": [
+      "Vệ sinh, làm ẩm mặt tấm; lưới thép, thép chờ chống cắt; chiều dày lớp bù.",
+      "Giữ ẩm mối nối, lớp đổ bù; không rung, không va đập khi chưa đủ cường độ.",
+      "Khe mặt ngoài sạch, khô; vật liệu chèn và keo đúng lớp; thử nước theo chỉ dẫn kỹ thuật."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Điều kiện lắp tầng tiếp theo, tháo chống",
+     "tc": [
+      "TCVN 9115:2019",
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Lệnh cho tháo chống kèm kết quả nén mẫu"
+     ],
+     "pp": [
+      "Chỉ tháo gá lắp, cây chống, lắp tiếp và chất tải khi mối nối, vữa chèn, lớp đổ bù đạt cường độ thiết kế quy định cho giai đoạn đó; trường hợp dựa vào liên kết giằng thay cho cường độ mối nối phải được Tư vấn thiết kế chấp thuận."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Nghiệm thu mối nối, phân đoạn, tầng",
+     "tc": [
+      "TCVN 9115:2019"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu; bản vẽ hoàn công sai lệch lắp ghép"
+     ],
+     "pp": [
+      "Mối nối là công việc che khuất, nghiệm thu từng cái: cốt thép, ống nối, hàn, độ đầy của vữa; kiểm tra không phá hủy khi nghi ngờ.",
+      "Sai lệch trục, cao độ, thẳng đứng, chiều dài gối so với sai lệch cho phép của TCVN 9115:2019 và thiết kế."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ KHI KHÔNG ĐẠT",
+     "muc": "Thép chờ lệch, gối thiếu, mối nối không đầy vữa, cấu kiện nứt",
+     "tc": [],
+     "hs": [
+      "Phiếu NCR"
+     ],
+     "pp": [
+      "Thép chờ lệch: không uốn cưỡng bức, không cắt; Tư vấn thiết kế đưa phương án.",
+      "Chiều dài gối thiếu: dừng lắp, chống đỡ tạm; thiết kế bổ sung vai đỡ hoặc thay cấu kiện.",
+      "Mối nối không đầy: khoanh vùng, kiểm tra, bơm bù theo quy trình được duyệt. Mẫu vữa không đạt: giữ nguyên chống tạm, không chất tải.",
+      "Cấu kiện nứt khi cẩu, vận chuyển: tách riêng, đo vết nứt; chỉ sửa và dùng khi thiết kế chấp thuận."
+     ]
+    },
+    {
+     "nhom": "HỒ SƠ",
+     "muc": "Hồ sơ nghiệm thu và hoàn công",
+     "tc": [],
+     "hs": [],
+     "pp": [
+      "Bản vẽ cấu kiện, lắp dựng, biện pháp được duyệt; chứng nhận xuất xưởng; kết quả thí nghiệm cấu kiện, vữa, bê tông, ống nối; ba nhật ký lắp ghép, rót vữa mối nối, hàn liên kết; danh sách, chứng chỉ thợ; biên bản nghiệm thu mối nối che khuất; bản vẽ hoàn công."
+     ]
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "KCTHEP",
+   "sau": "",
+   "ten": "Giám sát gia công, lắp dựng kết cấu thép",
+   "nhom": "Kết cấu",
+   "tu_khoa": [
+    "kết cấu thép",
+    "nhà thép",
+    "lắp dựng thép"
+   ],
+   "nguon": [
+    "TT09 – dự án Đà Nẵng (10/2026)",
+    "Đề cương chung 23/12/2026 – kết cấu thép"
+   ],
+   "tieu_chuan_tham_chieu": [
+    "TCVN 12002:2020 – Kết cấu thép xây dựng – Chế tạo và kiểm tra chất lượng; TCVN 13194:2020 – Kết cấu thép – Lắp dựng và nghiệm thu.",
+    "TCXDVN 170:2007 – Kết cấu thép – Gia công, lắp ráp và nghiệm thu; áp dụng khi hồ sơ thiết kế viện dẫn, tiêu chuẩn áp dụng được chốt trong chỉ dẫn kỹ thuật.",
+    "TCVN 12705-5:2019, TCVN 9276:2012 – sơn bảo vệ kết cấu thép và kiểm tra, giám sát thi công sơn.",
+    "QCVN 18:2021/BXD – An toàn trong thi công xây dựng; hồ sơ thiết kế, chỉ dẫn kỹ thuật được duyệt."
+   ],
+   "tieu_chuan": [
+    "TCVN 12002:2020",
+    "TCVN 13194:2020",
+    "TCXDVN 170:2007 (khi thiết kế viện dẫn)",
+    "TCVN 12705-5:2019",
+    "TCVN 9276:2012",
+    "TCVN 9398:2026"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Hồ sơ thiết kế, bản vẽ gia công, bản vẽ lắp dựng",
+     "tc": [
+      "Hồ sơ thiết kế, chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Danh mục bản vẽ được duyệt"
+     ],
+     "pp": [
+      "Nắm rõ cấu tạo cấu kiện, mác thép, vật liệu hàn, bu lông, hệ sơn, vật liệu chống cháy theo thiết kế.",
+      "Bản vẽ gia công, lắp dựng được duyệt, có xét độ vồng và gia cường khi vận chuyển, cẩu lắp; thống nhất tiêu chuẩn chế tạo, lắp dựng, dung sai trong chỉ dẫn kỹ thuật."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Năng lực nhà máy gia công",
+     "tc": [],
+     "hs": [
+      "Biên bản kiểm tra nhà máy"
+     ],
+     "pp": [
+      "Kiểm tra trước khi cho gia công khi hợp đồng TVGS có phạm vi này: hồ sơ, mặt bằng, thiết bị, thợ hàn, khâu kiểm tra mối hàn, sơn, an toàn; kết luận đạt, đạt có điều kiện hoặc không đạt."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Quy trình hàn, thợ hàn, kế hoạch kiểm tra mối hàn",
+     "tc": [
+      "TCVN 12002:2020"
+     ],
+     "hs": [
+      "Quy trình hàn, danh sách thợ hàn"
+     ],
+     "pp": [
+      "Quy trình hàn được duyệt; thợ hàn có chứng chỉ phù hợp vị trí hàn, loại thép, mỗi thợ có mã số; kế hoạch nêu loại mối hàn, phương pháp, tỷ lệ kiểm tra theo thiết kế."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Biện pháp lắp dựng, thiết bị thi công",
+     "tc": [
+      "TCVN 13194:2020",
+      "QCVN 18:2021/BXD"
+     ],
+     "hs": [
+      "Biện pháp được duyệt"
+     ],
+     "pp": [
+      "Biện pháp nêu rõ trình tự, điểm cẩu, giằng tạm, ổn định khung khi chưa đủ giằng, nền đứng cần trục, sàn thao tác; thiết bị nâng, cáp cẩu, người vận hành có kiểm định, chứng chỉ còn hiệu lực; máy trắc đạc còn hạn kiểm định."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Thép tấm, thép hình",
+     "tc": [
+      "TCVN 12002:2020"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu, lấy mẫu vật liệu"
+     ],
+     "pp": [
+      "Mác thép, chiều dày, số lô khớp chứng chỉ; bề mặt không phân lớp, không rỗ quá giới hạn; lấy mẫu theo chỉ dẫn kỹ thuật, tiêu chuẩn sản phẩm; truy xuất được từ cấu kiện về chứng chỉ; có khu cách ly hàng không phù hợp."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Vật liệu hàn, bu lông, đai ốc, vòng đệm",
+     "tc": [
+      "Chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Chứng chỉ, kết quả thí nghiệm theo lô"
+     ],
+     "pp": [
+      "Que hàn, dây hàn, thuốc hàn đúng quy trình hàn, sấy và bảo quản khô.",
+      "Bu lông đúng cấp bền, đường kính, chiều dài; bu lông cường độ cao giữ nguyên bộ theo lô, thử hệ số xiết từng lô trước khi lắp; lô để lâu hoặc gỉ phải thử lại.",
+      "Đinh tán, bu lông thường, bản mã đúng chủng loại, kích thước thiết kế."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Sơn, vật liệu chống cháy, vữa chân cột",
+     "tc": [],
+     "hs": [
+      "Biên bản nghiệm thu vật liệu"
+     ],
+     "pp": [
+      "Đúng hệ sơn, chủng loại, màu sắc được duyệt, còn hạn, có tài liệu kỹ thuật; sơn hoặc vữa chống cháy theo hồ sơ phòng cháy chữa cháy; vữa không co chân cột đúng loại, lấy mẫu theo quy định."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT GIA CÔNG",
+     "muc": "Cắt, vát mép, khoan lỗ, gá tổ hợp",
+     "tc": [
+      "TCVN 12002:2020"
+     ],
+     "hs": [
+      "Phiếu kiểm tra tại xưởng"
+     ],
+     "pp": [
+      "Kiểm tra kích thước, góc vát, ba via, đường kính và khoảng cách lỗ; không mở rộng lỗ bằng ngọn lửa.",
+      "Trước khi hàn: khe hở, lệch mép, độ thẳng, độ sạch mép, hàn đính, vị trí mối nối đúng bản vẽ."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT GIA CÔNG",
+     "muc": "Hàn và kiểm tra mối hàn",
+     "tc": [
+      "TCVN 12002:2020",
+      "Quy trình hàn được duyệt"
+     ],
+     "hs": [
+      "Sơ đồ mối hàn có mã thợ; kết quả kiểm tra mối hàn"
+     ],
+     "pp": [
+      "Theo dõi dòng điện, trình tự hàn, làm sạch xỉ từng lớp, che gió, che mưa; ghi mã thợ hàn.",
+      "Kiểm tra bằng mắt toàn bộ mối hàn trước khi sơn: không nứt, không cháy cạnh, không rỗ quá giới hạn, đủ chiều cao, chiều dài đường hàn.",
+      "Siêu âm, chụp ảnh hoặc thẩm thấu theo tỷ lệ thiết kế, do đơn vị thí nghiệm có năng lực thực hiện."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT GIA CÔNG",
+     "muc": "Kích thước cấu kiện, tổ hợp thử",
+     "tc": [
+      "TCVN 12002:2020"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu kích thước"
+     ],
+     "pp": [
+      "Chiều dài, độ cong, độ vặn, vị trí bản mã, lỗ bu lông trong dung sai; tổ hợp thử khi thiết kế yêu cầu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT GIA CÔNG",
+     "muc": "Làm sạch bề mặt, sơn",
+     "tc": [
+      "TCVN 12705-5:2019",
+      "TCVN 9276:2012"
+     ],
+     "hs": [
+      "Phiếu đo chiều dày màng sơn"
+     ],
+     "pp": [
+      "Cấp làm sạch, độ nhám theo hệ sơn; sơn lót ngay sau khi làm sạch.",
+      "Bề mặt khô, sạch; nhiệt độ, độ ẩm, số lớp, thời gian chờ giữa các lớp theo nhà sản xuất; che chắn khu vực xung quanh.",
+      "Không sơn mặt ma sát của liên kết bu lông cường độ cao; chừa hai bên đường hàn lắp ráp theo bản vẽ; đo chiều dày từng lớp, kiểm tra màu sắc, độ bám dính, khuyết tật màng sơn."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT GIA CÔNG",
+     "muc": "Xuất xưởng, vận chuyển, tập kết",
+     "tc": [],
+     "hs": [
+      "Biên bản nghiệm thu xuất xưởng"
+     ],
+     "pp": [
+      "Có biên bản nghiệm thu xuất xưởng, ký hiệu cấu kiện khớp bản vẽ; kê lót chống biến dạng; kiểm tra lại cấu kiện khi đến công trường."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT LẮP DỰNG",
+     "muc": "Bu lông neo, mặt móng",
+     "tc": [
+      "TCVN 9398:2026",
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Bản vẽ hoàn công bu lông neo"
+     ],
+     "pp": [
+      "Đo hai lần: trước khi đổ bê tông và sau khi đổ, trước khi lắp cột; kiểm tra tim, cao độ, chiều dài neo trong bê tông, chiều dài nhô, độ thẳng đứng, ren sạch.",
+      "Bê tông móng đạt cường độ thiết kế quy định để lắp cột."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT LẮP DỰNG",
+     "muc": "An toàn trước ca cẩu lắp",
+     "tc": [
+      "QCVN 18:2021/BXD"
+     ],
+     "hs": [
+      "Phiếu kiểm tra an toàn hằng ca"
+     ],
+     "pp": [
+      "Dây cứu sinh, điểm neo, lưới, sàn thao tác, lối lên lắp đủ trước khi công nhân lên cao; khoanh vùng cấm dưới tải; kiểm tra cáp, móc cẩu, nền đứng cần trục; dừng cẩu lắp khi gió, mưa vượt ngưỡng của biện pháp."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT LẮP DỰNG",
+     "muc": "Lắp cột, khung đầu tiên, liên kết tạm",
+     "tc": [
+      "TCVN 13194:2020",
+      "Biện pháp được duyệt"
+     ],
+     "hs": [
+      "Nhật ký lắp dựng"
+     ],
+     "pp": [
+      "Đúng tên cấu kiện, vị trí; khung đầu tiên phải ổn định bằng giằng cứng hoặc giằng tạm trước khi tháo móc cẩu; lắp theo từng khối ổn định.",
+      "Số bu lông tạm, chốt định vị tại mỗi mối nối theo tiêu chuẩn và biện pháp được duyệt; chưa đủ thì chưa tháo móc cẩu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT LẮP DỰNG",
+     "muc": "Căn chỉnh, xiết bu lông cường độ cao",
+     "tc": [
+      "TCVN 13194:2020",
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Biên bản xiết bu lông"
+     ],
+     "pp": [
+      "Độ thẳng đứng cột, cao độ, khoảng cách khung, độ võng dầm nằm trong dung sai trước khi xiết chặt hoặc hàn cố định.",
+      "Mặt ma sát làm sạch đúng phương pháp thiết kế, áp kín; xiết từ giữa cụm ra; mô men tính theo hệ số xiết của lô hoặc xiết theo góc quay khi thiết kế quy định; cờ lê lực được kiểm chuẩn trong ca.",
+      "Tỷ lệ kiểm tra lại theo thiết kế và kế hoạch kiểm tra được duyệt; có một bu lông không đạt thì kiểm tra toàn bộ liên kết đó; đánh dấu bu lông đã xiết."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT LẮP DỰNG",
+     "muc": "Hàn tại công trường, dầm lắp vào hai đầu cố định",
+     "tc": [
+      "TCVN 13194:2020"
+     ],
+     "hs": [
+      "Kết quả kiểm tra mối hàn hiện trường"
+     ],
+     "pp": [
+      "Che gió, mưa; liên kết vừa hàn vừa bu lông theo thứ tự thiết kế; kiểm tra mối hàn xong mới sơn dặm.",
+      "Đo khoảng cách thực giữa hai điểm liên kết trước khi cẩu dầm; không cưỡng ép cấu kiện vào vị trí."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT LẮP DỰNG",
+     "muc": "Hạ tải dầm, dàn nhịp lớn; rót vữa chân cột; sàn liên hợp",
+     "tc": [
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu công việc"
+     ],
+     "pp": [
+      "Tháo giá đỡ tạm đều theo từng cấp, đúng thứ tự thiết kế; đo tim, cao độ, độ võng trước và sau khi hạ.",
+      "Rót vữa chân cột sau khi căn chỉnh; làm sạch, làm ẩm mặt móng; rót từ một phía đến khi đầy.",
+      "Sàn liên hợp (nếu có): vị trí, khoảng cách đinh chống cắt, chất lượng hàn, thử uốn đinh theo tỷ lệ thiết kế; chống tạm khi thiết kế yêu cầu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Nghiệm thu gia công, lắp dựng, sơn, chống cháy",
+     "tc": [
+      "TCVN 13194:2020",
+      "TCVN 12705-5:2019"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu; bản vẽ hoàn công"
+     ],
+     "pp": [
+      "Sai lệch hoàn công cột, dầm, dàn; độ ổn định tổng thể; độ chặt bu lông; kết quả kiểm tra mối hàn.",
+      "Chiều dày, độ bám dính lớp sơn; lớp chống cháy theo hồ sơ phòng cháy chữa cháy; sơn dặm vị trí trầy xước."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ KHI KHÔNG ĐẠT",
+     "muc": "Mối hàn, bu lông neo, cấu kiện không đạt",
+     "tc": [],
+     "hs": [
+      "Phiếu NCR"
+     ],
+     "pp": [
+      "Mối hàn không đạt: đánh dấu, mài bỏ, hàn lại theo quy trình sửa chữa, kiểm tra lại toàn bộ đoạn sửa và tăng tỷ lệ kiểm tra với cùng thợ hàn.",
+      "Bu lông neo lệch: không tự khoét lỗ, uốn bu lông; Tư vấn thiết kế đưa phương án.",
+      "Cấu kiện cong khi vận chuyển: tách riêng, đo, nắn theo quy trình được duyệt; không lắp cưỡng bức."
+     ]
+    },
+    {
+     "nhom": "HỒ SƠ",
+     "muc": "Hồ sơ nghiệm thu và hoàn công",
+     "tc": [],
+     "hs": [],
+     "pp": [
+      "Bản vẽ gia công, lắp dựng, quy trình hàn, sơn được duyệt; chứng chỉ thép, vật liệu hàn, bu lông, sơn; chứng chỉ thợ hàn; kết quả kiểm tra mối hàn, xiết bu lông, chiều dày sơn; biên bản xuất xưởng; nhật ký lắp dựng; bản vẽ hoàn công sai lệch, độ thẳng đứng, độ võng."
+     ]
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "NENXUONG",
+   "sau": "KCTHEP",
+   "ten": "Giám sát thi công nền, sàn bê tông nhà xưởng",
+   "nhom": "Kết cấu",
+   "tu_khoa": [
+    "nền.{0,20}nhà xưởng",
+    "nền xưởng",
+    "sàn.{0,12}nhà xưởng"
+   ],
+   "nguon": [
+    "Đề cương chung 23/12/2026 – nhà xưởng"
+   ],
+   "tieu_chuan_tham_chieu": [],
+   "tieu_chuan": [
+    "TCVN 9361:2012",
+    "TCVN 4447:2012",
+    "TCVN 4453:1995",
+    "TCVN 8828:2011",
+    "TCVN 9377-1:2012"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Hồ sơ nền xưởng, phối hợp thi công",
+     "tc": [
+      "Hồ sơ thiết kế, chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Biện pháp thi công được duyệt"
+     ],
+     "pp": [
+      "Thiết kế nêu đủ tải trọng nền, tải xe nâng, giá kệ, yêu cầu độ phẳng, vị trí khe; yêu cầu của nhà cung cấp máy, giá kệ đã chuyển cho Tư vấn thiết kế.",
+      "Chốt trình tự đổ nền trước hay sau khi lợp mái; bản vẽ phối hợp ống ngầm, rãnh, hố ga, tiếp địa trong nền được duyệt."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Vật liệu nền, màng ngăn ẩm, chất tăng cứng, vật liệu chèn khe",
+     "tc": [
+      "Chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu vật liệu"
+     ],
+     "pp": [
+      "Cát, cấp phối đúng nguồn, thành phần hạt, độ ẩm đầm; màng ngăn ẩm đủ chiều dày, mối nối kín; chất tăng cứng, sơn nền, vật liệu chèn khe đúng mẫu duyệt, còn hạn, đủ định mức; bê tông, cốt thép theo mục giám sát vật liệu."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "San, đầm nền",
+     "tc": [
+      "TCVN 9361:2012",
+      "TCVN 4447:2012"
+     ],
+     "hs": [
+      "Kết quả thí nghiệm độ chặt từng lớp"
+     ],
+     "pp": [
+      "Bóc lớp hữu cơ; kiểm tra chiều dày lớp đầm, độ chặt, mô đun từng lớp theo thiết kế; đầm kỹ quanh cổ cột, mép móng; thoát nước tạm trước khi đắp, sau mưa kiểm tra lại độ chặt."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Nghiệm thu trước khi đổ bê tông nền",
+     "tc": [
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu trước khi đổ"
+     ],
+     "pp": [
+      "Kiểm tra cao độ, độ phẳng lớp nền, lớp lót, màng ngăn ẩm, cốt thép, ống ngầm, mốc cao độ, vị trí khe, thanh truyền lực thẳng hàng; tách nền khỏi cột, bệ máy bằng chi tiết khe theo thiết kế."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Đổ, xoa nền, rải chất tăng cứng",
+     "tc": [
+      "TCVN 4453:1995",
+      "Chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Phiếu theo dõi đổ bê tông, định mức tăng cứng"
+     ],
+     "pp": [
+      "Đổ theo dải, ô đã duyệt; độ sụt ổn định; chia định mức chất tăng cứng theo ô nhỏ, chứng kiến rải và đếm vỏ bao; xoa đúng thời điểm; che nắng, gió, mưa; có phương án khi hỏng bơm, chậm xe."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Cắt khe, chèn khe, bảo dưỡng",
+     "tc": [
+      "TCVN 8828:2011",
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Sơ đồ khe, nhật ký bảo dưỡng"
+     ],
+     "pp": [
+      "Cắt khe sớm khi bê tông chịu được lưỡi cắt, thời điểm và chiều sâu theo thiết kế, chỉ dẫn kỹ thuật; máy cắt, nhân lực sẵn sàng ngay sau khi hoàn thiện mặt.",
+      "Bảo dưỡng ngay sau xoa hoàn thiện; chưa cho xe, giá kệ vào khi chưa đủ cường độ; vệ sinh khe sạch, khô trước khi chèn."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Phủ thẩm thấu, sơn nền",
+     "tc": [
+      "Tài liệu kỹ thuật của nhà sản xuất"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu công việc"
+     ],
+     "pp": [
+      "Độ ẩm nền đạt yêu cầu nhà sản xuất; mài, hút bụi; kiểm tra định mức, số lớp, thời gian khô, chiều dày."
+     ],
+     "diem": "HP",
+     "kem": {
+      "EPOXY": [
+       "Sơn epoxy thực hiện theo mục giám sát thi công sơn epoxy."
+      ]
+     }
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Nghiệm thu nền xưởng",
+     "tc": [
+      "TCVN 9377-1:2012",
+      "Chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Biên bản đo độ phẳng; bản vẽ hoàn công khe"
+     ],
+     "pp": [
+      "Đo độ phẳng, độ cân bằng theo phương pháp và thời hạn của chỉ dẫn kỹ thuật; kiểm tra vết nứt, bong tróc, khe; nghi thiếu chiều dày thì khoan kiểm tra."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ KHI KHÔNG ĐẠT",
+     "muc": "Nền nứt sớm, độ phẳng không đạt",
+     "tc": [],
+     "hs": [
+      "Phiếu NCR; phương án sửa chữa được duyệt"
+     ],
+     "pp": [
+      "Lập bản đồ vết nứt, tìm nguyên nhân (cắt khe muộn, mất nước, nền lún) rồi mới duyệt phương án sửa; độ phẳng không đạt thì khoanh vùng, mài hoặc bù theo quy trình được duyệt và đo lại toàn ô."
+     ]
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "MAITON",
+   "sau": "NENXUONG",
+   "ten": "Giám sát lắp dựng mái, tường bao che nhà xưởng (xà gồ, tôn, panel)",
+   "nhom": "Kết cấu",
+   "tu_khoa": [
+    "tường bao che",
+    "lợp mái",
+    "mái tôn",
+    "panel"
+   ],
+   "nguon": [
+    "Đề cương chung 23/12/2026 – nhà xưởng"
+   ],
+   "tieu_chuan_tham_chieu": [],
+   "tieu_chuan": [
+    "TCVN 13194:2020",
+    "QCVN 18:2021/BXD",
+    "QCVN 06:2022/BXD và Sửa đổi 1:2023"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Bản vẽ, điều kiện lợp mái",
+     "tc": [
+      "Hồ sơ thiết kế; biện pháp được duyệt"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu chuyển bước"
+     ],
+     "pp": [
+      "Bản vẽ lợp, úp nóc, máng nước, diềm, ô lấy sáng, danh mục lỗ mở xuyên mái được duyệt trước khi lợp.",
+      "Chỉ lợp khi khung đã đủ giằng, xiết chặt; xà gồ, ty giằng đã nghiệm thu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "VẬT LIỆU, THIẾT BỊ",
+     "muc": "Tôn, panel, xà gồ, vít, cách nhiệt",
+     "tc": [
+      "QCVN 06:2022/BXD và Sửa đổi 1:2023"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu vật liệu"
+     ],
+     "pp": [
+      "Đo chiều dày thực, lớp mạ, màu, kiểu sóng so với mẫu duyệt; vít, đệm, keo đúng loại; panel có hồ sơ chịu lửa khi thiết kế yêu cầu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Xà gồ, ty giằng",
+     "tc": [
+      "TCVN 13194:2020"
+     ],
+     "hs": [
+      "Phiếu kiểm tra"
+     ],
+     "pp": [
+      "Khoảng cách, độ thẳng, liên kết bản mã, đủ ty giằng trước khi lợp tôn."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Lợp mái, máng nước, cửa trời",
+     "tc": [
+      "QCVN 18:2021/BXD",
+      "Hồ sơ thiết kế"
+     ],
+     "hs": [
+      "Nhật ký, biên bản nghiệm thu từng gian"
+     ],
+     "pp": [
+      "Độ dốc, chiều chồng mép, số lượng và vị trí vít, chiều lợp ngược hướng gió chính theo thiết kế; máng đủ dốc, mối nối kín; diềm, úp nóc, lỗ xuyên mái kín nước.",
+      "Lưới an toàn, dây cứu sinh lắp đủ; không lợp khi mưa, gió mạnh.",
+      "Dọn mạt sắt, đầu vít trên mái trong ngày; dặm sơn chỗ xước."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Tường bao, chân tường, cửa",
+     "tc": [],
+     "hs": [
+      "Biên bản nghiệm thu, chạy thử cửa"
+     ],
+     "pp": [
+      "Chân tường xây, panel hoặc tôn thẳng đứng, đúng mối nối; diềm, khe quanh cửa kín nước; cửa cuốn, cửa trượt, sàn nâng hàng đúng ô chờ, ray thẳng, cơ cấu an toàn, chạy thử từng bộ."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Điểm giao với cơ điện, phòng cháy chữa cháy",
+     "tc": [
+      "QCVN 06:2022/BXD và Sửa đổi 1:2023"
+     ],
+     "hs": [
+      "Bản tổng hợp tải trọng treo"
+     ],
+     "pp": [
+      "Lỗ xuyên mái, tường và chèn chống cháy đúng chi tiết được duyệt; tải trọng treo lên xà gồ, dàn (ống gió, ống chữa cháy, máng cáp) phải tổng hợp chung và được thiết kế chấp thuận; mở thêm lỗ sau khi nghiệm thu mái phải nghiệm thu lại chi tiết diềm."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Thử nước, nghiệm thu mái, tường bao",
+     "tc": [
+      "Chỉ dẫn kỹ thuật"
+     ],
+     "hs": [
+      "Biên bản thử nước"
+     ],
+     "pp": [
+      "Thử nước từng gian trước khi lắp trần, đưa máy vào; không dột, máng không đọng nước."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ KHI KHÔNG ĐẠT",
+     "muc": "Mái dột, khung lệch sau khi lợp",
+     "tc": [],
+     "hs": [
+      "Phiếu NCR"
+     ],
+     "pp": [
+      "Mái dột: tìm từ điểm chồng mép, vít, diềm, lỗ xuyên, sửa rồi thử nước lại, không chỉ bôi keo bề mặt. Khung lệch: dừng chất tải, đo lại toàn khung, báo Tư vấn thiết kế trước khi căn chỉnh."
+     ]
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "CAUTRUC",
+   "sau": "MAITON",
+   "ten": "Giám sát lắp đặt dầm cầu trục, ray và bệ máy nhà xưởng",
+   "nhom": "Kết cấu",
+   "tu_khoa": [
+    "cầu trục",
+    "bệ máy"
+   ],
+   "nguon": [
+    "Đề cương chung 23/12/2026 – nhà xưởng"
+   ],
+   "tieu_chuan_tham_chieu": [],
+   "tieu_chuan": [
+    "TCVN 13194:2020",
+    "TCVN 9398:2026",
+    "TCVN 4453:1995"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ",
+     "muc": "Yêu cầu của nhà cung cấp cầu trục, máy",
+     "tc": [
+      "Hồ sơ thiết kế; tài liệu của nhà cung cấp"
+     ],
+     "hs": [
+      "Bản vẽ được duyệt"
+     ],
+     "pp": [
+      "Bản vẽ cầu trục, bản vẽ móng máy, tải trọng, dung sai ray, bu lông chờ được Tư vấn thiết kế kiểm tra, cập nhật vào hồ sơ thiết kế trước khi thi công."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Dầm cầu trục, ray",
+     "tc": [
+      "TCVN 13194:2020",
+      "TCVN 9398:2026"
+     ],
+     "hs": [
+      "Bản vẽ hoàn công ray"
+     ],
+     "pp": [
+      "Đo toàn tuyến khoảng cách, độ song song, chênh cao, độ thẳng, khe nối ray, liên kết kẹp ray, gối chắn cuối ray theo thiết kế và nhà cung cấp cầu trục."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "GIÁM SÁT THI CÔNG",
+     "muc": "Bệ máy, hố kỹ thuật",
+     "tc": [
+      "TCVN 4453:1995",
+      "TCVN 9398:2026"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu; hoàn công bu lông chờ"
+     ],
+     "pp": [
+      "Kích thước, cao độ, cốt thép, bu lông chờ, lỗ chờ theo bản vẽ máy; đo trước và sau khi đổ bê tông; tách bệ khỏi nền xưởng; chống thấm hố."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "THÍ NGHIỆM, NGHIỆM THU",
+     "muc": "Thử tải, kiểm định cầu trục",
+     "tc": [
+      "Quy trình kiểm định thiết bị nâng"
+     ],
+     "hs": [
+      "Giấy chứng nhận kiểm định; biên bản thử tải"
+     ],
+     "pp": [
+      "Chỉ thử tải khi khung, dầm cầu trục, ray đã nghiệm thu; đơn vị kiểm định đủ điều kiện thực hiện; TVGS chứng kiến, kiểm tra kết cấu đỡ sau khi thử."
+     ],
+     "diem": "HP"
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "KHOANKS",
+   "sau": "",
+   "ten": "Giám sát khoan khảo sát địa chất công trình",
+   "nhom": "Chuyên đề",
+   "tu_khoa": [
+    "khảo sát địa chất",
+    "khoan khảo sát",
+    "hố khoan"
+   ],
+   "nguon": [
+    "TT08 – Khoan khảo sát địa chất"
+   ],
+   "tieu_chuan_tham_chieu": [
+    "Nhiệm vụ khảo sát, phương án kỹ thuật khảo sát được phê duyệt và hợp đồng khảo sát.",
+    "TCVN 9363:2012 – Khảo sát cho xây dựng – Khảo sát địa kỹ thuật cho nhà cao tầng; TCVN 9437:2012 – Khoan thăm dò địa chất công trình; TCVN 9351:2012 – Thí nghiệm xuyên tiêu chuẩn (SPT)."
+   ],
+   "tieu_chuan": [
+    "TCVN 9363:2012",
+    "TCVN 9437:2012",
+    "TCVN 9351:2012",
+    "TCVN 2683:2012",
+    "TCVN 8868:2011",
+    "TCVN 4195:2012",
+    "TCVN 4196:2012",
+    "TCVN 4197:2012",
+    "TCVN 9398:2026"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ KHẢO SÁT",
+     "muc": "Vị trí, số lượng, độ sâu hố khoan",
+     "tc": [
+      "TCVN 9363:2012",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Biên bản kiểm tra điều kiện khoan"
+     ],
+     "pp": [
+      "Đối chiếu mặt bằng bố trí hố khoan, độ sâu dự kiến, điều kiện kết thúc hố, khối lượng thí nghiệm với nhiệm vụ khảo sát và phương án được duyệt; kiểm tra công trình ngầm tại vị trí khoan."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Định vị hố khoan",
+     "tc": [
+      "TCVN 9398:2026"
+     ],
+     "hs": [
+      "Bảng tọa độ, cao độ hố khoan"
+     ],
+     "pp": [
+      "Kiểm tra tọa độ, cao độ miệng hố bằng máy trắc đạc, đối chiếu với bản đồ hiện trạng.",
+      "Dời vị trí hố phải được Chủ đầu tư, Tư vấn thiết kế chấp thuận; đo lại tọa độ, cao độ thực tế sau khi khoan."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Khoan",
+     "tc": [
+      "TCVN 9437:2012",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Nhật ký khoan có chữ ký TVGS; ảnh hòm mẫu"
+     ],
+     "pp": [
+      "Kiểm tra đường kính, phương pháp khoan, dung dịch hoặc ống vách giữ thành, chiều dài hiệp khoan theo phương án được duyệt; theo dõi thời gian khoan.",
+      "Kiểm tra, ghi chép, xác nhận chiều sâu và ranh giới địa tầng theo mẫu thực tế lấy lên từ lỗ khoan; đo chiều dài cần khoan trước khi kết thúc hố."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Lấy mẫu, bảo quản mẫu",
+     "tc": [
+      "TCVN 2683:2012",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Biên bản lấy mẫu, giao nhận mẫu"
+     ],
+     "pp": [
+      "Làm sạch đáy hố trước khi lấy mẫu; mẫu nguyên dạng lấy bằng ống mẫu phù hợp loại đất; mẫu không nguyên dạng lấy từ lõi khoan hoặc ống xuyên SPT.",
+      "Mẫu được bọc kín, dán thẻ ghi số hố, độ sâu, ngày lấy; để nơi râm mát, vận chuyển nhẹ nhàng về phòng thí nghiệm; lưu mẫu theo phương án."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Thí nghiệm xuyên tiêu chuẩn (SPT)",
+     "tc": [
+      "TCVN 9351:2012"
+     ],
+     "hs": [
+      "Bảng ghi số búa có chữ ký TVGS"
+     ],
+     "pp": [
+      "Kiểm tra ống xuyên, cần xuyên, đe, búa, bộ phận định vị và cơ cấu nâng thả búa.",
+      "Làm sạch đáy hố; đánh dấu ba đoạn, mỗi đoạn 15 cm; đếm số búa từng đoạn; tổng số búa của hai đoạn cuối (30 cm) là trị số N.",
+      "Khoảng cách thí nghiệm theo độ sâu theo nhiệm vụ, phương án được duyệt; kết quả được vẽ thành đồ thị kèm hình trụ hố khoan."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Đo mực nước dưới đất, lấy mẫu nước",
+     "tc": [
+      "TCVN 9363:2012",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Sổ đo mực nước"
+     ],
+     "pp": [
+      "Đo mực nước xuất hiện và mực nước ổn định sau khi khoan theo thời gian quy định trong phương án.",
+      "Khi có giếng quan trắc: kiểm tra ống lọc, lớp cát lọc, lớp sét chèn ngăn nước mặt, nắp bảo vệ; chỉ đo chu kỳ đầu khi mực nước đã ổn định.",
+      "Lấy mẫu nước thí nghiệm tính ăn mòn khi nhiệm vụ yêu cầu."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Thí nghiệm hiện trường khác (khi nhiệm vụ yêu cầu)",
+     "tc": [
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Bảng số liệu gốc"
+     ],
+     "pp": [
+      "Xuyên tĩnh, cắt cánh, nén ngang, thấm, địa vật lý: kiểm tra thiết bị, hiệu chuẩn, quy trình theo tiêu chuẩn nêu trong nhiệm vụ khảo sát; TVGS chứng kiến và ký bảng số liệu gốc."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Lấp hố khoan",
+     "tc": [
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Biên bản lấp hố khoan"
+     ],
+     "pp": [
+      "Lấp hố bằng vật liệu và cách làm theo phương án được duyệt, chú ý hố khoan qua tầng chứa nước hoặc nằm trong phạm vi móng, hố đào; hoàn trả mặt bằng."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "XỬ LÝ SỐ LIỆU, LẬP HỒ SƠ",
+     "muc": "Thí nghiệm mẫu trong phòng",
+     "tc": [
+      "TCVN 4195:2012, TCVN 4196:2012, TCVN 4197:2012",
+      "TCVN 8868:2011"
+     ],
+     "hs": [
+      "Phiếu kết quả thí nghiệm"
+     ],
+     "pp": [
+      "Đúng phòng thí nghiệm được chấp thuận; số lượng mẫu, chỉ tiêu từng lớp đất theo nhiệm vụ, phương án; TVGS kiểm tra xác suất quá trình thí nghiệm.",
+      "Đối chiếu kết quả giữa các mẫu cùng lớp, giữa kết quả trong phòng với SPT và mô tả hiện trường; số liệu bất thường phải thí nghiệm lại."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "XỬ LÝ SỐ LIỆU, LẬP HỒ SƠ",
+     "muc": "Báo cáo kết quả khảo sát địa chất",
+     "tc": [
+      "TCVN 9363:2012",
+      "Nghị định số 217/2026/NĐ-CP"
+     ],
+     "hs": [
+      "Ý kiến kiểm tra báo cáo của TVGS"
+     ],
+     "pp": [
+      "Kiểm tra căn cứ, điều kiện tự nhiên, tiêu chuẩn, phương pháp, khối lượng, mặt bằng hố khoan, hình trụ, mặt cắt địa chất, bảng chỉ tiêu cơ lý, đánh giá nước dưới đất, kiến nghị giải pháp nền móng và lưu ý cho thi công; số liệu trong báo cáo khớp nhật ký, bảng số liệu gốc."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "NGHIỆM THU",
+     "muc": "Nghiệm thu hiện trường, nghiệm thu kết quả",
+     "tc": [
+      "Nghị định số 217/2026/NĐ-CP"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu hố khoan; biên bản nghiệm thu kết quả khảo sát"
+     ],
+     "pp": [
+      "Nghiệm thu từng hố khoan về vị trí, độ sâu, số mẫu, số lần thí nghiệm; chỉ di chuyển máy khi các bên đã xác nhận; tổng hợp khối lượng thực tế, kiến nghị Chủ đầu tư nghiệm thu, phê duyệt báo cáo."
+     ],
+     "diem": "HP"
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  },
+  {
+   "id": "KSDIAHINH",
+   "sau": "KHOANKS",
+   "ten": "Giám sát công tác khảo sát địa hình",
+   "nhom": "Chuyên đề",
+   "tu_khoa": [
+    "khảo sát địa hình",
+    "đo vẽ.{0,20}địa hình",
+    "bản đồ địa hình"
+   ],
+   "nguon": [
+    "Đề cương giám sát khảo sát địa hình (06/2026)"
+   ],
+   "tieu_chuan_tham_chieu": [
+    "Nhiệm vụ khảo sát, phương án kỹ thuật khảo sát được phê duyệt và hợp đồng khảo sát.",
+    "TCVN 9398:2026 – Công tác trắc địa trong xây dựng công trình; TCVN 9401:2024 – Kỹ thuật đo và xử lý số liệu GNSS trong trắc địa công trình.",
+    "Thông tư số 68/2015/TT-BTNMT – Quy định kỹ thuật đo đạc trực tiếp địa hình phục vụ thành lập bản đồ địa hình và cơ sở dữ liệu nền địa lý tỷ lệ 1:500, 1:1000, 1:2000, 1:5000."
+   ],
+   "tieu_chuan": [
+    "TCVN 9398:2026",
+    "TCVN 9401:2024",
+    "Thông tư số 68/2015/TT-BTNMT"
+   ],
+   "hang": [
+    {
+     "nhom": "CHUẨN BỊ KHẢO SÁT",
+     "muc": "Phạm vi, hệ quy chiếu, tư liệu gốc",
+     "tc": [
+      "Nhiệm vụ khảo sát được duyệt"
+     ],
+     "hs": [
+      "Biên bản bàn giao mốc, tư liệu gốc"
+     ],
+     "pp": [
+      "Kiểm tra ranh giới, diện tích, tỷ lệ bản đồ, khoảng cao đều, hệ tọa độ, hệ cao độ theo nhiệm vụ khảo sát.",
+      "Kiểm tra nguồn gốc, giá trị pháp lý của các điểm tọa độ, cao độ gốc; các bên ký biên bản bàn giao mốc.",
+      "Phân công, thời điểm chứng kiến của TVGS được thống nhất trước khi đo."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Khảo sát hiện trạng khu vực",
+     "tc": [
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Biên bản kiểm tra hiện trạng"
+     ],
+     "pp": [
+      "Đối chiếu ranh giới, phạm vi thực tế với bản vẽ, nhiệm vụ được duyệt; ghi nhận địa vật, công trình hiện hữu, khu vực phức tạp, vị trí cần đo bổ sung; thay đổi hiện trạng ảnh hưởng kết quả thì yêu cầu nhà thầu báo cáo, Chủ đầu tư quyết định."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Lưới khống chế tọa độ",
+     "tc": [
+      "TCVN 9401:2024",
+      "TCVN 9398:2026",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Sổ đo, bảng tọa độ, sơ đồ mốc"
+     ],
+     "pp": [
+      "Vị trí mốc ổn định, thông hướng, lưu giữ được lâu dài, xa nguồn gây nhiễu khi đo GNSS; quy cách mốc theo phương án được duyệt.",
+      "Kiểm tra sơ đồ lưới, số điểm gốc đo nối, thời gian thu tín hiệu, chiều cao ăng ten, số lần đo; phương pháp đo theo cấp lưới được duyệt.",
+      "Kiểm tra tính toán, bình sai và các chỉ tiêu sai số sau bình sai."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Lưới khống chế cao độ",
+     "tc": [
+      "TCVN 9398:2026",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Sổ đo cao, bảng cao độ mốc"
+     ],
+     "pp": [
+      "Kiểm tra mốc cao độ gốc, tuyến dẫn, chiều dài tia ngắm, chênh lệch khoảng cách ngắm, số đọc trên mia; theo dõi đo khép tuyến, sai số khép; kiểm tra bình sai, bảng cao độ mốc."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Đo vẽ địa hình chi tiết",
+     "tc": [
+      "Thông tư số 68/2015/TT-BTNMT",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Nhật ký khảo sát; biên bản đo kiểm tra"
+     ],
+     "pp": [
+      "Mật độ điểm đo phù hợp tỷ lệ bản đồ, địa hình; đủ điểm đặc trưng: đỉnh, chân dốc, chân taluy, khe tụ thủy, khu trũng, vị trí đổi cao độ.",
+      "Đo vẽ đủ địa vật: giao thông, nhà cửa, tường rào, sông suối, mương, đường dây, hạ tầng kỹ thuật, ranh giới; đo bổ sung khu vực bị che khuất.",
+      "TVGS đo kiểm tra hoặc yêu cầu đo kiểm tra độc lập tại vị trí đại diện, vị trí nghi ngờ, vị trí quan trọng với thiết kế."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Đo sâu, địa hình dưới nước (khi nhiệm vụ yêu cầu)",
+     "tc": [
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Sổ đo sâu, sổ đọc mực nước"
+     ],
+     "pp": [
+      "Kiểm tra thiết bị đo sâu, sào đo; đặt mốc và đọc mực nước định kỳ để quy đổi cao độ đáy; thời điểm ghi độ sâu và tọa độ phải đồng thời; phân biệt lớp bùn nhão với đáy ổn định."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "KHẢO SÁT HIỆN TRƯỜNG",
+     "muc": "Đo mặt cắt dọc, mặt cắt ngang (khi nhiệm vụ yêu cầu)",
+     "tc": [
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Sổ đo, bản vẽ mặt cắt"
+     ],
+     "pp": [
+      "Kiểm tra tim tuyến, cọc mốc, điểm đầu, điểm cuối, khoảng cách và bề rộng mặt cắt, mặt cắt bổ sung tại chỗ địa hình đổi đột ngột; mặt cắt ngang vuông góc tim tuyến; sai số khép cao độ toàn tuyến; đối chiếu với bản đồ địa hình."
+     ],
+     "diem": "WP"
+    },
+    {
+     "nhom": "XỬ LÝ SỐ LIỆU, LẬP HỒ SƠ",
+     "muc": "Xử lý số liệu",
+     "tc": [
+      "TCVN 9398:2026",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Bảng tính, tệp số liệu gốc"
+     ],
+     "pp": [
+      "Đối chiếu sổ đo, tệp gốc trong máy với số liệu xử lý; kiểm tra công thức, phần mềm, bình sai, thống nhất hệ tọa độ, cao độ; số liệu bất thường, thiếu hoặc vượt sai số phải giải trình, đo lại hoặc đo bổ sung; không chấp nhận sửa số liệu gốc."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ SỐ LIỆU, LẬP HỒ SƠ",
+     "muc": "Biên tập bản đồ địa hình",
+     "tc": [
+      "Thông tư số 68/2015/TT-BTNMT",
+      "Phương án kỹ thuật khảo sát được duyệt"
+     ],
+     "hs": [
+      "Phiếu kiểm tra bản đồ"
+     ],
+     "pp": [
+      "Đúng tỷ lệ, khung, lưới, ký hiệu, phân lớp, ghi chú; đủ đối tượng, không trùng, không đứt đoạn.",
+      "Kiểm tra mô hình độ cao, đường đặc trưng, đường đồng mức, điểm cao độ; đối chiếu ngẫu nhiên tọa độ, cao độ trên bản vẽ với số liệu gốc và thực địa.",
+      "Bản giấy, bản điện tử và dữ liệu số bàn giao phải thống nhất."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "XỬ LÝ SỐ LIỆU, LẬP HỒ SƠ",
+     "muc": "Báo cáo kết quả khảo sát địa hình",
+     "tc": [
+      "Nghị định số 217/2026/NĐ-CP"
+     ],
+     "hs": [
+      "Ý kiến kiểm tra báo cáo của TVGS"
+     ],
+     "pp": [
+      "Kiểm tra căn cứ, vị trí và điều kiện tự nhiên, tiêu chuẩn áp dụng, quy trình, phương pháp, khối lượng thực hiện, số liệu, đánh giá độ chính xác, kết luận, kiến nghị và phụ lục; đủ bảng tọa độ, cao độ, sơ đồ mốc, bản đồ, mặt cắt, tệp số liệu."
+     ],
+     "diem": "HP"
+    },
+    {
+     "nhom": "NGHIỆM THU",
+     "muc": "Nghiệm thu hiện trường, nghiệm thu kết quả, bàn giao mốc",
+     "tc": [
+      "Nghị định số 217/2026/NĐ-CP"
+     ],
+     "hs": [
+      "Biên bản nghiệm thu; biên bản bàn giao mốc"
+     ],
+     "pp": [
+      "Nghiệm thu từng bước mốc, lưới, đo vẽ ngoại nghiệp trước khi xử lý nội nghiệp; TVGS xác nhận khối lượng thực tế, tồn tại đã khắc phục và kiến nghị Chủ đầu tư nghiệm thu, phê duyệt báo cáo; bàn giao mốc, sơ đồ mốc cho Chủ đầu tư."
+     ],
+     "diem": "HP"
+    }
+   ],
+   "checklist": [],
+   "bang_phu": []
+  }
+ ],
+ "kem": {
+  "TNCOC": [
+   [
+    "Chuẩn bị thí nghiệm",
+    {
+     "OCELL": [
+      "Mục này áp dụng cho thí nghiệm nén tĩnh từ đầu cọc; cọc thí nghiệm bằng hộp tải trọng thực hiện theo mục giám sát thí nghiệm cọc bằng hộp tải trọng (O-cell)."
+     ]
+    }
+   ]
+  ],
+  "TUONGVAY": [
+   [
+    "Kiểm tra gia công lồng thép",
+    {
+     "NEODAT": [
+      "Kiểm tra vị trí ống chờ, lỗ chờ, thép gia cường vùng neo đất theo bản vẽ bố trí neo; ghi vào bản vẽ hoàn công tường để dùng khi khoan neo."
+     ]
+    }
+   ]
+  ],
+  "HAM": [
+   [
+    "Kiểm soát sàn/cấu kiện chống đỡ",
+    {
+     "NEODAT": [
+      "Phân đoạn giữ bằng neo đất: chỉ đào đợt tiếp theo khi các neo của tầng trên đã nghiệm thu, khóa đủ lực theo mục giám sát thi công neo đất."
+     ]
+    }
+   ],
+   [
+    "Theo dõi quan trắc và duy trì ổn định",
+    {
+     "NEODAT": [
+      "Chỉ xả lực, tháo neo tạm khi kết cấu thay thế đạt điều kiện chịu lực và theo trình tự thiết kế."
+     ]
+    }
+   ]
+  ],
+  "QUANTRAC": [
+   [
+    "Quan trắc trong quá trình thi công",
+    {
+     "NEODAT": [
+      "Theo dõi lực neo tại các neo có lắp thiết bị đo lực, đối chiếu cùng chuyển vị tường theo từng giai đoạn đào."
+     ]
+    }
+   ]
+  ],
+  "MONG": [
+   [
+    "Thi công cốt thép",
+    {
+     "KCTHEP": [
+      "Bu lông neo chân cột thép được cố định bằng dưỡng, đo tim, cao độ trước và sau khi đổ bê tông theo mục giám sát kết cấu thép."
+     ],
+     "LAPGHEP": [
+      "Thép chờ, lỗ chờ liên kết cột, vách lắp ghép được định vị bằng dưỡng, đo trước và sau khi đổ bê tông."
+     ]
+    }
+   ]
+  ],
+  "BTCT": [
+   [
+    "Tháo copha",
+    {
+     "DUL": [
+      "Sàn, dầm dự ứng lực: thời điểm tháo cốp pha, cây chống theo mục giám sát thi công cáp dự ứng lực."
+     ],
+     "LAPGHEP": [
+      "Bê tông mối nối, lớp đổ bù của kết cấu lắp ghép thực hiện theo mục giám sát kết cấu lắp ghép."
+     ]
+    }
+   ]
+  ],
+  "EPOXY": [
+   [
+    "Chuẩn bị bề mặt",
+    {
+     "NENXUONG": [
+      "Chỉ sơn khi nền xưởng đã nghiệm thu độ phẳng, đã chèn khe và độ ẩm nền đạt yêu cầu của nhà sản xuất sơn."
+     ]
+    }
+   ]
+  ]
+ },
+ "bo_dong": {
+  "TRACDAC": [
+   "Nội dung giám sát",
+   "TVGS TEXO"
+  ]
+ },
+ "doi_tieu_chuan": {
+  "TNCOC": {
+   "TCVN 9363:2012": "TCVN 9393:2026"
+  }
+ }
+}

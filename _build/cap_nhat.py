@@ -78,9 +78,17 @@ def dung_lai():
     for s in ("blocks.py", "build_library.py", "build_snippets.py"):
         print(">>", s)
         subprocess.run([sys.executable, os.path.join(HERE, s)], check=True)
+    from core import them_hang_muc              # hạng mục soạn tay không có trong đề cương nguồn, phải ghép lại sau mỗi lần dựng
+    n, tong, thieu = them_hang_muc.ghep()
+    print(f">> ghép {n} hạng mục soạn tay; thư viện có {tong} hạng mục")
+    for x in thieu:
+        print("   CẦN XEM LẠI:", x)
 
 
 def dong_bo(noi_dung, muc="patch"):
+    from core import hieu_luc
+    s, moi = hieu_luc.quet()
+    print(f"Sổ hiệu lực: {len(s['van_ban'])} văn bản, mới {len(moi)}, cần tra hoặc xử lý {len(hieu_luc.can_tra())}")
     vf = os.path.join(DATA, "VERSION.json")
     v = json.load(open(vf, encoding="utf-8"))
     a, b, c = [int(x) for x in v["phien_ban"].split(".")]
@@ -101,6 +109,7 @@ def dong_bo(noi_dung, muc="patch"):
         # chép đè (không xóa thư mục cũ) để chạy được cả khi thư mục chỉ cho phép ghi, không cho xóa
         shutil.copytree(os.path.join(ROOT, "core"), dst, ignore=shutil.ignore_patterns("__pycache__", "ui.py"), dirs_exist_ok=True)
         open(os.path.join(sd, "VERSION"), "w").write(v["phien_ban"] + "\n")
+        shutil.copyfile(os.path.join(ROOT, "CAP_NHAT.md"), os.path.join(sd, "references", "CAP_NHAT.md"))      # một bản hướng dẫn duy nhất
         out = os.path.join(ROOT, sk + ".skill")
         with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
             for r, ds, fs in os.walk(sd):

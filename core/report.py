@@ -42,9 +42,10 @@ def viec_phai_lam(res):
 
 def make_report(res, meta_info, out_path, nguoi_kiem_tra="", nguoi_duyet=None, ai=None):
     """nguoi_duyet: (chức danh, họ tên) – mặc định Trưởng phòng Kỹ thuật. ai: kết quả core.ai.kiem_tra (data) nếu có."""
+    K.ORG["dept"] = "PHÒNG KỸ THUẬT"      # phiếu là tài liệu nội bộ
     d = Document()
     s0 = d.sections[0]
-    ten = (meta_info.get("ten") or "Đề cương TVGS")[:40]
+    ten = (meta_info.get("ten") or "Đề cương TVGS")
     content = K.setup_section(s0, "A4P", "PHIẾU KIỂM TRA ĐỀ CƯƠNG TVGS", ten,
                               "Tài liệu nội bộ · Phiếu kiểm tra đề cương TVGS")
     K.para(d, "PHIẾU KIỂM TRA ĐỀ CƯƠNG TƯ VẤN GIÁM SÁT", 16, b=True, c=K.C["navy"], align=WD_ALIGN_PARAGRAPH.CENTER, after=2)
@@ -142,5 +143,6 @@ def make_report(res, meta_info, out_path, nguoi_kiem_tra="", nguoi_duyet=None, a
     nd = nguoi_duyet or ("TRƯỞNG PHÒNG KỸ THUẬT", K.ORG["signer"])
     signers = ([("NGƯỜI KIỂM TRA", nguoi_kiem_tra)] if nguoi_kiem_tra else []) + [(nd[0].upper(), nd[1])]
     K.signature_block(d, content, dt.date.today(), signers, ["Trung tâm lập đề cương", "Lưu P.KT"])
-    d.save(out_path)
+    from .xuat_word import luu_word
+    luu_word(d, out_path)
     return out_path

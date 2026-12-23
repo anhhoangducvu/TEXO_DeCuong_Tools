@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Giao diện dùng chung cho 2 app Streamlit: màn hình đăng nhập gọn, thanh bên (người ký kiểm, AI), CSS."""
+"""Giao diện dùng chung cho 2 app Streamlit: màn hình đăng nhập (cùng hình thức app Lập Biên bản Hiện trường), thanh bên (người ký kiểm, AI), CSS."""
 import base64
 import hmac
 import json
@@ -41,29 +41,53 @@ def setup(title, icon="📘"):
                        initial_sidebar_state="expanded" if st.session_state.get("_ok") else "collapsed")
 
 
-def gate(title):
-    """Màn hình đăng nhập đơn giản: logo, tên app, mật khẩu. Chưa đăng nhập thì không hiện thanh bên."""
+LOGIN_CSS = """
+<style>
+.stApp {background: linear-gradient(160deg, #fff 0%, #eef1fa 60%, #e1f4fa 100%);}
+.block-container {padding:9vh 1rem 2rem !important; max-width: 430px !important;}
+header[data-testid="stHeader"] {background: transparent;}
+[data-testid="InputInstructions"] {display:none;}
+[data-testid="stForm"] [data-baseweb="input"] button, [data-testid="stForm"] [data-baseweb="input"] > div {background:#fff !important;}
+[data-testid="stForm"] {background:#fff; border:1px solid #dfe2ec !important; border-radius:16px; padding:26px 22px 18px;
+  box-shadow:0 10px 30px rgba(12,1,80,.08);}
+.lg-logo {display:block; height:46px; margin:0 auto 14px;}
+.lg-t {text-align:center; color:#0C0150; font-size:21px; font-weight:700; line-height:1.3; margin:0 0 4px;}
+.lg-s {text-align:center; color:#6b6f80; font-size:13.5px; margin-bottom:18px;}
+.lg-by {text-align:center; color:#6b6f80; font-size:12px; margin-top:6px;}
+[data-testid="stForm"] label p {font-size:13px !important; font-weight:600; color:#6b6f80;}
+[data-testid="stForm"] input {font-size:16px;}
+[data-testid="stForm"] [data-baseweb="input"], [data-testid="stForm"] [data-baseweb="base-input"], [data-testid="stForm"] input {border-radius:9px; border-color:#cdd2e0; background:#fff !important;}
+[data-testid="stForm"] [data-baseweb="input"]:focus-within {border-color:#01A0C7; box-shadow:0 0 0 3px rgba(1,160,199,.15);}
+[data-testid="stForm"] button[kind="primaryFormSubmit"], [data-testid="stForm"] [data-testid="stBaseButton-primaryFormSubmit"] {
+  background:#0C0150; border:0; border-radius:10px; padding:11px 14px; font-weight:700; font-size:15px;}
+[data-testid="stForm"] button[kind="primaryFormSubmit"]:hover, [data-testid="stForm"] [data-testid="stBaseButton-primaryFormSubmit"]:hover {background:#1a0f75;}
+</style>
+"""
+
+
+def gate(title, sub="Phòng Kỹ thuật · Công ty CP TEXO Tư vấn và Đầu tư"):
+    """Màn hình đăng nhập cùng hình thức app Lập Biên bản Hiện trường: thẻ giữa nền sáng, logo, tên app, mật khẩu.
+    Chưa đăng nhập thì không hiện thanh bên."""
     if st.session_state.get("_ok"):
         return True
-    st.markdown("<style>.block-container{padding-top:4rem !important;}</style>", unsafe_allow_html=True)
-    _, mid, _ = st.columns([1, 2, 1])
-    with mid:
-        if os.path.exists(LOGO):
-            st.image(LOGO, width=170)
-        st.markdown(f"## {title}")
-        st.caption("Phòng Kỹ thuật · Công ty CP TEXO Tư vấn và Đầu tư")
-        with st.form("login"):
-            pw = st.text_input("Mật khẩu", type="password")
-            try:
-                ok = st.form_submit_button("Đăng nhập", type="primary", width="stretch")
-            except TypeError:
-                ok = st.form_submit_button("Đăng nhập", type="primary", use_container_width=True)
-            if ok:
-                if hmac.compare_digest(pw, _password()):
-                    st.session_state["_ok"] = True
-                    st.rerun()
-                else:
-                    st.error("Mật khẩu chưa đúng.")
+    st.markdown(LOGIN_CSS, unsafe_allow_html=True)
+    logo = ""
+    if os.path.exists(LOGO):
+        logo = f'<img class="lg-logo" src="data:image/png;base64,{base64.b64encode(open(LOGO, "rb").read()).decode()}" alt="TEXO"/>'
+    with st.form("login"):
+        st.markdown(f'{logo}<div class="lg-t">{title}</div><div class="lg-s">{sub}</div>', unsafe_allow_html=True)
+        pw = st.text_input("Mật khẩu", type="password", placeholder="Nhập mật khẩu")
+        try:
+            ok = st.form_submit_button("Đăng nhập", type="primary", width="stretch")
+        except TypeError:
+            ok = st.form_submit_button("Đăng nhập", type="primary", use_container_width=True)
+        if ok:
+            if hmac.compare_digest(pw, _password()):
+                st.session_state["_ok"] = True
+                st.rerun()
+            else:
+                st.error("Mật khẩu chưa đúng.")
+        st.markdown('<div class="lg-by">Người xây dựng: Hoàng Đức Vũ – Phòng Kỹ thuật</div>', unsafe_allow_html=True)
     st.stop()
 
 
@@ -95,8 +119,8 @@ def sidebar(kiem_tra=True):
             out["chuc_danh_duyet"] = st.text_input("Chức danh người duyệt", "Trưởng phòng Kỹ thuật", key="cd_duyet")
             out["nguoi_duyet"] = st.text_input("Người duyệt", "Hoàng Đức Vũ", key="nguoi_duyet")
         else:
-            out["nguoi_ky_tvgs"] = st.text_input("Đại diện TVGS ký tờ lót", key="nguoi_ky_tvgs",
-                                                 help="In ở ô ký 'Đại diện Tư vấn giám sát' trên tờ lót. Để trống nếu ký tay.")
+            out["nguoi_ky_tvgs"] = st.text_input("Đại diện TEXO ký trang phê duyệt", key="nguoi_ky_tvgs",
+                                                 help="In ở ô ký của Công ty TEXO trên trang phê duyệt. Để trống nếu ký tay.")
             out["nguoi_lap"] = st.text_input("Người lập (nội bộ, không in)", key="nguoi_lap")
 
         st.markdown("### 🤖 Trợ lý AI (tùy chọn)")
@@ -143,7 +167,7 @@ def sidebar(kiem_tra=True):
             if not out["ai"]:
                 st.info("Nhập key và chọn model để bật AI.")
         st.divider()
-        st.caption("⚖️ Rà soát văn bản pháp luật, tiêu chuẩn bằng TEXO Legal Reviewer trước khi trình ký.")
+        st.caption("⚖️ Rà soát văn bản pháp luật, tiêu chuẩn bằng Công cụ Rà soát căn cứ pháp lý trước khi trình ký.")
         st.caption(f"Dữ liệu v{vi['phien_ban']} · pháp lý cập nhật {vi['phap_ly_ngay']} · Xây dựng: Hoàng Đức Vũ")
     return out
 

@@ -1,5 +1,66 @@
 # Nhật ký – Bộ công cụ Đề cương TVGS
 
+## 23/12/2026 – v1.9.1
+**Anh Vũ yêu cầu:** thêm các mảng còn thiếu (neo đất, O-cell, lắp ghép, nhà xưởng, khảo sát), hợp nhất kết cấu thép và cáp dự ứng lực; đưa bản skill 1.9.0 vào bộ dựng và hai app.
+**Đã làm:**
+- Lấy lõi từ skill 1.9.0 đang lưu trên tài khoản. Lõi trên máy là bản 1.8.1 nguyên gốc, không có chỗ sửa riêng. Máy nhận luôn bản 1.8.2: `core/xuat_word.py`, file Word mở ra không còn hỏi cập nhật trường, mục lục có sẵn số trang.
+- App Tạo: ô neo đất, O-cell, cầu trục – bệ máy; kết cấu lắp ghép; ba loại gói khảo sát (ẩn ô tầng, móng, kết cấu, tự đặt tên gói thầu, chỉ hiện hạng mục khảo sát). Nút chọn mẫu đổi theo đề xuất khi đổi loại công trình.
+- App Kiểm tra: tự nhận đề cương giám sát khảo sát và chấm theo tiêu chí riêng.
+- `_build/cap_nhat.py`: `dung-lai` tự ghép hạng mục soạn tay; `dong-bo` chép `CAP_NHAT.md` sang hai skill (trước đây hai bản lệch nhau).
+- `requirements.txt` thêm pypdf; thêm `packages.txt` cho Streamlit Cloud.
+**Kiểm thử:** app Tạo chạy 9 kiểu (cao tầng có neo và O-cell, nhà xưởng, ba loại khảo sát, QLDA, hai tập, một tập, mặc định), không lỗi, không có văn bản hết hiệu lực; app Kiểm tra chấm đề cương khảo sát.
+**Còn lại:** chưa đẩy lên Streamlit; các văn bản chưa tra xem `python -m core.hieu_luc can-tra`; người chuyên môn đọc góp ý hạng mục mới.
+**Lưu bản cũ:** `_luu_tru/261223 ban cu v1.8.1/`.
+
+## 22/12/2026 – v1.8.0
+**Anh Vũ yêu cầu:** chỉ cập nhật tình trạng hiệu lực của văn bản, tiêu chuẩn đang có trong đề cương, không sửa nội dung chi tiết; trang đăng nhập hai app giống app Lập Biên bản Hiện trường.
+**Đã làm:**
+- Trả lại hai chỗ sửa nội dung của bản 1.7.0 (cấp phối đá dăm: 800 m2, 22 TCN 346-06).
+- Tra thêm 113 văn bản, tiêu chuẩn (VSQI, Cổng TTĐT Chính phủ, Bộ Xây dựng); kết quả từng mục ở `_build/tra_hieu_luc_261222.tsv` và `core/data/so_hieu_luc.json`.
+- Đổi ký hiệu sang bản hiện hành, giữ nguyên câu chữ: TCVN 4085:2011 → 2025, 9398:2012 → 2026, 9393:2012 → 2026, 8819:2011 → 13567-1:2022, 5730:2008 → 2020, 8652:2012 → 2020, 7027:2013 → 2025, 8491-1:2011 → 2026, 8789:2011 → 12705-5:2019, 4091:1985 → TCXDVN 371:2006.
+- Theo ý anh Vũ (đề cương coi như cập nhật tại thời điểm xuất), 23 dòng "TCVN 4085:2011 / mục…, bảng…" cũng đổi sang TCVN 4085:2025. Còn chờ anh quyết: Thông tư 11/2021/TT-BXD (đã thay bằng 36/2026/TT-BXD, nhưng câu trong thư viện nói về thí nghiệm); TCVN 3254:1989 (hết hiệu lực, không có bản thay thế). Hai mục này để ở mức "cần rà soát" trong app Kiểm tra.
+- App Kiểm tra bắt thêm 10 tiêu chuẩn hết hiệu lực (`phap_ly.json`).
+- Trang đăng nhập: thẻ trắng giữa nền sáng, logo, tên app, dòng mô tả, ô mật khẩu, nút xanh đậm, dòng người xây dựng – cùng hình thức app Lập Biên bản Hiện trường (`core/ui.py`, hàm `gate`).
+**Kiểm thử:** tạo đề cương đủ 60 hạng mục (Cơ bản, Nâng cao, QLDA, hai tập, một tập): tự kiểm 100/100, không còn ký hiệu cũ ở dòng không dẫn mục; app Kiểm tra bắt được 7 bản cũ cài thử; trang đăng nhập chạy thử trên máy tính và màn hình điện thoại, sai mật khẩu báo lỗi, đúng mật khẩu vào app.
+**Còn lại:** 77 mục chưa tra hoặc chưa rõ (QCVN, TCXD, TCN, một số TCVN nhiều phần ghi thiếu số phần, phần lớn văn bản luật). Kết quả lấy qua công cụ tìm kiếm có ghi rõ nguồn trong sổ.
+**Lưu bản cũ:** `_luu_tru/261221 ban cu v1.6.0/` (bản 1.7.0 chỉ khác dữ liệu, xem CHANGELOG).
+
+## 21/12/2026 (tối) – v1.7.0
+**Anh Vũ yêu cầu:** làm tiếp việc rà hiệu lực theo sổ hiệu lực, trước hết là các tiêu chuẩn đang dùng lẫn hai bản.
+**Đã làm:** tra và thống nhất một bản cho 6 tiêu chuẩn, quy chuẩn: TCVN 9360:2024, TCVN 9364:2024, TCVN 8859:2023, TCVN 5308:1991, TCVN 2622:1995, QCVN 06:2022/BXD và Sửa đổi 1:2023. Sửa kèm: TCVN 5687:2010 thành 2024, TCVN 4244:2021 (không có) thành 2005, "TCVN 232:1999" thành TCXD 232:1999.
+**Đổi trị số:** cấp phối đá dăm, thử độ chặt khi thi công từ 800 m2 thành 2000 m2 một vị trí, phương pháp rót cát theo AASHTO T 191 (TCVN 8859:2023, mục 8.3.2). Bản toàn văn dùng để đối chiếu đăng tại vnce.vn, không phải trang của cơ quan ban hành.
+**Nơi sửa:** `sua_loi_noi_dung.json`, `phap_ly.json` (6 dòng hết hiệu lực), `thu_vien_hang_muc.json`, `so_hieu_luc.json`, `_build/thu_vien_bo_sung.json`, `_build/build_library.py`.
+**Kiểm thử:** tạo đề cương đủ 60 hạng mục mẫu Cơ bản, Nâng cao, QLDA, hai tập, một tập: không còn bản cũ, tự kiểm TVGS 100/100. App Kiểm tra bắt được bản cũ khi cài thử vào đề cương. Chưa chạy `dung-lai` vì không có đề cương nguồn.
+**Việc đang chờ:** 161 văn bản, tiêu chuẩn chưa tra hoặc chưa rõ; luật, nghị định, thông tư chưa rà trong đợt này. TCVN 4086:2021, TCVN 9396:2012 cần tra lại do trang VSQI lỗi.
+**Lưu bản cũ:** `_luu_tru/261221 ban cu v1.6.0/`.
+
+## 21/12/2026 (chiều) – v1.6.0
+**Anh Vũ yêu cầu:** sửa bảng thử kín, thử áp phần cơ điện bị dồn cột; chuẩn bị cập nhật hiệu lực luật, nghị định, thông tư, tiêu chuẩn.
+**Đã làm:** thêm `chia_cot()` trong `core/texo_docx_kit.py`; sửa thẻ bố cục bảng; in đủ mọi phiếu kiểm tra; tạo sổ hiệu lực `core/data/so_hieu_luc.json` và lệnh `python -m core.hieu_luc`.
+**Kiểm thử:** xuất đề cương đủ 60 hạng mục, đo toàn bộ 130 bảng TVGS và 59 bảng QLDA: không còn cột hẹp hơn từ dài nhất.
+**Việc đang chờ:** rà hiệu lực 176 văn bản, tiêu chuẩn theo mục 5 của `CAP_NHAT.md`.
+**Lưu bản cũ:** `_luu_tru/261221 ban cu v1.5.1/`.
+
+## 21/12/2026 (chiều) – v1.5.1
+**Anh Vũ yêu cầu:** tên dự án ở đầu trang bị cắt ("UDIC TOWER" còn "UDIC TO"); bìa, trang ký duyệt QLDA phải giống TVGS; ô gợi ý không dùng tên, giá trị của dự án thật.
+**Nguyên nhân:** `core/generator.py` cắt tên ở 34 ký tự, tên gói thầu ở 60 ký tự; QLDA có hàm vẽ bìa riêng.
+**Đã làm:** bỏ mọi chỗ cắt chữ ở nội dung in ra; một hàm bìa, tờ lót, đầu trang, chân trang dùng chung cho ba loại đề cương; thay ô gợi ý bằng dấu "…".
+**Lưu ý:** đề cương TVGS xuất từ trước, có tên dự án hoặc tên công trình dài hơn 34 ký tự, đều bị cắt ở đầu trang; cần xuất lại hoặc sửa tay.
+**Lưu bản cũ:** `_luu_tru/261221 ban cu v1.5.0/`.
+
+## 21/12/2026 (chiều) – v1.5.0
+**Anh Vũ yêu cầu:** sửa tiếp thư viện, sau đó làm app Streamlit cho cả QLDA và TVGS, cho chọn đầu mục khi tạo.
+**Đã làm:** 21 quy tắc sửa câu chữ, dẫn chiếu trong `sua_loi_noi_dung.json`, áp vào thư viện (38 chỗ). App Tạo: ba loại đề cương, chọn nhóm việc, từng việc, biểu mẫu, bảng nhân sự, giai đoạn, báo cáo, thời hạn; lưu và mở lại thông tin `.json`. App Kiểm tra: tự nhận loại, phiếu QLDA và TVGS riêng. Thêm `core/nhap_lieu.py`; `requirements.txt` thêm pillow.
+**Kiểm thử:** tạo đủ bốn kiểu xuất trên app; nạp thông tin CT3, đề cương QLDA ra giống bản lập bằng skill; chấm lại đề cương CT3 của đơn vị lập ra đúng các lỗi đã biết.
+**Lưu bản cũ:** `_luu_tru/261221 ban cu v1.4.0/`.
+
+## 21/12/2026 – v1.4.0
+**Anh Vũ yêu cầu:** gộp skill lập đề cương QLDA vào skill đề cương đã có, không để skill riêng; đề cương dùng văn viết.
+**Đã làm:** thêm vào lõi `qlda.py`, `so_do.py`, `gop.py`, `qlda_checker.py`, `qlda_report.py`, dữ liệu `qlda_noi_dung.json`, `qlda_tieu_chi.json`; `scripts/tao_de_cuong.py` có `--loai TVGS|QLDA|CA_HAI`, `--gop`; `scripts/kiem_tra.py` có `--loai`, `--hop-dong`. Luật Đấu thầu trong `phap_ly.json` đánh dấu chỉ dùng cho QLDA.
+**Kiểm thử:** đề cương TVGS mẫu ra giống hệt bản 1.3.3; gói CT3 ra hai tập (44 và 213 trang) và một tập (246 trang).
+**Lưu bản cũ:** `_luu_tru/261221 ban cu v1.3.3/`.
+**Chưa làm:** hai app Streamlit chưa có phần QLDA. Đề xuất chờ duyệt: xem mục E trong `_skills/texo-lap-decuong/docs/HOC_TAP.md`.
+
 ## 08/12/2026 – v1.3.3
 **Anh Vũ yêu cầu:** anh em xuất đề cương trên app bị gạch đầu dòng thụt vào một đoạn (trong bảng không bị), phải sửa tay; mục "8.1.7. CĐT: Là tất cả các phòng ban của {CDT}…" ra sai; bỏ chú thích "(Ký, ghi rõ họ tên, đóng dấu)". Xem cả bản dựng.
 **Nguyên nhân:** không phải do Streamlit. (1) `core/generator.py` hàm gạch đầu dòng đặt treo dòng (lề trái 0,63 cm, dòng đầu −0,45 cm). (2) `_build/build_snippets.py` coi dòng đánh số "1. CĐT: …" là tiêu đề; nhánh tiêu đề trong lõi không thay mã {CDT}/{DU_AN}. (3) Cùng kiểu: "4.2. Tên mục: a) …" thành tiêu đề quá dài, bị hạ thành đoạn thường.

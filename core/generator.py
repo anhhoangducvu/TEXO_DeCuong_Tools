@@ -16,6 +16,7 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor, Twips
 
 from . import texo_docx_kit as K
+from .xuat_word import luu_word
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
@@ -40,10 +41,18 @@ def load(name):
 # =====================================================================  GỢI Ý THEO QUY MÔ
 LOAI_CT = ["Dân dụng – nhà cao tầng", "Dân dụng – nhà thấp tầng, công trình công cộng", "Công nghiệp – nhà xưởng, kho",
            "Hạ tầng kỹ thuật, giao thông nội bộ", "Công trình xử lý nước thải, hạ tầng môi trường", "Gói chuyên đề – thi công cọc", "Gói chuyên đề – khoan khảo sát địa chất",
-           "Gói chuyên đề – trắc đạc, quan trắc"]
+           "Gói chuyên đề – trắc đạc, quan trắc", "Gói chuyên đề – khảo sát địa hình", "Gói chuyên đề – khảo sát địa hình và địa chất"]
+# Gói giám sát khảo sát phục vụ thiết kế: phần chung, nhân sự, biểu mẫu theo khảo sát (core/khao_sat.py)
+KHAO_SAT = {"Gói chuyên đề – khoan khảo sát địa chất": ["KHOANKS"], "Gói chuyên đề – khảo sát địa hình": ["KSDIAHINH"],
+            "Gói chuyên đề – khảo sát địa hình và địa chất": ["KSDIAHINH", "KHOANKS"]}
 CAP_CT = ["Đặc biệt", "I", "II", "III", "IV"]
 MONG = ["Cọc ép / cọc đóng BTCT", "Cọc khoan nhồi", "Tường vây / Barrette", "Móng nông"]
-KET_CAU = ["BTCT toàn khối", "Cáp dự ứng lực", "Kết cấu thép"]
+KET_CAU = ["BTCT toàn khối", "Cáp dự ứng lực", "Kết cấu thép", "BTCT lắp ghép"]
+
+
+def la_khao_sat(info):
+    """Đề cương giám sát khảo sát phục vụ thiết kế (khác giám sát thi công)."""
+    return info.get("loai_ct") in KHAO_SAT
 
 
 def de_xuat_muc_mau(info):
@@ -77,9 +86,9 @@ def de_xuat_hang_muc(info):
     kc = info.get("ket_cau", [])
     s = ["NANGLUC", "VATLIEU"]
     if loai == "Gói chuyên đề – thi công cọc":
-        return s + ["TRACDIA", "EPCOC" if "Cọc khoan nhồi" not in mong else "KHOANNHOI", "TNCOC", "ATLD"]
-    if loai == "Gói chuyên đề – khoan khảo sát địa chất":
-        return ["NANGLUC", "KHOANKS", "ATLD"]
+        return s + ["TRACDIA", "EPCOC" if "Cọc khoan nhồi" not in mong else "KHOANNHOI", "TNCOC"] + (["OCELL"] if info.get("o_cell") else []) + ["ATLD"]
+    if la_khao_sat(info):
+        return ["NANGLUC_KS"] + KHAO_SAT[loai] + ["ATLD_KS"]
     if loai == "Gói chuyên đề – trắc đạc, quan trắc":
         return ["NANGLUC", "TRACDAC", "ATLD"]
     s += ["TRACDIA"]
@@ -87,15 +96,19 @@ def de_xuat_hang_muc(info):
         s += ["EPCOC", "TNCOC"]
     if "Cọc khoan nhồi" in mong:
         s += ["KHOANNHOI", "TNCOC"]
+    if info.get("o_cell"):
+        s += ["TNCOC", "OCELL"]
     if "Tường vây / Barrette" in mong:
         s += ["TUONGVAY"]
+    if info.get("neo_dat"):
+        s += ["NEODAT", "QUANTRAC"]
     s += ["DAODAT", "MONG"]
     if so_ham:
         s += ["HAM"]
     if so_ham or so_tang >= 15 or "Tường vây / Barrette" in mong:
         s += ["QUANTRAC"]
     if loai.startswith("Công trình xử lý nước thải"):
-        s = ["NANGLUC", "VATLIEU", "TRACDIA", "DAODAT"] + [x for x in s if x in ("EPCOC", "KHOANNHOI", "TNCOC")] + \
+        s = ["NANGLUC", "VATLIEU", "TRACDIA", "DAODAT"] + [x for x in s if x in ("EPCOC", "KHOANNHOI", "TNCOC", "OCELL")] + \
             ["MONG", "BE_BTCT", "BE_THAM", "XAYTRAT", "SONBA", "CHONGTHAM", "ONG_CN", "TB_CN", "DIEN_DK", "CHONGSET", "CTN", "PCCC",
              "HTKT", "CAYXANH", "AT_HC", "CHAYTHU_CN", "ITP_CN", "ATLD"]
         return list(dict.fromkeys(s))
@@ -104,10 +117,14 @@ def de_xuat_hang_muc(info):
         return list(dict.fromkeys(s))
     if "BTCT toàn khối" in kc or not kc:
         s += ["BTCT"]
+    if "BTCT lắp ghép" in kc:
+        s += ["LAPGHEP"]
     if "Cáp dự ứng lực" in kc:
         s += ["DUL"]
     if "Kết cấu thép" in kc or loai.startswith("Công nghiệp"):
         s += ["KCTHEP"]
+    if loai.startswith("Công nghiệp"):
+        s += ["NENXUONG", "MAITON"] + (["CAUTRUC"] if info.get("cau_truc", True) else [])
     s += ["CHONGTHAM", "XAYTRAT", "CUANHOM", "SONBA", "TRAN", "CHONGMOI"]
     if loai.startswith("Dân dụng"):
         s += ["CUAGO", "CUACC", "TBVS"]
@@ -142,6 +159,9 @@ def de_xuat_nhan_su(info, modules, level):
     rows = [dict(chuc_danh="Tư vấn giám sát trưởng", ho_ten=info.get("tvgs_truong", ""), chuyen_mon="Kỹ sư xây dựng; chứng chỉ hành nghề giám sát phù hợp hạng công trình",
                  nhiem_vu="Điều hành đoàn TVGS; đầu mối làm việc với CĐT; ký biên bản nghiệm thu giai đoạn, hoàn công, xác nhận khối lượng, báo cáo")]
     loai = info.get("loai_ct", "")
+    if la_khao_sat(info):
+        from . import khao_sat
+        return khao_sat.nhan_su(info, modules)
     if loai.startswith("Gói chuyên đề"):
         rows.append(dict(chuc_danh="Kỹ sư giám sát chuyên ngành", ho_ten="", chuyen_mon="Phù hợp công tác của gói thầu", nhiem_vu="Giám sát, nghiệm thu công việc; ghi nhật ký; lập báo cáo"))
     else:
@@ -175,6 +195,8 @@ class Doc:
         self.d = Document()
         self.n = [0, 0, 0, 0]          # PHẦN, 1., 1.1., 1.1.1.
         self.heads = []
+        self.modules = []              # hạng mục được chọn, dùng cho các câu, biểu mẫu đi kèm
+        self.phieu_da_co = set()       # tên phiếu kiểm tra đã in
         self._styles()
 
     # ---- kiểu chữ
@@ -320,9 +342,23 @@ def _la_dinh_nghia(t):
 
 
 # =====================================================================  CÁC PHẦN CỦA ĐỀ CƯƠNG
+# Bìa và tờ lót phê duyệt dùng chung cho mọi đề cương; loại khác TVGS chỉ khai chữ riêng trong info["_bia"]
+BIA = {"ten": "TƯ VẤN GIÁM SÁT THI CÔNG XÂY DỰNG", "co": 18, "vai_tro": "TƯ VẤN GIÁM SÁT", "ky": "ĐẠI DIỆN TƯ VẤN GIÁM SÁT"}
+
+
+def ten_dau_trang(f):
+    """Tên in ở đầu trang: tên ngắn do người lập đặt, không có thì đủ tên dự án. Không cắt chữ, tên dài tự xuống dòng."""
+    return f.get("ten_ngan") or f.get("du_an") or f.get("cong_trinh") or ""
+
+
+def chan_trang(loai, f):
+    return " · ".join(x for x in (loai, f.get("goi_thau"), "Lần ban hành 01") if x)
+
+
 def _cover(D, approval=False):
     f = D.info
     d = D.d
+    bia = dict(BIA, **(f.get("_bia") or {}))
     if os.path.exists(K.LOGO):
         p = d.add_paragraph()
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -332,10 +368,10 @@ def _cover(D, approval=False):
     p = D.p("", align=WD_ALIGN_PARAGRAPH.CENTER, after=4)
     K.run(p, "ĐỀ CƯƠNG", 26, b=True, c="0C0150")
     p = D.p("", align=WD_ALIGN_PARAGRAPH.CENTER, after=30)
-    K.run(p, "TƯ VẤN GIÁM SÁT THI CÔNG XÂY DỰNG", 18, b=True, c="0C0150")
+    K.run(p, bia["ten"], bia["co"], b=True, c="0C0150")
     pairs = [("DỰ ÁN", f.get("du_an")), ("CÔNG TRÌNH", f.get("cong_trinh")), ("GÓI THẦU", f.get("goi_thau")),
              ("ĐỊA ĐIỂM", f.get("dia_diem")), ("CHỦ ĐẦU TƯ", f.get("chu_dau_tu")), ("HỢP ĐỒNG", f.get("hop_dong")),
-             ("TƯ VẤN GIÁM SÁT", "CÔNG TY CỔ PHẦN TEXO TƯ VẤN VÀ ĐẦU TƯ")]
+             (bia["vai_tro"], "CÔNG TY CỔ PHẦN TEXO TƯ VẤN VÀ ĐẦU TƯ")]
     pairs = [(a, b) for a, b in pairs if b]
     t = K.new_table(d, [2600, 400, 6026], rows=len(pairs))
     for (a, b), r in zip(pairs, t.rows):
@@ -355,7 +391,7 @@ def _cover(D, approval=False):
                 K.margins(c, 40, 40)
         K.cp(t.cell(0, 0), "CHỦ ĐẦU TƯ", 12.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         K.cp(t.cell(1, 0), "PHÊ DUYỆT", 12.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
-        K.cp(t.cell(0, 1), "ĐẠI DIỆN TƯ VẤN GIÁM SÁT", 12.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
+        K.cp(t.cell(0, 1), bia["ky"], 12.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         K.cp(t.cell(1, 1), "CÔNG TY CỔ PHẦN TEXO TƯ VẤN VÀ ĐẦU TƯ", 11.5, b=True, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         for k in (0, 1):
             K.cp(t.cell(2, k), "", 11, align=WD_ALIGN_PARAGRAPH.CENTER, after=70)  # chừa chỗ ký, không ghi chú thích
@@ -399,9 +435,14 @@ def _toc(D):
 
 
 def _fill_toc(D):
-    """Ghi sẵn danh sách tiêu đề vào vùng kết quả của trường TOC (Word cập nhật số trang khi mở)."""
+    """Ghi sẵn mục lục vào vùng kết quả của trường TOC: tiêu đề có liên kết, dấu chấm dẫn, chỗ ghi số trang.
+    Số trang do luu_word() tính khi xuất, không bật cờ updateFields (cờ này làm Word hỏi mỗi lần mở)."""
+    from docx.enum.text import WD_TAB_ALIGNMENT, WD_TAB_LEADER
+    from docx.text.paragraph import Paragraph
     par = D._toc_par
     anchor = par
+    dau = [p for p in D.d.paragraphs if p.style.name in ("Heading 1", "Heading 2", "Heading 3")]
+    D.muc_luc, vt = [], 0
     for lv, txt in D.heads:
         if lv > 3:
             continue
@@ -410,19 +451,32 @@ def _fill_toc(D):
             if ch.tag != qn("w:pPr"):
                 np_.remove(ch)
         anchor._p.addnext(np_)
-        from docx.text.paragraph import Paragraph
         newp = Paragraph(np_, par._parent)
-        newp.paragraph_format.left_indent = Cm(0.6 * (lv - 1))
-        newp.paragraph_format.space_after = Pt(1)
-        K.run(newp, txt, 12 if lv > 1 else 12.5, b=(lv == 1))
+        pf = newp.paragraph_format
+        pf.left_indent, pf.right_indent, pf.space_after = Cm(0.6 * (lv - 1)), Cm(1), Pt(1)
+        pf.tab_stops.add_tab_stop(Twips(9071), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
+        co = 12 if lv > 1 else 12.5
+        K.run(newp, txt, co, b=(lv == 1))
+        newp.add_run().add_tab()
+        K.run(newp, "0", co, b=(lv == 1))
+        D.muc_luc.append((txt, newp.runs[-1]))
+        k = next((i for i in range(vt, len(dau)) if dau[i].text == txt), None)
+        if k is not None:                       # bấm vào dòng mục lục là tới tiêu đề
+            vt, ten, h = k + 1, f"_Toc{900000 + k}", dau[k]._p
+            a, z = OxmlElement("w:bookmarkStart"), OxmlElement("w:bookmarkEnd")
+            for e in (a, z):
+                e.set(qn("w:id"), str(900000 + k))
+            a.set(qn("w:name"), ten)
+            pPr = h.find(qn("w:pPr"))
+            pPr.addnext(a) if pPr is not None else h.insert(0, a)
+            h.append(z)
+            lk = OxmlElement("w:hyperlink"); lk.set(qn("w:anchor"), ten); lk.set(qn("w:history"), "1")
+            for r in list(np_.findall(qn("w:r"))):
+                lk.append(r)
+            np_.append(lk)
         anchor = newp
     r = anchor.add_run()
     r._r.append(D._toc_end)
-    # yêu cầu Word cập nhật trường khi mở
-    settings = D.d.settings.element
-    uf = OxmlElement("w:updateFields")
-    uf.set(qn("w:val"), "true")
-    settings.append(uf)
 
 
 def _viet_tat(D):
@@ -435,11 +489,41 @@ def _viet_tat(D):
             ["NCR", "Phiếu ghi nhận sự không phù hợp"], ["RFI", "Phiếu yêu cầu cung cấp, làm rõ thông tin"]]
     if D.level == "Cơ bản":
         rows = rows[:10]
+    if la_khao_sat(D.info):
+        rows = [[a, "Nhà thầu khảo sát xây dựng" if a == "NT" else b] for a, b in rows if a not in ("HSTK", "BPTC", "ITP", "MIR / WIR", "RFI")] + [["GNSS", "Hệ thống định vị vệ tinh toàn cầu"], ["SPT", "Thí nghiệm xuyên tiêu chuẩn"]]
     D.table([2200, 6826], ["Viết tắt", "Diễn giải"], rows, size=11)
     D.page_break()
 
 
+def trong_tam(D, ai):
+    """Đặc điểm công trình, trọng tâm giám sát do Trợ lý AI gợi ý."""
+    D.bullets([x for x in ai.get("dac_diem", []) if isinstance(x, str)])
+    rows = [[str(k + 1), t.get("cong_tac", ""), t.get("rui_ro", ""), t.get("bien_phap", "")]
+            for k, t in enumerate(x for x in ai.get("trong_tam", []) if isinstance(x, dict))]
+    if rows:
+        D.table([600, 2200, 2900, 3326], ["TT", "Công tác", "Rủi ro chính", "Biện pháp giám sát, điểm kiểm soát"], rows, size=10.5, center_cols=(0,))
+
+
+def _bang_tieu_chuan(D, modules, LIB, dau=()):
+    """Bảng quy chuẩn, tiêu chuẩn theo công tác; tiêu chuẩn đã nêu ở công tác trước không lặp lại."""
+    rows, seen = [], set()
+    for m in modules:
+        mm = LIB.get(m)
+        if not mm:
+            continue
+        std = [s for s in mm["tieu_chuan"] if s not in seen]
+        seen.update(std)
+        if std:
+            ten = mm["ten"].replace("Giám sát ", "").replace("Kiểm tra ", "")
+            rows.append([ten[:1].upper() + ten[1:], "; ".join(std)])
+    rows = [list(r) for r in dau] + rows
+    D.table([700, 3300, 5026], ["TT", "Công tác", "Quy chuẩn, tiêu chuẩn tham chiếu"], [[str(k + 1)] + r for k, r in enumerate(rows)], size=10.5, center_cols=(0,))
+
+
 def _phan_1(D, modules, LIB, PL):
+    if la_khao_sat(D.info):
+        from . import khao_sat
+        return khao_sat.phan_1(D, modules, LIB, PL)
     f, lv = D.info, D.level
     ADV = load("noi_dung_nang_cao.json")
     D.part("Thông tin chung và cơ sở thực hiện")
@@ -464,7 +548,7 @@ def _phan_1(D, modules, LIB, PL):
     if f.get("chieu_cao"):
         qm.append(f"Chiều cao công trình: {f['chieu_cao']} m.")
     if f.get("mong"):
-        qm.append("Giải pháp nền móng: " + ", ".join(f["mong"]).lower() + ".")
+        qm.append("Giải pháp nền móng: " + ", ".join(x[:1].lower() + x[1:] for x in f["mong"]) + (", neo đất giữ tường hố đào" if f.get("neo_dat") else "") + ".")
     if f.get("ket_cau"):
         qm.append("Giải pháp kết cấu: " + ", ".join(f["ket_cau"]) + ".")
     for line in (f.get("mo_ta_quy_mo") or "").splitlines():
@@ -474,11 +558,7 @@ def _phan_1(D, modules, LIB, PL):
     ai = f.get("_ai") or {}
     if ai.get("dac_diem") or ai.get("trong_tam"):
         D.h(3, "Đặc điểm công trình và trọng tâm giám sát")
-        D.bullets([x for x in ai.get("dac_diem", []) if isinstance(x, str)])
-        rows = [[str(k + 1), t.get("cong_tac", ""), t.get("rui_ro", ""), t.get("bien_phap", "")]
-                for k, t in enumerate(x for x in ai.get("trong_tam", []) if isinstance(x, dict))]
-        if rows:
-            D.table([600, 2200, 2900, 3326], ["TT", "Công tác", "Rủi ro chính", "Biện pháp giám sát, điểm kiểm soát"], rows, size=10.5, center_cols=(0,))
+        trong_tam(D, ai)
     if lv == "Nâng cao":
         D.h(3, "Các bên tham gia dự án")
         ben = f.get("cac_ben") or []
@@ -508,7 +588,7 @@ def _phan_1(D, modules, LIB, PL):
     # ---- cơ sở thực hiện
     D.h(2, "Cơ sở thực hiện công tác giám sát")
     D.h(3, "Văn bản quy phạm pháp luật")
-    vb = [x for x in PL["hien_hanh"] if lv == "Nâng cao" or x.get("mau") == "B"]
+    vb = [x for x in PL["hien_hanh"] if (lv == "Nâng cao" or x.get("mau") == "B") and x.get("chi", "TVGS") == "TVGS"]
     rows = [[str(k + 1), x["ky_hieu"] + (f" ngày {x['ngay']}" if x.get("ngay") else ""), x["noi_dung"]] for k, x in enumerate(vb)]
     rows.append([str(len(rows) + 1), "Các văn bản quy phạm pháp luật khác", "Có liên quan, còn hiệu lực tại thời điểm thực hiện công việc"])
     D.table([700, 3900, 4426], ["TT", "Văn bản", "Nội dung áp dụng"], rows, size=10.5, center_cols=(0,))
@@ -522,17 +602,7 @@ def _phan_1(D, modules, LIB, PL):
     D.p("Áp dụng danh mục quy chuẩn, tiêu chuẩn được phê duyệt cùng hồ sơ thiết kế và chỉ dẫn kỹ thuật của dự án; quy chuẩn kỹ thuật quốc gia là bắt buộc trong phạm vi điều chỉnh. "
         "Tiêu chuẩn được dùng đúng phiên bản còn hiệu lực tại thời điểm áp dụng, trừ trường hợp hồ sơ thiết kế, hợp đồng quy định khác phù hợp pháp luật. "
         "Các tiêu chuẩn tham chiếu chính cho từng công tác như sau:")
-    rows, seen = [], set()
-    for m in modules:
-        mm = LIB.get(m)
-        if not mm:
-            continue
-        std = [s for s in mm["tieu_chuan"] if s not in seen][:8]
-        seen.update(std)
-        if std:
-            rows.append([mm["ten"].replace("Giám sát ", "").replace("Kiểm tra ", "")[:1].upper() + mm["ten"].replace("Giám sát ", "").replace("Kiểm tra ", "")[1:], "; ".join(std)])
-    rows.insert(0, ["An toàn trong thi công, PCCC", "QCVN 18:2021/BXD; QCVN 06:2022/BXD và sửa đổi (nếu áp dụng)"])
-    D.table([700, 3300, 5026], ["TT", "Công tác", "Quy chuẩn, tiêu chuẩn tham chiếu"], [[str(k + 1)] + r for k, r in enumerate(rows)], size=10.5, center_cols=(0,))
+    _bang_tieu_chuan(D, modules, LIB, [["An toàn trong thi công, PCCC", "QCVN 18:2021/BXD; QCVN 06:2022/BXD và sửa đổi (nếu áp dụng)"]])
 
     # ---- vai trò các bên
     D.h(2, "Vai trò, quyền và nghĩa vụ của các bên")
@@ -558,6 +628,9 @@ def _phan_1(D, modules, LIB, PL):
 
 
 def _phan_2(D, modules):
+    if la_khao_sat(D.info):
+        from . import khao_sat
+        return khao_sat.phan_2(D, modules)
     lv = D.level
     ADV = load("noi_dung_nang_cao.json")
     D.page_break()
@@ -674,7 +747,10 @@ def _phan_2(D, modules):
                "Báo cáo giai đoạn, báo cáo hoàn thành hạng mục; báo cáo đột xuất khi có sự cố hoặc vấn đề phát sinh;",
                "Báo cáo hoàn thành công tác giám sát thi công xây dựng theo mẫu quy định tại Nghị định số 207/2026/NĐ-CP."])
     D.h(3, "Thời hạn nộp báo cáo")
-    if lv == "Nâng cao":
+    if D.info.get("bao_cao"):       # hạn báo cáo theo hợp đồng (gói QLDA và TVGS) – dùng đúng một bảng cho cả hai đề cương
+        D.table([2300, 2900, 3871], ["Báo cáo", "Hạn nộp", "Nội dung"], [list(r) for r in D.info["bao_cao"]] +
+                [["Báo cáo hoàn thành công tác giám sát", "Theo hợp đồng, trước khi nghiệm thu hoàn thành", "Theo mẫu của Nghị định số 207/2026/NĐ-CP"]], size=10.5)
+    elif lv == "Nâng cao":
         D.snippet(ADV["bao_cao"])
     else:
         D.table([700, 3600, 4726], ["TT", "Loại báo cáo", "Thời hạn nộp"], [
@@ -747,7 +823,7 @@ def _module(D, m, idx):
     tcs = m.get("tieu_chuan_tham_chieu") or []
     if tcs:
         D.sub("Tiêu chuẩn, tài liệu tham chiếu")
-        D.bullets(tcs[:10])
+        D.bullets(tcs)
     rows = m.get("hang") or []
     if rows:
         widths = [3000, 6026]
@@ -772,6 +848,8 @@ def _module(D, m, idx):
                 K.shade(cell, K.C["label"])
                 K.margins(cell)
                 K.cp(cell, group, 10.5, b=True, c=K.C["navy"])
+                for pg in cell.paragraphs:          # tên nhóm không nằm một mình ở cuối trang
+                    pg.paragraph_format.keep_with_next = True
             row = t.add_row()
             a, b = row.cells
             for c in (a, b):
@@ -780,54 +858,80 @@ def _module(D, m, idx):
             K.shade(a, K.C["first"])
             K.cp(a, r.get("muc") or "", 10.5, b=True)
             if r.get("tc"):
-                K.cp(a, "Tiêu chuẩn: " + "; ".join(r["tc"][:6]), 9.5, i=True, c=K.C["grey"], first=False)
+                K.cp(a, "Tiêu chuẩn: " + "; ".join(r["tc"]), 9.5, i=True, c=K.C["grey"], first=False)
             if r.get("hs"):
-                K.cp(a, "Hồ sơ: " + "; ".join(r["hs"][:5]), 9.5, i=True, c=K.C["teal"], first=False)
+                K.cp(a, "Hồ sơ: " + "; ".join(r["hs"]), 9.5, i=True, c=K.C["teal"], first=False)
             if r.get("diem"):
                 K.cp(a, "Điểm kiểm soát: " + r["diem"], 9.5, b=True, c=K.C["orange"], first=False)
             first = True
-            for line in r.get("pp") or []:
+            them = [x for ma, ds in (r.get("kem") or {}).items() if ma in D.modules for x in ds]
+            for line in (r.get("pp") or []) + them:
                 txt = line if re.match(r"^([a-zđ]\)|\d+[\.\)])", line) else "- " + line
                 K.cp(b, txt, 10.5, first=first)
                 first = False
         D.p("", after=4)
     if D.level == "Nâng cao":
-        for ck in (m.get("checklist") or [])[:4]:
-            rows = ck["rows"]
-            if len(rows) < 3:
+        for ck in m.get("checklist") or []:
+            ten = (ck.get("ten") or "").rstrip(":")
+            if len(ck["rows"]) < 3 or ten in D.phieu_da_co:        # phiếu dùng chung nhiều hạng mục chỉ in một lần
                 continue
-            ncol = max(len(r) for r in rows)
-            head = [" ".join(c) for c in rows[0]] + [""] * (ncol - len(rows[0]))
-            # bỏ hàng tiêu đề thứ 2 trùng (NTTC/TVGS/BQL)
-            body = rows[1:]
-            if body and " ".join(" ".join(c) for c in body[0]).count("TVGS") and len(body[0]) == ncol:
-                head = [" ".join(c) for c in body[0]]
-                body = body[1:]
-            body = [[" ".join(c) for c in r] + [""] * (ncol - len(r)) for r in body][:45]
-            D.h(4, "Phiếu kiểm tra: " + (ck.get("ten") or "").rstrip(":"))
-            if ncol <= 3:
-                widths = [3200, 3826, 2000][:ncol]
-            else:
-                widths = [2600, 3626] + [int(2800 / (ncol - 2))] * (ncol - 2)
-            widths[-1] += 9071 - sum(widths)
-            D.table(widths, head, body, size=9.5)
-        for bp in (m.get("bang_phu") or [])[:3]:
-            rows = [[" ".join(c) for c in r] for r in bp["rows"]]
-            ncol = max(len(r) for r in rows)
-            rows = [r + [""] * (ncol - len(r)) for r in rows]
-            if len(rows) < 2:
+            D.phieu_da_co.add(ten)
+            head, body = _bang_phieu(ck["rows"])
+            D.h(4, "Phiếu kiểm tra: " + ten)
+            _bang_vua(D, head, body)
+        for bp in m.get("bang_phu") or []:
+            if len(bp["rows"]) < 2:
                 continue
-            w = [9071 // ncol] * ncol
-            w[-1] += 9071 - sum(w)
             D.sub(bp.get("ten") or "Bảng tham chiếu")
-            D.table(w, rows[0], rows[1:], size=9.5)
+            _bang_vua(D, *_bang_phieu(bp["rows"]))
+
+
+def _o(lines):
+    """Ô có danh sách gạch đầu dòng thì giữ từng dòng, còn lại nối thành một đoạn."""
+    return list(lines) if sum(1 for x in lines if x.startswith("- ")) >= 2 else " ".join(lines)
+
+
+def _bang_phieu(rows):
+    """Chuẩn hóa bảng bóc từ đề cương nguồn: số cột theo đa số các hàng, bỏ hàng tiêu đề thứ hai bị lặp,
+    gộp ô thừa của hàng lệch vào cột căn cứ. Trả (tiêu đề, thân bảng)."""
+    dem = [len(r) for r in rows]
+    n = max(set(dem), key=lambda x: (dem.count(x), x))
+    head, body = rows[0], rows[1:]
+    if body and len(body[0]) == n and "TVGS" in " ".join(" ".join(c) for c in body[0]):
+        head, body = body[0], body[1:]
+    o = []
+    for r in body:
+        r = [list(c) for c in r]
+        if len(r) > n:
+            r = [r[0], [x for c in r[1:len(r) - n + 2] for x in c]] + r[len(r) - n + 2:]
+        o.append([_o(c) for c in r] + [""] * (n - len(r)))
+    return [" ".join(c) for c in head[:n]] + [""] * (n - len(head)), o
+
+
+def _bang_vua(D, head, body):
+    n = len(head)
+    stt = head[0].strip().upper() in ("STT", "TT")
+    if n <= 3 and not stt:
+        w, size = [3200, 3826, 2000][:n], 9.5
+        w[-1] += 9071 - sum(w)
+    elif n == 5 and not stt:                      # công việc | căn cứ | ba ô đánh giá
+        w, size = [2600, 3626, 948, 948, 949], 9.5
+    else:
+        w, size = K.chia_cot(head, body, 9071, 9.5)
+    body = [[[D.fill(x) for x in c] if isinstance(c, list) else c for c in r] for r in body]
+    D.table(w, head, body, size=size, center_cols=(0,) if stt else ())
 
 
 def _phan_3(D, modules, LIB):
+    D.modules = list(modules)
+    ks = la_khao_sat(D.info)
     D.page_break()
     D.part("Đề cương giám sát chi tiết các công tác")
     D.h(2, "Nguyên tắc áp dụng")
-    D.bullets(["Đề cương chi tiết nêu nội dung, phương pháp giám sát và hồ sơ xác nhận cho từng công tác chính của công trình; thông số kỹ thuật cụ thể áp dụng theo hồ sơ thiết kế, chỉ dẫn kỹ thuật và tiêu chuẩn được phê duyệt;",
+    D.bullets(["Đề cương chi tiết nêu nội dung, phương pháp giám sát và hồ sơ xác nhận cho từng công tác khảo sát; yêu cầu kỹ thuật cụ thể áp dụng theo nhiệm vụ khảo sát, phương án kỹ thuật khảo sát được phê duyệt và tiêu chuẩn áp dụng;",
+               "Công tác chưa nêu trong đề cương được giám sát theo phương án kỹ thuật khảo sát được duyệt và tiêu chuẩn tương ứng;",
+               "Mỗi bước khảo sát chỉ được chuyển tiếp khi đã được kiểm tra đạt yêu cầu."] if ks else
+              ["Đề cương chi tiết nêu nội dung, phương pháp giám sát và hồ sơ xác nhận cho từng công tác chính của công trình; thông số kỹ thuật cụ thể áp dụng theo hồ sơ thiết kế, chỉ dẫn kỹ thuật và tiêu chuẩn được phê duyệt;",
                "Công tác chưa nêu trong đề cương được giám sát theo hồ sơ thiết kế, biện pháp thi công được duyệt và tiêu chuẩn thi công, nghiệm thu tương ứng;",
                "Mỗi công việc chỉ được chuyển bước khi đã được nghiệm thu đạt yêu cầu."])
     if any(r.get("diem") for mid in modules for r in (LIB.get(mid) or {}).get("hang", [])):
@@ -840,7 +944,7 @@ def _phan_3(D, modules, LIB):
             groups.append(m["nhom"])
     ten_nhom = {"Chung": "Kiểm tra đầu vào và công tác chung", "Nền móng": "Giám sát phần nền móng, tầng hầm", "Kết cấu": "Giám sát phần kết cấu",
                 "Hoàn thiện": "Giám sát phần hoàn thiện", "Cơ điện (MEP)": "Giám sát lắp đặt hệ thống cơ điện (MEP)", "Hạ tầng": "Giám sát hạ tầng kỹ thuật ngoài nhà",
-                "Chuyên đề": "Giám sát công tác chuyên đề", "Công trình xử lý nước thải": "Giám sát bể, đường ống, thiết bị công nghệ và chạy thử"}
+                "Chuyên đề": "Giám sát công tác khảo sát" if ks else "Giám sát công tác chuyên đề", "Công trình xử lý nước thải": "Giám sát bể, đường ống, thiết bị công nghệ và chạy thử"}
     order = ["Chung", "Nền móng", "Kết cấu", "Công trình xử lý nước thải", "Hoàn thiện", "Cơ điện (MEP)", "Hạ tầng", "Chuyên đề"]
     for g in [x for x in order if x in groups]:
         D.h(2, ten_nhom[g])
@@ -850,9 +954,21 @@ def _phan_3(D, modules, LIB):
                 _module(D, m, k)
 
 
+# Biểu mẫu chỉ liệt kê khi đề cương có hạng mục tương ứng
+BM_KEM = [(("OCELL",), "Bảng số liệu gốc, biên bản chứng kiến thí nghiệm cọc bằng hộp tải trọng", "Đơn vị thí nghiệm lập, kỹ sư TVGS ký"),
+          (("NEODAT",), "Nhật ký khoan, phiếu bơm vữa, phiếu căng kéo từng neo đất", "Nhà thầu lập, kỹ sư TVGS ký"),
+          (("DUL",), "Phiếu cho phép kéo căng, phiếu kéo căng và độ giãn dài, phiếu bơm vữa cáp dự ứng lực", "Nhà thầu lập, kỹ sư TVGS ký"),
+          (("KCTHEP",), "Biên bản nghiệm thu xuất xưởng, xiết bu lông, kiểm tra mối hàn kết cấu thép", "Nhà thầu lập, kỹ sư TVGS ký"),
+          (("LAPGHEP",), "Nhật ký lắp ghép, nhật ký rót vữa mối nối, nhật ký hàn liên kết", "Nhà thầu lập, kỹ sư TVGS ký"),
+          (("NENXUONG", "MAITON"), "Biên bản đo độ phẳng nền xưởng, biên bản thử nước mái", "Nhà thầu lập, kỹ sư TVGS ký")]
+
+
 def _phan_4(D):
     D.page_break()
     D.part("Biểu mẫu hồ sơ")
+    if la_khao_sat(D.info):
+        from . import khao_sat
+        return khao_sat.bieu_mau(D)
     D.p("Áp dụng biểu mẫu theo Nghị định số 207/2026/NĐ-CP, Thông tư số 32/2026/TT-BXD và biểu mẫu dự án được Chủ đầu tư ban hành. Danh mục biểu mẫu chính:")
     rows = [["Phiếu yêu cầu nghiệm thu (vật liệu, công việc, giai đoạn)", "Nhà thầu lập, TVGS tiếp nhận"],
             ["Biên bản nghiệm thu vật liệu, sản phẩm, thiết bị đầu vào", "Kỹ sư TVGS"],
@@ -862,6 +978,7 @@ def _phan_4(D):
             ["Biên bản nghiệm thu bộ phận, giai đoạn thi công xây dựng", "TVGS trưởng"],
             ["Biên bản nghiệm thu hoàn thành hạng mục, công trình", "Lãnh đạo Công ty / người được ủy quyền"],
             ["Nhật ký thi công xây dựng công trình", "Nhà thầu lập, TVGS ghi ý kiến"],
+            *[[ten, ai] for ma, ten, ai in BM_KEM if set(ma) & set(D.modules)],
             ["Chỉ thị công trường / thư báo kỹ thuật", "TVGS"],
             ["Biên bản kiểm tra ATLĐ, VSMT, PCCC", "Giám sát ATLĐ"],
             ["Báo cáo tuần, tháng của TVGS", "TVGS trưởng"],
@@ -879,6 +996,9 @@ def generate(info, level, modules, staff, out_path):
     PL = load("phap_ly.json")
     info = dict(info)
     info["_staff"] = staff
+    ks = la_khao_sat(info)
+    if ks:
+        info["_bia"] = dict({"ten": "TƯ VẤN GIÁM SÁT KHẢO SÁT XÂY DỰNG"}, **(info.get("_bia") or {}))
     D = Doc(info, level)
     d = D.d
     s0 = d.sections[0]
@@ -891,11 +1011,9 @@ def generate(info, level, modules, staff, out_path):
     D.page_break()
     _viet_tat(D)
     # phần thân: section mới có header/footer TEXO
-    K.ORG["dept"] = "TƯ VẤN GIÁM SÁT THI CÔNG XÂY DỰNG"   # không nêu đơn vị nội bộ trên tài liệu phát hành
-    ten_ngan = info.get("ten_ngan") or (info.get("cong_trinh") or info.get("du_an") or "")[:34]
+    K.ORG["dept"] = "TƯ VẤN GIÁM SÁT KHẢO SÁT XÂY DỰNG" if ks else "TƯ VẤN GIÁM SÁT THI CÔNG XÂY DỰNG"   # không nêu đơn vị nội bộ trên tài liệu phát hành
     sec = d.add_section(WD_SECTION.CONTINUOUS)
-    K.setup_section(sec, "A4P", "ĐỀ CƯƠNG TƯ VẤN GIÁM SÁT", ten_ngan[:40],
-                    f"Đề cương TVGS · {(info.get('goi_thau') or '')[:60]} · Lần ban hành 01")
+    K.setup_section(sec, "A4P", "ĐỀ CƯƠNG TƯ VẤN GIÁM SÁT", ten_dau_trang(info), chan_trang("Đề cương TVGS khảo sát" if ks else "Đề cương TVGS", info))
     # bỏ header/footer ở section bìa
     s0.header.is_linked_to_previous = False
     s0.footer.is_linked_to_previous = False
@@ -907,5 +1025,5 @@ def generate(info, level, modules, staff, out_path):
     _fill_toc(D)
     d.core_properties.title = "Đề cương TVGS – " + (info.get("du_an") or "")
     d.core_properties.author = "Công ty Cổ phần TEXO Tư vấn và Đầu tư"
-    d.save(out_path)
+    luu_word(d, out_path, D.muc_luc)
     return out_path

@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "ngay_cap_nhat": "2026-11-12",
+ "ngay_cap_nhat": "2026-12-23",
  "ghi_chu": "Danh mục căn cứ pháp lý dùng chung cho app Tạo và app Kiểm tra đề cương. Nguồn đối chiếu: đề cương TT02 (VNM, 10/2026) và TT09 (Harmonia Bay, 10/2026). Phòng Kỹ thuật cập nhật file này khi có văn bản mới – hai app tự đọc lại.",
  "moc_hieu_luc": "2026-07-01",
  "hien_hanh": [
@@ -143,6 +143,38 @@
    "noi_dung": "An toàn lao động đối với thang máy – kiểm định, nghiệm thu thang máy",
    "nhom": "mep",
    "mau": "N"
+  },
+  {
+   "ky_hieu": "Luật Đấu thầu số 22/2023/QH15",
+   "ngay": "23/6/2023",
+   "noi_dung": "Lựa chọn nhà thầu, khi dự án thuộc phạm vi áp dụng; dùng kèm các luật sửa đổi, bổ sung",
+   "nhom": "dt",
+   "mau": "N",
+   "chi": "QLDA"
+  },
+  {
+   "ky_hieu": "Luật Đo đạc và bản đồ số 27/2018/QH14",
+   "ngay": "14/6/2018",
+   "noi_dung": "Hoạt động đo đạc và bản đồ; dùng kèm các luật sửa đổi, bổ sung",
+   "nhom": "ks",
+   "mau": "N",
+   "chi": "KHAO_SAT"
+  },
+  {
+   "ky_hieu": "Thông tư số 68/2015/TT-BTNMT",
+   "ngay": "22/12/2015",
+   "noi_dung": "Quy định kỹ thuật đo đạc trực tiếp địa hình phục vụ thành lập bản đồ địa hình và cơ sở dữ liệu nền địa lý tỷ lệ 1:500, 1:1000, 1:2000, 1:5000",
+   "nhom": "ks",
+   "mau": "N",
+   "chi": "KHAO_SAT"
+  },
+  {
+   "ky_hieu": "Thông tư số 24/2018/TT-BTNMT",
+   "ngay": "15/11/2018",
+   "noi_dung": "Kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc và bản đồ; dùng kèm văn bản sửa đổi, bổ sung",
+   "nhom": "ks",
+   "mau": "N",
+   "chi": "KHAO_SAT"
   }
  ],
  "het_hieu_luc": [
@@ -265,6 +297,86 @@
    "pat": "06/2020/N[ĐD]-CP",
    "ten": "\"Nghị định 06/2020/NĐ-CP\" (ghi nhầm của NĐ 06/2021/NĐ-CP)",
    "thay_the": "Nghị định số 207/2026/NĐ-CP"
+  },
+  {
+   "pat": "TCVN\\s*9360\\s*[:\\-]\\s*2012",
+   "ten": "TCVN 9360:2012 (đo lún công trình)",
+   "thay_the": "TCVN 9360:2024"
+  },
+  {
+   "pat": "TCVN\\s*9364\\s*[:\\-]\\s*2012",
+   "ten": "TCVN 9364:2012 (trắc địa nhà cao tầng)",
+   "thay_the": "TCVN 9364:2024"
+  },
+  {
+   "pat": "TCVN\\s*8859\\s*[:\\-]\\s*2011",
+   "ten": "TCVN 8859:2011 (móng cấp phối đá dăm)",
+   "thay_the": "TCVN 8859:2023"
+  },
+  {
+   "pat": "TCVN\\s*[\\-–]?\\s*5687\\s*[:\\-]\\s*2010",
+   "ten": "TCVN 5687:2010 (thông gió, điều hòa không khí)",
+   "thay_the": "TCVN 5687:2024"
+  },
+  {
+   "pat": "TCVN\\s*2622\\s*[:\\-]\\s*(?:19)?(?:78|87)(?!\\d)",
+   "ten": "TCVN 2622:1978, TCVN 2622:1987 (phòng cháy, chống cháy)",
+   "thay_the": "TCVN 2622:1995; yêu cầu bắt buộc theo QCVN 06:2022/BXD và Sửa đổi 1:2023"
+  },
+  {
+   "pat": "QCVN\\s*0?6\\s*[:/\\-]\\s*(?:2010|2020|2021)",
+   "ten": "QCVN 06:2010/BXD, QCVN 06:2020/BXD, QCVN 06:2021/BXD (an toàn cháy)",
+   "thay_the": "QCVN 06:2022/BXD và Sửa đổi 1:2023"
+  },
+  {
+   "pat": "TCVN\\s*4085\\s*[:\\-]\\s*2011",
+   "ten": "TCVN 4085:2011 (kết cấu gạch đá)",
+   "thay_the": "TCVN 4085:2025"
+  },
+  {
+   "pat": "TCVN\\s*9398\\s*[:\\-]\\s*2012",
+   "ten": "TCVN 9398:2012 (công tác trắc địa)",
+   "thay_the": "TCVN 9398:2026"
+  },
+  {
+   "pat": "TCVN\\s*8819\\s*[:\\-]\\s*2011",
+   "ten": "TCVN 8819:2011 (mặt đường bê tông nhựa nóng)",
+   "thay_the": "TCVN 13567-1:2022, TCVN 13567-2:2022, TCVN 13567-3:2022"
+  },
+  {
+   "pat": "TCVN\\s*5730\\s*[:\\-]\\s*2008",
+   "ten": "TCVN 5730:2008 (sơn alkyd)",
+   "thay_the": "TCVN 5730:2020"
+  },
+  {
+   "pat": "TCVN\\s*8652\\s*[:\\-]\\s*2012",
+   "ten": "TCVN 8652:2012 (sơn tường dạng nhũ tương)",
+   "thay_the": "TCVN 8652:2020"
+  },
+  {
+   "pat": "TCVN\\s*7027\\s*[:\\-]\\s*2013",
+   "ten": "TCVN 7027:2013 (xe đẩy chữa cháy)",
+   "thay_the": "TCVN 7027:2025"
+  },
+  {
+   "pat": "TCVN\\s*8491-1\\s*[:\\-]\\s*2011",
+   "ten": "TCVN 8491-1:2011 (ống uPVC)",
+   "thay_the": "TCVN 8491-1:2026"
+  },
+  {
+   "pat": "TCVN\\s*9393\\s*[:\\-]\\s*2012",
+   "ten": "TCVN 9393:2012 (thử tĩnh cọc)",
+   "thay_the": "TCVN 9393:2026"
+  },
+  {
+   "pat": "TCVN\\s*4091\\s*[:\\-]\\s*1985",
+   "ten": "TCVN 4091:1985 (nghiệm thu công trình)",
+   "thay_the": "TCXDVN 371:2006"
+  },
+  {
+   "pat": "TCVN\\s*8789\\s*[:\\-]\\s*2011",
+   "ten": "TCVN 8789:2011 (sơn bảo vệ kết cấu thép)",
+   "thay_the": "TCVN 12705-5:2019, TCVN 12705-6:2019"
   }
  ],
  "can_ra_soat": [
@@ -311,12 +423,7 @@
   {
    "pat": "TCVN 5308:1991",
    "ten": "TCVN 5308:1991",
-   "ly_do": "Tiêu chuẩn ban hành đã lâu – đối chiếu danh mục tiêu chuẩn dự án và tiêu chuẩn thay thế (nếu có)"
-  },
-  {
-   "pat": "TCVN 4091:1985",
-   "ten": "TCVN 4091:1985",
-   "ly_do": "Tiêu chuẩn ban hành đã lâu – đối chiếu danh mục tiêu chuẩn dự án và tiêu chuẩn thay thế (nếu có)"
+   "ly_do": "Viện Tiêu chuẩn Chất lượng Việt Nam ghi còn hiệu lực (tra 21/12/2026); an toàn trong thi công phải áp dụng QCVN 18:2021/BXD"
   },
   {
    "pat": "21/2013/TTLT",
@@ -326,7 +433,12 @@
   {
    "pat": "11/2021/TT-BXD",
    "ten": "Thông tư 11/2021/TT-BXD",
-   "ly_do": "Thông tư hướng dẫn xác định chi phí đầu tư xây dựng (không phải thí nghiệm chuyên ngành) – kiểm tra lại viện dẫn và văn bản thay thế theo NĐ 206/2026/NĐ-CP"
+   "ly_do": "Đã được thay thế bởi Thông tư số 36/2026/TT-BXD (chi phí đầu tư xây dựng); nội dung đang viện dẫn về thí nghiệm chuyên ngành cần đối chiếu lại văn bản áp dụng"
+  },
+  {
+   "pat": "TCVN\\s*3254\\s*:\\s*1989",
+   "ten": "TCVN 3254:1989 (an toàn cháy)",
+   "ly_do": "VSQI ghi hết hiệu lực, không nêu bản thay thế; yêu cầu an toàn cháy áp dụng QCVN 06:2022/BXD"
   }
  ]
 }

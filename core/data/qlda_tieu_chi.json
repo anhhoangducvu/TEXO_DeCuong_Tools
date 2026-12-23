@@ -1,0 +1,285 @@
+{
+ "phien_ban": "1.0.0",
+ "ngay": "2026-12-21",
+ "tieu_chi": [
+  {
+   "ma": "PV01",
+   "nhom": "Phạm vi",
+   "ten": "Bảng đầu việc QLDA theo phạm vi hợp đồng",
+   "diem": 3,
+   "mau": "(bảng|danh mục) đầu việc|công việc.{0,40}sản phẩm.{0,40}(thời điểm|thời gian|phụ trách)"
+  },
+  {
+   "ma": "PV02",
+   "nhom": "Phạm vi",
+   "ten": "Nêu nội dung không thuộc phạm vi",
+   "diem": 2,
+   "mau": "không thuộc phạm vi|ngoài phạm vi (công việc|hợp đồng|dịch vụ)"
+  },
+  {
+   "ma": "PV03",
+   "nhom": "Phạm vi",
+   "ten": "Dẫn điều khoản, phụ lục phạm vi của hợp đồng",
+   "diem": 2,
+   "mau": "phụ lục [a-d0-9]+.{0,40}hợp đồng|hợp đồng.{0,60}phụ lục [a-d0-9]"
+  },
+  {
+   "ma": "TC01",
+   "nhom": "Tổ chức",
+   "ten": "Sơ đồ tổ chức toàn dự án",
+   "diem": 3,
+   "mau": "sơ đồ (cơ cấu )?tổ chức( chung)?( của)?( bộ máy)?.{0,20}dự án"
+  },
+  {
+   "ma": "TC02",
+   "nhom": "Tổ chức",
+   "ten": "Danh sách, nhiệm vụ nhân sự QLDA",
+   "diem": 3,
+   "mau": "giám đốc (quản lý dự án|qlda)"
+  },
+  {
+   "ma": "TC03",
+   "nhom": "Tổ chức",
+   "ten": "Phân công nhiệm vụ, tách riêng cột QLDA và TVGS",
+   "diem": 3,
+   "mau": "\\| ?(tư vấn )?(tv)?qlda ?\\|.{0,20}(tư vấn giám sát|tvgs)"
+  },
+  {
+   "ma": "TC04",
+   "nhom": "Tổ chức",
+   "ten": "Thẩm quyền: việc TEXO quyết, việc CĐT quyết",
+   "diem": 3,
+   "mau": "thẩm quyền quyết định|(texo|qlda).{0,30}đề xuất, (chủ đầu tư|cđt) quyết định"
+  },
+  {
+   "ma": "TC05",
+   "nhom": "Tổ chức",
+   "ten": "Thông báo bộ máy, nhiệm vụ, quyền hạn QLDA cho CĐT và nhà thầu",
+   "diem": 2,
+   "mau": "thông báo.{0,40}(bộ máy|nhiệm vụ, quyền hạn).{0,120}(nhà thầu|chủ đầu tư)"
+  },
+  {
+   "ma": "TC06",
+   "nhom": "Tổ chức",
+   "ten": "Nguyên tắc phối hợp, xử lý ý kiến khác nhau",
+   "diem": 2,
+   "mau": "nguyên tắc (phối hợp|tổ chức)"
+  },
+  {
+   "ma": "TC07",
+   "nhom": "Tổ chức",
+   "ten": "Kế hoạch huy động nhân sự theo tháng",
+   "diem": 2,
+   "mau": "huy động nhân sự|bố trí nhân sự"
+  },
+  {
+   "ma": "ND01",
+   "nhom": "Nội dung",
+   "ten": "Khởi động, rà soát hồ sơ đầu vào",
+   "diem": 2,
+   "mau": "rà soát (hồ sơ )?đầu vào|tiếp nhận.{0,30}hồ sơ.{0,60}(pháp lý|thiết kế)"
+  },
+  {
+   "ma": "ND02",
+   "nhom": "Nội dung",
+   "ten": "Kiểm tra điều kiện khởi công",
+   "diem": 2,
+   "mau": "điều kiện khởi công"
+  },
+  {
+   "ma": "ND03",
+   "nhom": "Nội dung",
+   "ten": "Quản lý thiết kế: kế hoạch bản vẽ, làm rõ, thay đổi",
+   "diem": 3,
+   "mau": "kế hoạch phát hành bản vẽ|làm rõ thiết kế"
+  },
+  {
+   "ma": "ND04",
+   "nhom": "Nội dung",
+   "ten": "Quản lý tiến độ: tiến độ tổng thể, ngưỡng cảnh báo, bù tiến độ",
+   "diem": 3,
+   "mau": "(bù|phục hồi) tiến độ"
+  },
+  {
+   "ma": "ND05",
+   "nhom": "Nội dung",
+   "ten": "Chất lượng: tách việc của QLDA và TVGS",
+   "diem": 3,
+   "mau": "(phân biệt|tách).{0,40}(tvgs|giám sát).{0,20}qlda|qlda.{0,40}kiểm tra việc thực hiện của tvgs"
+  },
+  {
+   "ma": "ND06",
+   "nhom": "Nội dung",
+   "ten": "Hợp đồng: nghĩa vụ, vi phạm, khiếu nại",
+   "diem": 3,
+   "mau": "khiếu nại"
+  },
+  {
+   "ma": "ND07",
+   "nhom": "Nội dung",
+   "ten": "Theo dõi bảo lãnh, bảo hiểm",
+   "diem": 2,
+   "mau": "theo dõi.{0,40}bảo (lãnh|hiểm)|bảo lãnh.{0,40}hết hạn"
+  },
+  {
+   "ma": "ND08",
+   "nhom": "Nội dung",
+   "ten": "Kiểm soát chi phí: so sánh mức duyệt, cam kết, dự báo",
+   "diem": 3,
+   "mau": "dự báo.{0,30}(chi phí|khi hoàn thành)|theo dõi chi phí|kiểm soát tổng mức"
+  },
+  {
+   "ma": "ND09",
+   "nhom": "Nội dung",
+   "ten": "Trình tự thanh toán: TVGS xác nhận, QLDA kiểm tra, CĐT duyệt",
+   "diem": 3,
+   "mau": "trình tự thanh toán|quy trình thanh toán|sơ đồ thanh toán"
+  },
+  {
+   "ma": "ND10",
+   "nhom": "Nội dung",
+   "ten": "Trình tự thay đổi, phát sinh",
+   "diem": 3,
+   "mau": "(trình tự|quy trình).{0,30}(thay đổi|phát sinh)"
+  },
+  {
+   "ma": "ND11",
+   "nhom": "Nội dung",
+   "ten": "An toàn: kế hoạch chung cho nhiều nhà thầu",
+   "diem": 2,
+   "mau": "kế hoạch an toàn( chung|, môi trường| toàn dự án| tổng thể)"
+  },
+  {
+   "ma": "ND12",
+   "nhom": "Nội dung",
+   "ten": "Sổ rủi ro",
+   "diem": 2,
+   "mau": "sổ (đăng ký |theo dõi )?rủi ro|danh mục rủi ro"
+  },
+  {
+   "ma": "ND13",
+   "nhom": "Nội dung",
+   "ten": "Quản lý hồ sơ: mã, phân luồng, thu hồi bản cũ",
+   "diem": 2,
+   "mau": "mã (hóa|hồ sơ).{0,200}"
+  },
+  {
+   "ma": "ND14",
+   "nhom": "Nội dung",
+   "ten": "Chạy thử, nghiệm thu, bàn giao",
+   "diem": 2,
+   "mau": "chạy thử"
+  },
+  {
+   "ma": "ND15",
+   "nhom": "Nội dung",
+   "ten": "Quyết toán",
+   "diem": 2,
+   "mau": "quyết toán"
+  },
+  {
+   "ma": "KH01",
+   "nhom": "Kế hoạch",
+   "ten": "Kế hoạch theo giai đoạn",
+   "diem": 2,
+   "mau": "kế hoạch (theo giai đoạn|triển khai)|giai đoạn.{0,40}tháng"
+  },
+  {
+   "ma": "KH02",
+   "nhom": "Kế hoạch",
+   "ten": "Việc và sản phẩm phải xong trong tháng đầu",
+   "diem": 1,
+   "mau": "tháng đầu|30 ngày đầu"
+  },
+  {
+   "ma": "KH03",
+   "nhom": "Kế hoạch",
+   "ten": "Báo cáo: loại, hạn nộp, nội dung",
+   "diem": 3,
+   "mau": "báo cáo (ngày|tuần|tháng).{0,80}(trước|hạn|17h)"
+  },
+  {
+   "ma": "KH04",
+   "nhom": "Kế hoạch",
+   "ten": "Chế độ họp",
+   "diem": 2,
+   "mau": "(chế độ|cuộc) họp|họp giao ban"
+  },
+  {
+   "ma": "BM01",
+   "nhom": "Biểu mẫu",
+   "ten": "Biểu mẫu QLDA kèm theo",
+   "diem": 2,
+   "mau": "phiếu kiểm tra hồ sơ thanh toán|phiếu đánh giá thay đổi|sổ theo dõi hợp đồng"
+  }
+ ],
+ "tu_can_sua": {
+  "giao diện": "phần tiếp giáp, phối hợp giữa",
+  "bộ não": "bỏ",
+  "khép kín": "bỏ",
+  "rủi ro dây chuyền": "ảnh hưởng khi chậm",
+  "đa bộ môn": "giữa các bộ môn",
+  "master schedule": "tiến độ tổng thể",
+  "critical path": "đường găng",
+  "shopdrawing": "bản vẽ triển khai",
+  "shop drawing": "bản vẽ triển khai",
+  "combined": "bản vẽ phối hợp",
+  "lookahead": "kế hoạch 4 tuần",
+  "document control": "quản lý hồ sơ",
+  "document register": "danh mục hồ sơ",
+  "risk register": "sổ rủi ro",
+  "action list": "danh sách việc",
+  "issue report": "báo cáo vướng mắc",
+  "superseded": "hết hiệu lực",
+  "permit to work": "giấy phép làm việc",
+  "hold point": "điểm dừng kiểm tra",
+  "commissioning": "chạy thử",
+  "job description": "mô tả công việc",
+  "change management": "quản lý thay đổi",
+  "readiness": "điều kiện sẵn sàng",
+  "recovery plan": "kế hoạch bù tiến độ",
+  "kpi": "chỉ tiêu",
+  "raci": "bảng phân công",
+  "có thể đưa vào đề cương": "câu hướng dẫn còn sót, xóa",
+  "đề cương hiện hành cũng": "câu của công cụ soạn, xóa",
+  "đáng lo": "văn nói; dùng: vấn đề trọng yếu",
+  "làm gì": "văn nói; dùng: nội dung công việc",
+  "dồn cuối": "văn nói; dùng: chậm tập hợp",
+  "bao nhiêu": "văn nói; nêu tên số liệu",
+  "người lo": "người phụ trách"
+ },
+ "cam_ket_rui_ro": [
+  [
+   "0 tai nạn|không để xảy ra tai nạn",
+   "Cam kết kết quả thuộc trách nhiệm nhà thầu"
+  ],
+  [
+   "100% (đạt|khớp|hoàn thành|chính xác)",
+   "Cam kết tuyệt đối"
+  ],
+  [
+   "tuyệt đối (an toàn|không để)",
+   "Cam kết tuyệt đối"
+  ],
+  [
+   "sai lệch.{0,20}≤ ?0",
+   "Cam kết tuyệt đối về tiến độ"
+  ],
+  [
+   "(thay|thay mặt) (cho )?(chủ đầu tư|cđt)",
+   "Kiểm tra có văn bản ủy quyền không"
+  ],
+  [
+   "tổ chức nghiệm thu, bàn giao",
+   "Chủ đầu tư tổ chức, TEXO giúp chuẩn bị"
+  ]
+ ],
+ "noi_bo": [
+  "trung tâm tư vấn \\d+",
+  "trung tâm tư vấn số \\d+",
+  "tt ?tv ?\\d+",
+  "vpđt",
+  "phòng kỹ thuật (?:texo|công ty)|p\\.kt",
+  "thương thảo điểm"
+ ]
+}

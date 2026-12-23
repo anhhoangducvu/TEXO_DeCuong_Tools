@@ -1,0 +1,109 @@
+{
+ "loai": "CA_HAI",
+ "gop": false,
+ "du_an": "Tên dự án theo quyết định phê duyệt …",
+ "ten_ngan": "",
+ "ma_du_an": "",
+ "dia_diem": "…",
+ "chu_dau_tu": "Công ty …",
+ "goi_thau": "Tư vấn quản lý dự án",
+ "hop_dong": "số …/2026/HĐTV ngày …",
+ "pham_vi_hd": "Phụ lục … của hợp đồng",
+ "dan_chieu": {
+  "TIENDO": "Phụ lục …, mục …"
+ },
+ "gia_tri": "",
+ "gia_tri_so": [],
+ "phu_luc": [],
+ "thoi_gian": "",
+ "tong_thang": 0,
+ "cap_ct": "",
+ "nguon_von": "",
+ "quy_mo": [],
+ "ghi_chu_du_an": [],
+ "tvgs": "TEXO",
+ "tvgs_ten": "",
+ "uy_quyen": "Không",
+ "van_ban_uy_quyen": "",
+ "muc": "Nâng cao",
+ "them_nhom": [],
+ "bo_nhom": [],
+ "noxh": false,
+ "ham": false,
+ "cac_ben": [
+  [
+   "Tư vấn thiết kế",
+   "…",
+   "Thiết kế, giám sát tác giả"
+  ]
+ ],
+ "nhan_su": [
+  {
+   "nhom": "QLDA",
+   "vai_tro": "GD",
+   "chuc_danh": "Giám đốc quản lý dự án",
+   "ho_ten": "",
+   "so_thang": 0,
+   "thang": []
+  },
+  {
+   "nhom": "QLDA",
+   "vai_tro": "XD",
+   "chuc_danh": "Chuyên gia xây dựng",
+   "ho_ten": "",
+   "so_thang": 0,
+   "thang": []
+  },
+  {
+   "nhom": "QLDA",
+   "vai_tro": "CD",
+   "chuc_danh": "Chuyên gia cơ điện",
+   "ho_ten": "",
+   "so_thang": 0,
+   "thang": []
+  },
+  {
+   "nhom": "QLDA",
+   "vai_tro": "KH",
+   "chuc_danh": "Chuyên gia kế hoạch, chi phí, hợp đồng",
+   "ho_ten": "",
+   "so_thang": 0,
+   "thang": []
+  }
+ ],
+ "moc_giai_doan": [],
+ "giai_doan": [],
+ "bao_cao": [],
+ "thoi_han": {},
+ "nguoi_ky": {
+  "cdt": "",
+  "texo": ""
+ },
+ "ngay": "",
+ "giam_sat": {
+  "goi_thau": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị",
+  "cong_trinh": "",
+  "loai_ct": "Dân dụng – nhà cao tầng",
+  "cap_ct": "I",
+  "so_tang": 0,
+  "so_ham": 0,
+  "dt_san": 0,
+  "chieu_cao": "",
+  "mong": [
+   "Cọc khoan nhồi"
+  ],
+  "ket_cau": [
+   "BTCT toàn khối"
+  ],
+  "noi_that": false,
+  "thang_may": true,
+  "tba": true,
+  "xlnt": false,
+  "ha_tang_ngoai_nha": true,
+  "cdt_yeu_cau_cao": false,
+  "mau": "",
+  "hang_muc": [],
+  "nhan_su": []
+ },
+ "_ghi_chu": "loai: TVGS | QLDA | CA_HAI. gop: true để ra một tập khi loai là CA_HAI. Khóa giam_sat chỉ cần khi làm cả hai; tên trường trong đó như thong_tin_mau.json. Chỉ làm QLDA thì xóa khóa giam_sat."
+}
