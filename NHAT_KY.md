@@ -1,5 +1,16 @@
 # Nhật ký – Bộ công cụ Đề cương TVGS
 
+## 24/12/2026 – v1.10.0
+**Anh Vũ yêu cầu:** nối kho pháp lý dùng chung vào hai app đề cương và hai skill; app Tạo tự đổi số hiệu đã hết hiệu lực, app Kiểm tra chỉ báo và xét ngày lập; không thêm nút; đổi hết tên cũ của công cụ rà soát.
+**Đã làm:**
+- Trước khi sửa: lõi trên máy, trong `_skills` và trong hai skill trên tài khoản giống hệt nhau; chỉ hai SKILL.md trên tài khoản mới hơn (sửa 24/12), đã chép về `_skills`.
+- Kho: thêm cột J "Ký hiệu thay thế", cập nhật trang Huong dan, tác vụ lịch hằng tháng. Sửa Thông tư 10/2021/TT-BXD thành Hết hiệu lực một phần. Điền QCVN 06:2021/BXD, TCVN 2622:1987. Bổ sung ngày, bản thay thế của Nghị định 46/2015, 15/2021, 175/2024.
+- Lõi: thêm `core/kho_phap_ly.py`, `core/doi_chieu_kho.py`, `du_lieu/`, `tests/`. `phap_ly.json` chỉ còn danh mục chọn căn cứ; `hieu_luc.py` lấy tình trạng từ kho; `dong-bo` chép thêm `du_lieu`, `scripts`.
+- Thư viện: sửa "NĐ 09/2021" còn sót.
+**Kiểm thử (ngoài máy Windows):** xuất TVGS, TVGS đủ 69 hạng mục (Cơ bản, Nâng cao), khảo sát, QLDA, hai tập, một tập: so với bản trước chỉ khác một chỗ "NĐ 09/2021"; không lọt ghi chú về kho. Gài 15 văn bản cũ khắp thư viện: đổi đúng, câu dẫn điều, mục, bảng giữ nguyên. Giả lập ngày 28/02 và 01/3/2027: Luật Đấu thầu chỉ đổi từ 01/3. Giả lập có mạng, mất mạng, kho mất 60% dòng, thiếu một dòng, mất cột J, chưa mở quyền: app vẫn chạy. Thời gian mở và xuất không đổi đáng kể. Chấm lại ba đề cương cũ.
+**Còn lại:** thử trên máy anh Vũ khi có mạng; đẩy lên GitHub; hai văn bản chờ quyết (xem ghi chú bàn giao).
+**Lưu bản cũ:** `_luu_tru/261224 ban cu v1.9.1/`. Thư mục `_luu_tru/261224 anh thu/` là ảnh thử phiếu, xóa được.
+
 ## 23/12/2026 – v1.9.1
 **Anh Vũ yêu cầu:** thêm các mảng còn thiếu (neo đất, O-cell, lắp ghép, nhà xưởng, khảo sát), hợp nhất kết cấu thép và cáp dự ứng lực; đưa bản skill 1.9.0 vào bộ dựng và hai app.
 **Đã làm:**
@@ -88,7 +99,7 @@
 **Lưu ý:** phần gọi AI đã thử bằng phản hồi giả lập; lần đầu dùng key thật bấm "Lấy danh sách model" và "Kiểm tra kết nối".
 
 ## 23/10/2026 (chiều) – v1.1.0
-**Anh Vũ yêu cầu:** đọc thêm đề cương mới; tách skill lập đề cương; Công ty không có Trung tâm 04, có Trung tâm 18; mọi nội dung ghi người xây dựng Hoàng Đức Vũ; nhắc kiểm tra pháp luật mới nhất bằng công cụ đã xây dựng (TEXO Legal Reviewer); có cơ chế cập nhật; tài liệu phát hành ra ngoài chỉ mang tên Công ty TEXO.
+**Anh Vũ yêu cầu:** đọc thêm đề cương mới; tách skill lập đề cương; Công ty không có Trung tâm 04, có Trung tâm 18; mọi nội dung ghi người xây dựng Hoàng Đức Vũ; nhắc kiểm tra pháp luật mới nhất bằng công cụ đã xây dựng (Công cụ Rà soát căn cứ pháp lý); có cơ chế cập nhật; tài liệu phát hành ra ngoài chỉ mang tên Công ty TEXO.
 
 **8 đề cương mới đã đọc:** TT5 Taseco Thủy Nguyên · TT6 cọc ép (2026) · TT6 hạ tầng · TT6 trạm XLNT 19.000 m³/ngđ (2026) · TT9 khảo sát Thái Nguyên (PDF, file không có đuôi) · TT9 NOXH Ao Trũng cọc thử (PDF, 2026) · TT10 HI-P Bắc Ninh (song ngữ Việt – Trung, 2026) · TT10 Nhôm Ngọc Diệp.
 
@@ -98,7 +109,7 @@
 
 **Phát hiện khi kiểm 16 bộ** (phiếu ở `Ket_qua_kiem_tra/`): 11/16 bộ còn viện dẫn văn bản hết hiệu lực; cả 3 bộ đã dùng văn bản 2026 nhưng vẫn sót Luật 50/2014 hoặc NĐ 175/2024 (TT02 VNM, TT6 XLNT); TT03 tên CĐT không thống nhất; TT10 Ngọc Diệp lẫn tên giai đoạn; TT12 Taseco và TT10 HI-P còn nhiều chỗ trống chờ điền; không bộ nào in tên Trung tâm ra ngoài.
 
-**Thay đổi công cụ:** tiêu chí HT06 (không lộ đơn vị nội bộ); bỏ qua ô trống trong biểu mẫu biên bản khi đếm chỗ trống; đọc được file không có đuôi; tên người xây dựng trên app, phiếu, skill, script; nhắc TEXO Legal Reviewer trên app, phiếu, skill, script; cơ chế cập nhật `_build/cap_nhat.py` + `CAP_NHAT.md` + `CHANGELOG.md` + sổ đề cương nguồn.
+**Thay đổi công cụ:** tiêu chí HT06 (không lộ đơn vị nội bộ); bỏ qua ô trống trong biểu mẫu biên bản khi đếm chỗ trống; đọc được file không có đuôi; tên người xây dựng trên app, phiếu, skill, script; nhắc Công cụ Rà soát căn cứ pháp lý trên app, phiếu, skill, script; cơ chế cập nhật `_build/cap_nhat.py` + `CAP_NHAT.md` + `CHANGELOG.md` + sổ đề cương nguồn.
 
 **Thư mục cũ có thể xóa:** `Ket_qua_kiem_tra_8_bo/`, `De_cuong_mau_vi_du/MAU_De_cuong_TVGS_*_(vi du CT1 25 tang).docx` (đã thay bằng bản mới).
 

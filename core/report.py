@@ -6,6 +6,7 @@ import datetime as dt
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 
+from . import kho_phap_ly as KHO
 from . import texo_docx_kit as K
 
 K.SEV.update({"Phải xử lý": ("🔴", K.C["red"], K.C["redBg"]), "Nên xử lý": ("🟠", K.C["orange"], K.C["orangeBg"]),
@@ -27,17 +28,35 @@ def viec_phai_lam(res):
         if h["muc_do"] in ("high", "mid"):
             out.append((h["muc_do"], f"Hạng mục: {h['ten']}", h["trang_thai"], "Bổ sung mục giám sát chi tiết (bảng nội dung – phương pháp – tiêu chuẩn – hồ sơ)"))
     for x in res["phap_ly"]["het"]:
-        out.append((x["muc_do"], f"Căn cứ hết hiệu lực: {x['ten']}", f"Viện dẫn {x['so_lan']} lần", "Thay bằng " + x["thay_the"]))
+        out.append((x["muc_do"], f"Căn cứ hết hiệu lực: {x['ten']}", f"Viện dẫn {x['so_lan']} lần", x["y_kien"]))
     cl = res["chat_luong"]
     if cl["nghi_lan_ten"]:
         out.append(("high", "Thông tin dự án/Chủ đầu tư không thống nhất", "; ".join(cl["nghi_lan_ten"][:3]), "Rà soát, sửa đúng tên dự án/CĐT của gói thầu (nghi chép từ đề cương khác)"))
     if cl.get("so_loi_chinh_ta"):
         vd = "; ".join(f"{x['sai']} → {x['dung']}" for x in cl["loi_chinh_ta"][:4])
-        out.append(("mid", "Lỗi chính tả, gõ phím, văn bản cũ", f"{cl['so_loi_chinh_ta']} lỗi: {vd}", "Sửa theo bảng mục 5 trước khi trình ký"))
+        out.append(("mid", "Lỗi chính tả, gõ phím", f"{cl['so_loi_chinh_ta']} lỗi: {vd}", "Sửa theo bảng mục 5 trước khi trình ký"))
     if cl["so_cho_trong"]:
         out.append(("mid", "Còn chỗ trống, ký hiệu chờ điền", f"{cl['so_cho_trong']} vị trí", "Điền đầy đủ thông tin hoặc xóa"))
     out.sort(key=lambda x: {"high": 0, "mid": 1}.get(x[0], 2))
     return out
+
+
+def bang_phap_ly(d, pl, w):
+    """Bảng văn bản cần xem, kèm ngày cập nhật của từng mục trong kho; văn bản còn hiệu lực, văn bản kho chưa có ghi gọn thành đoạn."""
+    chua = [x for x in pl["ra_soat"] if x["tinh_trang"] == KHO.THIEU]
+    rows = [[x["ten"], str(x["so_lan"]), x["y_kien"], x["cap_nhat"], MD[x["muc_do"]]] for x in pl["het"] + pl["ra_soat"] if x not in chua]
+    if rows:
+        K.data_table(d, w, ["Văn bản", "Số lần", "Tình trạng, văn bản thay thế", "Dữ liệu ngày", "Mức độ"], rows, size=9.5, sev_col=4, center_cols=(1, 3))
+    if not pl["het"]:
+        K.para(d, "Không có văn bản hết hiệu lực phải sửa, xét tại thời điểm lập đề cương.", 11)
+    K.spacer(d, 4)
+    con = [x["ky_hieu"] for x in pl["tat_ca"] if x["muc_do"] == "ok"]
+    if con:
+        K.para(d, f"Còn hiệu lực ({len(con)}): " + "; ".join(con) + ".", 10)
+    if chua:
+        K.para(d, f"Đề nghị kiểm tra thêm, kho chưa có dữ liệu ({len(chua)}): " + "; ".join(x["ky_hieu"] for x in chua) + ".", 10)
+    K.para(d, f"Theo kho pháp lý của Phòng Kỹ thuật, dữ liệu cập nhật ngày {pl['ngay_kho']}. Văn bản quan trọng kiểm tra lại bằng Công cụ Rà soát căn cứ pháp lý trước khi trình ký.",
+           10, b=True, c=K.C["red"])
 
 
 def make_report(res, meta_info, out_path, nguoi_kiem_tra="", nguoi_duyet=None, ai=None):
@@ -68,7 +87,7 @@ def make_report(res, meta_info, out_path, nguoi_kiem_tra="", nguoi_duyet=None, a
     lines = [f"Kết luận: {res['ket_luan']}."]
     if todo:
         lines.append("Các việc cần xử lý chính: " + "; ".join(x[1] for x in todo[:5]) + ".")
-    lines.append("Lưu ý bắt buộc: trước khi trình ký, rà soát văn bản pháp luật, tiêu chuẩn viện dẫn bằng công cụ TEXO Legal Reviewer để bảo đảm dùng phiên bản mới nhất.")
+    lines.append("Lưu ý bắt buộc: trước khi trình ký, rà soát văn bản pháp luật, tiêu chuẩn viện dẫn bằng Công cụ Rà soát căn cứ pháp lý để bảo đảm dùng phiên bản mới nhất.")
     K.callout(d, "KẾT LUẬN", lines, content, color=col if col != "green" else "green")
     K.spacer(d, 8)
 
@@ -121,14 +140,7 @@ def make_report(res, meta_info, out_path, nguoi_kiem_tra="", nguoi_duyet=None, a
     K.h1(d, "4. Căn cứ pháp lý")
     pl = res["phap_ly"]
     K.para(d, "Văn bản mới đã viện dẫn: " + ", ".join(f"{k} {'✓' if v else '✗'}" for k, v in pl["co_moi"].items()), 11)
-    rows = [[x["ten"], str(x["so_lan"]), "Thay bằng " + x["thay_the"], MD[x["muc_do"]]] for x in pl["het"]] + \
-           [[x["ten"], str(x["so_lan"]), x["ly_do"], "Lưu ý"] for x in pl["ra_soat"]]
-    if rows:
-        K.data_table(d, [2600, 650, 4526, 1250], ["Văn bản", "Số lần", "Đề xuất", "Mức độ"], rows, size=9.5, sev_col=3, center_cols=(1,))
-    else:
-        K.para(d, "Không phát hiện văn bản hết hiệu lực trong danh mục theo dõi.", 11)
-    K.para(d, "Công cụ này chỉ dò theo danh mục văn bản theo dõi (cập nhật " + res.get("pl_ngay", "") + "). Bắt buộc rà soát toàn bộ văn bản pháp luật, "
-           "tiêu chuẩn viện dẫn bằng công cụ TEXO Legal Reviewer trước khi trình ký để bảo đảm dùng phiên bản mới nhất.", 10, b=True, c=K.C["red"])
+    bang_phap_ly(d, pl, [2400, 600, 3626, 1250, 1150])
 
     K.h1(d, "5. Trình bày, thông tin dự án")
     cl = res["chat_luong"]

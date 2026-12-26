@@ -15,6 +15,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor, Twips
 
+from . import doi_chieu_kho as DC
 from . import texo_docx_kit as K
 from .xuat_word import luu_word
 
@@ -434,6 +435,12 @@ def _toc(D):
     return par
 
 
+def doi_so_hieu(D):
+    """Bước cuối trước khi lập mục lục: đổi số hiệu văn bản, tiêu chuẩn đã hết hiệu lực theo kho pháp lý (core/doi_chieu_kho.py)."""
+    DC.doi_tai_lieu(D.d)
+    D.heads = [(lv, DC.doi_chuoi(t)) for lv, t in D.heads]
+
+
 def _fill_toc(D):
     """Ghi sẵn mục lục vào vùng kết quả của trường TOC: tiêu đề có liên kết, dấu chấm dẫn, chỗ ghi số trang.
     Số trang do luu_word() tính khi xuất, không bật cờ updateFields (cờ này làm Word hỏi mỗi lần mở)."""
@@ -511,7 +518,7 @@ def _bang_tieu_chuan(D, modules, LIB, dau=()):
         mm = LIB.get(m)
         if not mm:
             continue
-        std = [s for s in mm["tieu_chuan"] if s not in seen]
+        std = [s for s in dict.fromkeys(DC.doi_chuoi(s) for s in mm["tieu_chuan"]) if s not in seen]
         seen.update(std)
         if std:
             ten = mm["ten"].replace("Giám sát ", "").replace("Kiểm tra ", "")
@@ -589,6 +596,7 @@ def _phan_1(D, modules, LIB, PL):
     D.h(2, "Cơ sở thực hiện công tác giám sát")
     D.h(3, "Văn bản quy phạm pháp luật")
     vb = [x for x in PL["hien_hanh"] if (lv == "Nâng cao" or x.get("mau") == "B") and x.get("chi", "TVGS") == "TVGS"]
+    vb = DC.danh_muc(vb)
     rows = [[str(k + 1), x["ky_hieu"] + (f" ngày {x['ngay']}" if x.get("ngay") else ""), x["noi_dung"]] for k, x in enumerate(vb)]
     rows.append([str(len(rows) + 1), "Các văn bản quy phạm pháp luật khác", "Có liên quan, còn hiệu lực tại thời điểm thực hiện công việc"])
     D.table([700, 3900, 4426], ["TT", "Văn bản", "Nội dung áp dụng"], rows, size=10.5, center_cols=(0,))
@@ -1022,6 +1030,7 @@ def generate(info, level, modules, staff, out_path):
     _phan_2(D, modules)
     _phan_3(D, modules, LIB)
     _phan_4(D)
+    doi_so_hieu(D)
     _fill_toc(D)
     d.core_properties.title = "Đề cương TVGS – " + (info.get("du_an") or "")
     d.core_properties.author = "Công ty Cổ phần TEXO Tư vấn và Đầu tư"

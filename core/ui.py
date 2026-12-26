@@ -7,6 +7,7 @@ import os
 
 import streamlit as st
 
+from . import doi_chieu_kho as DC
 from . import llm
 from . import version as V
 
@@ -100,6 +101,18 @@ def header(title, subtitle):
                 unsafe_allow_html=True)
 
 
+# --------------------------------------------------------------------------- kho pháp lý
+def dong_kho():
+    """Số văn bản, ngày cập nhật của kho pháp lý. Kho tự lấy bản mới khi mở app, người dùng không phải bấm gì."""
+    try:
+        ma = st.secrets.get("KHO_PHAP_LY_ID")
+    except Exception:       # không có tệp secrets
+        ma = None
+    if ma:
+        os.environ["KHO_PHAP_LY_ID"] = ma
+    return DC.dong_kho()
+
+
 # --------------------------------------------------------------------------- thanh bên
 def _load_saved():
     try:
@@ -168,7 +181,8 @@ def sidebar(kiem_tra=True):
                 st.info("Nhập key và chọn model để bật AI.")
         st.divider()
         st.caption("⚖️ Rà soát văn bản pháp luật, tiêu chuẩn bằng Công cụ Rà soát căn cứ pháp lý trước khi trình ký.")
-        st.caption(f"Dữ liệu v{vi['phien_ban']} · pháp lý cập nhật {vi['phap_ly_ngay']} · Xây dựng: Hoàng Đức Vũ")
+        st.caption(dong_kho())
+        st.caption(f"Bản {vi['phien_ban']} · Xây dựng: Hoàng Đức Vũ")
     return out
 
 

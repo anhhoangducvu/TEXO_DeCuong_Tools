@@ -1,6 +1,6 @@
 {
  "version": "1.1.1",
- "ngay_cap_nhat": "2026-12-21",
+ "ngay_cap_nhat": "2026-12-24",
  "ghi_chu": "Bộ quy tắc sửa lỗi chính tả, gõ phím, trình bày và văn bản pháp lý cũ trong nội dung đề cương. Lõi tự áp dụng khi nạp thư viện (app Tạo đề cương, skill lập đề cương) và dùng để soi lỗi trong đề cương do đoàn lập (app/skill Kiểm tra). Thêm lỗi mới: bổ sung một dòng vào 'thay_cum' (sai → đúng), cụm 'sai' luôn được khớp trọn từ, nên ghi đủ cả từ (không cắt giữa chữ).",
  "nguoi_xay_dung": "Hoàng Đức Vũ – Trưởng phòng Kỹ thuật",
  "thay_cum": [
@@ -1003,6 +1003,11 @@
    "loai": "chinh_ta",
    "sai": "để phán ánh chính xác",
    "dung": "để phản ánh chính xác"
+  },
+  {
+   "loai": "phap_ly",
+   "sai": "NĐ 09/2021",
+   "dung": "NĐ 209/2026/NĐ-CP"
   }
  ],
  "bo_phan_tu_trung": [

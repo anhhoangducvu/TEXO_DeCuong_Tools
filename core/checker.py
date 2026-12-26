@@ -53,6 +53,27 @@ def detect_date(blocks):
     return max(cands) if cands else None
 
 
+def chi_ghi_nam(blocks, ngay):
+    """Bìa chỉ ghi năm lập (không ghi tháng): chưa đủ để kết luận văn bản hết hiệu lực trong chính năm đó."""
+    if not ngay or (ngay.month, ngay.day) != (1, 1):
+        return False
+    t = " ".join(b["t"] for b in blocks[:150] if b["k"] == "p" and len(b["t"]) <= 70)
+    return not re.search(rf"(?<!\d)0?1\s*/\s*{ngay.year}|th[aá]ng\s*0?1\s*n[aă]m\s*{ngay.year}", t, re.I)
+
+
+def phap_ly_theo_kho(chu, ngay, blocks=(), hom_nay=None):
+    """Tình trạng văn bản viện dẫn theo kho pháp lý, xét tại ngày lập. Chỉ báo, không sửa hồ sơ.
+    het: phải sửa; ra_soat: nên xem lại; tat_ca: mọi văn bản tìm thấy."""
+    from . import doi_chieu_kho as DC
+    chi_nam, moc = chi_ghi_nam(blocks, ngay), dt.date.fromisoformat(load("phap_ly.json")["moc_hieu_luc"])
+    if chi_nam and ngay < moc and re.search(r"(135/2025/QH15|207/2026/N[ĐD]-CP|217/2026/N[ĐD]-CP|212/2026/N[ĐD]-CP)", chu):
+        ngay, chi_nam = moc, False         # bìa chỉ ghi năm nhưng đã dẫn hệ văn bản mới: lập sau mốc hiệu lực
+    r = DC.ra_soat(chu, ngay, chi_nam, hom_nay)
+    dong = lambda x: dict(x, ten=DC.goi_ten(x), cap_nhat=x["cap_nhat"])
+    ds = [dong(x) for x in r["ds"]]
+    return dict(het=[x for x in ds if x["muc_do"] in ("high", "mid")], ra_soat=[x for x in ds if x["muc_do"] == "info"], tat_ca=ds, ngay_kho=r["ngay"], kho_moi=r["moi"])
+
+
 def _cover_info(blocks):
     first = []
     for b in blocks[:60]:
@@ -254,21 +275,12 @@ def check(blocks, meta, opts=None):
                        bang_chung=(in_head or "")[:110], muc_do=md))
 
     # --- pháp lý
-    het, ra_soat = [], []
     # chuẩn hóa cách ghi số hiệu: "40/2013/ QH13", "136/2020/CP", "TCVN 4453 : 1995", "TC 5308:1991"
     body_pl = re.sub(r"(\d)\s*/\s*(?=[\dA-ZĐ])", r"\1/", body)
     body_pl = re.sub(r"(\d{1,4}/(?:19|20)\d\d)/CP\b", r"\1/NĐ-CP", body_pl)
     body_pl = re.sub(r"(\d)\s+:\s*(\d{4})\b", r"\1:\2", body_pl)
     body_pl = re.sub(r"\bTC\s+(\d{3,5}:\d{4})", r"TCVN \1", body_pl)
-    for x in PL["het_hieu_luc"]:
-        n = len(re.findall(x["pat"], body_pl, re.I))
-        if n:
-            het.append(dict(ten=x["ten"], so_lan=n, thay_the=x["thay_the"],
-                            muc_do="high" if sau_moc else "mid"))
-    for x in PL["can_ra_soat"]:
-        n = len(re.findall(x["pat"], body_pl, re.I))
-        if n:
-            ra_soat.append(dict(ten=x["ten"], so_lan=n, ly_do=x["ly_do"], muc_do="info"))
+    pl_kho = phap_ly_theo_kho(body_pl, ngay, blocks)
     co_moi = {k: bool(re.search(p, body_pl)) for k, p in
               {"Luật XD 135/2025": r"135/2025/QH15", "NĐ 207/2026": r"207/2026/N[ĐD]-CP",
                "TT 32/2026": r"32/2026/TT-BXD", "NĐ 217/2026 / 212/2026": r"(217|212)/2026/N[ĐD]-CP"}.items()}
@@ -316,7 +328,7 @@ def check(blocks, meta, opts=None):
         lan_ten += cdt_d[1:]
 
     from . import sua_loi
-    loi_ct = sua_loi.soi_loi(ex.full_text(blocks))
+    loi_ct = [x for x in sua_loi.soi_loi(ex.full_text(blocks)) if x["loai"] != "phap_ly"]      # văn bản cũ xét theo kho, có tính ngày lập
     chat_luong = dict(loi_chinh_ta=loi_ct, so_loi_chinh_ta=sum(x["so_lan"] for x in loi_ct), so_tu=words, so_bang=sum(1 for b in blocks if b["k"] == "t"), so_hinh=meta.get("images", 0),
                       so_tieu_de=len(heads), cho_trong=placeholders[:30], so_cho_trong=len(placeholders),
                       ten_du_an=du_an_d[:6], chu_dau_tu=cdt_d[:6], nghi_lan_ten=lan_ten[:8])
@@ -324,7 +336,7 @@ def check(blocks, meta, opts=None):
     # --- tổng hợp
     thieu_B = [r for r in res if r["cap"] == "B" and r["trang_thai"] == "Thiếu"]
     hm_thieu = [h for h in hm if h["muc_do"] == "high"]
-    n_high = len(thieu_B) + len(hm_thieu) + sum(1 for h in het if h["muc_do"] == "high") + (1 if lan_ten else 0)
+    n_high = len(thieu_B) + len(hm_thieu) + sum(1 for h in pl_kho["het"] if h["muc_do"] == "high") + (1 if lan_ten else 0)
     if diem >= 85 and n_high == 0:
         ket_luan, mau = "Đạt – có thể trình ký", "green"
     elif diem >= 65:
@@ -334,9 +346,9 @@ def check(blocks, meta, opts=None):
 
     from . import version as _v
     _vi = _v.info()
-    return dict(khao_sat=bool(khao_sat), phien_ban=_vi["phien_ban"], pl_ngay=_vi["phap_ly_ngay"], muc_mau=level, muc_mau_tu_nhan=auto_level, ngay=ngay.isoformat() if ngay else None, sau_moc=sau_moc,
+    return dict(khao_sat=bool(khao_sat), phien_ban=_vi["phien_ban"], pl_ngay=pl_kho["ngay_kho"], muc_mau=level, muc_mau_tu_nhan=auto_level, ngay=ngay.isoformat() if ngay else None, sau_moc=sau_moc,
                 diem=diem, diem_cong=bonus, ket_luan=ket_luan, mau=mau, so_viec_phai_xu_ly=n_high,
-                tieu_chi=res, nhom=K["nhom"], hang_muc=hm, phap_ly=dict(het=het, ra_soat=ra_soat, co_moi=co_moi),
+                tieu_chi=res, nhom=K["nhom"], hang_muc=hm, phap_ly=dict(pl_kho, co_moi=co_moi),
                 chat_luong=chat_luong, meta={k: v for k, v in meta.items() if k != "files"}, files=meta.get("files", []))
 
 

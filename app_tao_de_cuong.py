@@ -12,7 +12,7 @@ import tempfile
 import pandas as pd
 import streamlit as st
 
-from core import ai as AI, checker, generator as G, gop, nhap_lieu as N, qlda as Q, qlda_checker as QC, ui
+from core import ai as AI, checker, doi_chieu_kho as DC, generator as G, gop, nhap_lieu as N, qlda as Q, qlda_checker as QC, ui
 
 TITLE = "Tạo đề cương TVGS, QLDA"
 ui.setup(TITLE, "📝")
@@ -324,7 +324,7 @@ if tao:
                 st.info("AI gợi ý cân nhắc bổ sung: " + "; ".join(LIBD[m]["ten"] for m in them) + " (chọn thêm ở bước hạng mục nếu phù hợp).")
         else:
             st.error("AI lỗi, đề cương vẫn tạo theo bộ quy tắc. " + r.get("error", ""))
-    with st.spinner("Đang dựng đề cương…"):
+    with st.spinner("Đang dựng đề cương…"), DC.ghi_nhan() as pl:
         tmp = tempfile.mkdtemp()
         duong = lambda t: os.path.join(tmp, f"{hn}_De_cuong_{t}_{ten_file}.docx")
         cb, files = [], []
@@ -346,7 +346,7 @@ if tao:
             if "ql" in phan:
                 x["ql"] = QC.kiem(p, chay)
             kq.append(x)
-        st.session_state["out"] = dict(kq=kq, cb=cb, dau=json.dumps(info, ensure_ascii=False, sort_keys=True))
+        st.session_state["out"] = dict(kq=kq, cb=cb, pl=DC.tom_tat(pl), dau=json.dumps(info, ensure_ascii=False, sort_keys=True))
 
 if "out" in st.session_state:
     out = st.session_state["out"]
@@ -361,12 +361,17 @@ if "out" in st.session_state:
         if "gs" in x:
             r = x["gs"]
             o += [(r["diem"], "Phần TVGS", "tự kiểm theo khung, /100", r["mau"]), (sum(1 for h in r["hang_muc"] if h["trang_thai"].startswith("Có mục")), "Hạng mục chi tiết", "có mục giám sát riêng", "blue"),
-                  (len(r["phap_ly"]["het"]), "Căn cứ hết hiệu lực", "phải bằng 0", "green" if not r["phap_ly"]["het"] else "red")]
+                  (len(r["phap_ly"]["het"]), "Căn cứ hết hiệu lực", "xem mục giữ nguyên bên dưới" if r["phap_ly"]["het"] else "đã đối chiếu kho pháp lý", "green" if not r["phap_ly"]["het"] else "red")]
         for c, a in zip(st.columns(4), o):
             ui.kpi(c, *a)
         st.download_button(f"⬇️ Tải {x['ten']} (.docx)", x["data"], file_name=x["fn"], type="primary", mime=DOCX, key="tai_" + x["fn"])
     if out["cb"]:
         ui.callout("<b>Người lập phải xác nhận trước khi trình:</b><br>" + "<br>".join("– " + c for c in out["cb"]), "orange")
+    doi, giu = out["pl"]
+    if giu:
+        ui.callout("<b>Văn bản đã hết hiệu lực nhưng giữ nguyên, người soạn xem và quyết:</b><br>" + "<br>".join("– " + c for c in giu), "orange")
+    if doi:
+        ui.callout("Đã đổi sang văn bản hiện hành: " + "; ".join(doi) + ".", "green")
     ui.callout("⚖️ Trước khi trình ký: rà soát văn bản pháp luật, tiêu chuẩn bằng Công cụ Rà soát căn cứ pháp lý. "
                "Đề cương chỉ mang tên Công ty TEXO, không thêm tên Trung tâm.", "blue")
     st.caption("Mục lục chưa có số trang thì bấm vào mục lục trong Word rồi nhấn F9. "

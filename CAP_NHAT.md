@@ -6,7 +6,10 @@ Mọi cập nhật do anh Vũ chỉ đạo, Claude thực hiện. Một bộ d�
 | File | Nội dung |
 |---|---|
 | `core/data/VERSION.json` | Phiên bản, ngày, người xây dựng, số đề cương nguồn |
-| `core/data/phap_ly.json` | Văn bản hiện hành / hết hiệu lực (thay bằng gì) / cần rà soát; `ngay_cap_nhat` |
+| Kho pháp lý dùng chung (Google Sheets, trang `Kho`) | **Nguồn duy nhất về tình trạng hiệu lực, văn bản thay thế.** Đọc bằng `core/kho_phap_ly.py`, đối chiếu bằng `core/doi_chieu_kho.py` |
+| `du_lieu/kho_phap_ly.csv` | Bản lưu của kho, dùng khi mất mạng; app tự làm mới, không sửa tay |
+| `core/data/phap_ly.json` | Chỉ để **chọn** căn cứ nào đưa vào đề cương (`hien_hanh`), kèm tên, ngày ban hành; `khong_tu_doi`: văn bản app Tạo giữ nguyên dù kho có bản thay thế, kèm lý do |
+| `core/data/so_hieu_luc.json` | Văn bản nào đang dùng ở hạng mục nào (sinh tự động); tình trạng trong đó là bản chép lúc quét |
 | `core/data/khung_tieuchi.json` | 66 tiêu chí khung chuẩn (B bắt buộc, N nâng cao); khóa `khao_sat` là phần khác khi chấm đề cương giám sát khảo sát |
 | `core/data/thu_vien_hang_muc.json` | 69 hạng mục giám sát chi tiết (sinh tự động – không sửa tay, sửa ở nguồn) |
 | `core/data/hang_muc_soan_tay.json` | Nguồn sửa của 12 hạng mục soạn tay, câu đi kèm giữa các hạng mục, dòng cần bỏ; ghép vào thư viện bằng `core/them_hang_muc.py` |
@@ -20,10 +23,11 @@ Mọi cập nhật do anh Vũ chỉ đạo, Claude thực hiện. Một bộ d�
 
 ## 2. Các tình huống
 **a) Có văn bản pháp luật mới / văn bản hết hiệu lực**
-1. Thêm vào `hien_hanh` (ký hiệu, ngày, nội dung, nhóm, mẫu B/N); chuyển văn bản cũ sang `het_hieu_luc` kèm `thay_the`; văn bản chưa chắc chắn → `can_ra_soat`. Sửa `ngay_cap_nhat`.
+1. Ghi vào kho pháp lý trước: dòng của văn bản cũ (Tình trạng, Ngày hết hiệu lực, Ký hiệu thay thế), dòng của văn bản mới. Hai app nhận ngay, không phải sửa mã.
+   Văn bản mới cần nằm trong danh mục căn cứ của đề cương thì thêm vào `hien_hanh` của `phap_ly.json` (ký hiệu, ngày, nội dung, nhóm, mẫu B/N), bỏ dòng văn bản cũ. Sửa `ngay_cap_nhat`.
 2. Nếu văn bản cũ còn trong thư viện nội dung: thêm luật thay thế vào `REPL` trong `_build/build_library.py` và `_build/build_snippets.py`, chạy `dung-lai`.
 3. `python _build/cap_nhat.py dong-bo "Cập nhật pháp lý: …" minor`.
-4. Đối chiếu bằng TEXO Legal Reviewer.
+4. Đối chiếu bằng Công cụ Rà soát căn cứ pháp lý.
 
 **b) Cập nhật tiêu chuẩn của một hạng mục**
 - Hạng mục bóc từ đề cương: sửa tiêu chuẩn trong đề cương nguồn tốt nhất (hoặc thêm luật thay chữ trong `REPL`), chạy `dung-lai`.
@@ -41,7 +45,7 @@ Mọi cập nhật do anh Vũ chỉ đạo, Claude thực hiện. Một bộ d�
 
 **e) Có người báo lỗi chính tả, gõ phím, văn bản cũ trong đề cương/thư viện**
 1. Đối chiếu từng lỗi với thư viện (đúng mới sửa); quét thêm lỗi cùng kiểu ở các hạng mục khác.
-2. Thêm mỗi lỗi một dòng vào `thay_cum` của `core/data/sua_loi_noi_dung.json` (`loai`: chinh_ta | phap_ly | trinh_bay; cụm `sai` được khớp trọn từ, nên ghi đủ chữ, đủ dài để không trùng chữ đúng). Văn bản hết hiệu lực thì thêm cả vào `het_hieu_luc` của `phap_ly.json`.
+2. Thêm mỗi lỗi một dòng vào `thay_cum` của `core/data/sua_loi_noi_dung.json` (`loai`: chinh_ta | phap_ly | trinh_bay; cụm `sai` được khớp trọn từ, nên ghi đủ chữ, đủ dài để không trùng chữ đúng). Văn bản hết hiệu lực thì ghi vào kho pháp lý.
 3. Áp dụng ngay vào dữ liệu: `python -c "import json,core.sua_loi as S; [json.dump(S.ap_dung(json.load(open(f,encoding='utf-8'))),open(f,'w',encoding='utf-8'),ensure_ascii=False,indent=1) for f in ['core/data/thu_vien_hang_muc.json','core/data/noi_dung_nang_cao.json']]"` (chạy trong thư mục chứa `core`).
 4. `dung-lai` vẫn an toàn: lõi tự áp bộ quy tắc mỗi khi nạp thư viện, nên lỗi đã khai báo không quay lại dù đề cương nguồn chưa sửa.
 5. `dong-bo "Sửa lỗi chính tả …" patch` (chạy trong bộ công cụ – app dùng thẳng `core` nên tự có bản mới) → khởi động lại app, gửi lại hai file .skill.
@@ -71,24 +75,27 @@ Biến `DC_SRC` đổi thư mục đề cương nguồn nếu cần. Sau `dong-b
 - Đổi tên mục trong đề cương TVGS thì sửa cả `BO_TRUNG`, `DOI_TEN` trong `core/gop.py`.
 - Sau khi sửa: chạy thử bốn trường hợp TVGS, QLDA, hai tập, một tập rồi mới `dong-bo`.
 
-## 5. Cập nhật hiệu lực văn bản, tiêu chuẩn
-Sổ `core/data/so_hieu_luc.json` ghi mọi văn bản, tiêu chuẩn thư viện đang viện dẫn: tình trạng, văn bản thay thế, nguồn, ngày tra, hạng mục đang dùng. Mỗi lần `dong-bo` sổ tự quét lại, kết quả đã tra được giữ nguyên.
+## 5. Kho pháp lý và hiệu lực văn bản, tiêu chuẩn
+**Quy tắc:** `phap_ly.json`, `so_hieu_luc.json` và kho khác nhau thì theo kho. Không lập sổ hiệu lực riêng.
 
-Chạy trong thư mục chứa `core`:
+Kho: Google Sheets `1b1t6wjZ9l--Jyg2eEKtnTM-c4wU8be7wHlE3kJeUPH4`, trang `Kho`, cột A:J, cách ghi ở trang `Huong dan` và skill `texo-rasoat-phaply`. Tác vụ lịch rà ngày 2 hằng tháng. App tự lấy kho khi mở, giữ tối đa 5 phút; mất mạng hoặc kho thiếu quá 30% số dòng thì dùng bản lưu; thiếu vài dòng thì dùng dòng cũ của bản lưu. Màn hình chỉ hiện số văn bản và ngày cập nhật, không thêm nút.
+
+**App Tạo** (`doi_so_hieu` trong `core/generator.py`, chạy trước khi lập mục lục):
+- Đổi khi kho báo hết hiệu lực tại ngày xuất và cột J dẫn tới đúng một văn bản. Đổi loại, tên, số hiệu, ngày ban hành; không đụng câu chữ, trị số. Không có ngày ban hành của bản mới thì bỏ ngày cũ.
+- Giữ nguyên và báo trên màn hình: tách thành nhiều văn bản; câu có dẫn điều, khoản, mục, bảng, phụ lục cụ thể; không rõ bản thay thế; bản thay thế cũng hết hiệu lực một phần; câu nói về quan hệ thay thế, sửa đổi; văn bản trong `khong_tu_doi`.
+- Đề cương là tài liệu gửi Chủ đầu tư: không in ghi chú nào về kho, nguồn tra, "chưa xác định", "cần đối chiếu".
+
+**App Kiểm tra** (`ra_soat`): chỉ báo, không sửa hồ sơ. Xét tại ngày lập ghi trên bìa: lập trước ngày văn bản mới có hiệu lực thì không tính lỗi; bìa không ghi ngày thì xét theo hôm nay; bìa chỉ ghi năm trùng năm thay thế thì báo xem lại tháng lập. Kho chưa có thì ghi đề nghị kiểm tra thêm.
+
+**Lệnh** (chạy trong thư mục chứa `core`; thêm `--kho kho.json` khi máy không vào được docs.google.com):
 ```bash
-python -m core.hieu_luc quet                 # quét lại thư viện
-python -m core.hieu_luc can-tra 90           # chưa tra, tra quá 90 ngày, hoặc hết hiệu lực mà thư viện còn dùng
-python -m core.hieu_luc ghi "TCVN …" con|het|khong-ro "thay bằng … / ghi chú" "nguồn"
+python -m core.hieu_luc can-tra          # văn bản thư viện đang dùng mà kho chưa có, chưa rõ hoặc báo hết hiệu lực
+python tests/thu_doi_chieu_kho.py        # kiểm thử, chạy sau mỗi lần sửa kho_phap_ly.py, doi_chieu_kho.py
 ```
-Cách làm một đợt:
-1. `can-tra`, chia nhóm: luật, nghị định, thông tư; QCVN; TCVN theo hạng mục. Làm từ văn bản dùng nhiều nhất.
-2. Tra từng văn bản ở nguồn chính thức: trang của Viện Tiêu chuẩn Chất lượng Việt Nam, Cổng Thông tin điện tử Chính phủ, cơ sở dữ liệu văn bản pháp luật, Bộ Xây dựng. Kết quả tìm kiếm chung chỉ để định hướng. Không tra được thì ghi `khong-ro`, không đoán.
-3. `ghi` ngay sau mỗi văn bản, để dừng giữa chừng vẫn làm tiếp được.
-4. Văn bản hết hiệu lực: thêm vào `het_hieu_luc` của `phap_ly.json` (app Kiểm tra bắt lỗi). Trong thư viện chỉ đổi ký hiệu sang bản hiện hành (luật thay chữ trong `REPL` của `_build/build_library.py`, kèm điều kiện bỏ qua dòng "/ mục", "/ bảng"); không sửa câu chữ, trị số. Dòng có dẫn điều, mục, bảng thì giữ nguyên, đưa vào `can_ra_soat` và báo anh Vũ quyết.
-   Trang VSQI hay lỗi khi mở nhiều trang cùng lúc: mở từng trang; trang lỗi thì tìm bằng công cụ tìm kiếm giới hạn tên miền tieuchuan.vsqi.gov.vn (đoạn trích có dòng Tình trạng) và ghi nguồn là "qua công cụ tìm kiếm".
-5. Sửa `ngay_cap_nhat`, tạo thử đề cương đủ hạng mục, `dong-bo "Cập nhật hiệu lực văn bản …" minor`.
-6. Đề cương xuất ra là tài liệu gửi Chủ đầu tư: danh mục căn cứ được coi là cập nhật tại thời điểm xuất. Không in vào đề cương bất kỳ ghi chú nào về sổ hiệu lực, nguồn tra, "chưa xác định", "cần đối chiếu". Mục còn vướng (dẫn sai văn bản, hết hiệu lực không có bản thay) chỉ ghi trong sổ, `can_ra_soat` và báo anh Vũ. Sau khi tạo thử, quét chữ trong đề cương xuất ra để chắc không lọt các cụm này.
+**Làm sạch thư viện:** văn bản app phải đổi mỗi lần xuất thì sửa tại gốc bằng một dòng `loai: phap_ly` trong `sua_loi_noi_dung.json`; chỉ đổi ký hiệu, không sửa trị số, câu chữ. Sau đó xuất thử đủ hạng mục và so với bản trước.
 
-Nhịp làm: ba tháng một lần, hoặc khi có luật, nghị định mới.
+`core/kho_phap_ly.py` là bản sao của tệp cùng tên trong app Rà soát căn cứ pháp lý (`D:\My Agents\TEXO_rasoat_phaply`). Sửa ở app đó rồi chép sang, hai tệp phải giống hệt nhau.
+
+Trước khi `dong-bo`: so `core` và SKILL.md của hai skill trên tài khoản với `_skills`; SKILL.md trên tài khoản mới hơn thì chép vào `_skills` trước, vì `dong-bo` đóng gói theo `_skills`.
 
 Lệnh `dong-bo` chép luôn `CAP_NHAT.md` này sang hai skill; chỉ sửa ở bộ công cụ.

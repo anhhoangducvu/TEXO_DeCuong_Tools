@@ -58,7 +58,6 @@ def nhan_loai(path):
 def kiem(path, info=None):
     info = info or {}
     T = json.load(open(os.path.join(DATA, "qlda_tieu_chi.json"), encoding="utf-8"))
-    PL = json.load(open(os.path.join(DATA, "phap_ly.json"), encoding="utf-8"))
     L = doc_text(path)
     low = [x.lower() for x in L]
     full = "\n".join(low)
@@ -83,9 +82,12 @@ def kiem(path, info=None):
         h = [x for x in low if re.search(r"(?<!\w)" + p, x)]
         if h:
             k = re.search(p, h[0]); r["noi_bo"].append((h[0][max(0, k.start() - 20):k.end() + 40].strip(), len(h)))
-    for x in PL["het_hieu_luc"]:
-        if re.search(x["pat"], "\n".join(L), re.I):
-            r["phap_ly"].append((x["ten"], x["thay_the"]))
+    from . import checker
+    bl = [{"k": "p", "t": x} for x in L[:150]]
+    r["ngay"] = info.get("ngay_lap") or checker.detect_date(bl)
+    r["kho"] = checker.phap_ly_theo_kho("\n".join(L), r["ngay"], bl)
+    r["phap_ly"] = [(x["ten"], x["y_kien"]) for x in r["kho"]["het"] if x["muc_do"] == "high"]
+    r["phap_ly_xem"] = [(x["ten"], x["y_kien"]) for x in r["kho"]["het"] if x["muc_do"] == "mid"]
     # số liệu theo hợp đồng
     if info.get("gia_tri_so"):
         ok = {re.sub(r"\D", "", str(v)) for v in (info["gia_tri_so"] if isinstance(info["gia_tri_so"], list) else [info["gia_tri_so"]])}
@@ -116,7 +118,7 @@ def in_ket_qua(r):
     print(f"{r['file']}: {r['diem']}/100 – {r['ket_luan']}")
     tv = [t for t in r["tieu_chi"] if not t[3]]
     if tv: print("Thiếu:"); [print(f"  - {a} {c}") for a, b, c, _ in tv]
-    for k, t in (("so_lieu", "Số liệu"), ("noi_bo", "Thông tin nội bộ"), ("phap_ly", "Văn bản hết hiệu lực"), ("cam_ket", "Câu cam kết cần xem lại"), ("tu", "Từ cần sửa")):
+    for k, t in (("so_lieu", "Số liệu"), ("noi_bo", "Thông tin nội bộ"), ("phap_ly", "Văn bản hết hiệu lực"), ("phap_ly_xem", "Văn bản cần xem lại theo tháng lập"), ("cam_ket", "Câu cam kết cần xem lại"), ("tu", "Từ cần sửa")):
         if r[k]: print(t + ":"); [print("  -", " | ".join(map(str, x)) if isinstance(x, tuple) else x) for x in r[k][:14]]
     print(f"Câu trên 60 chữ: {r['cau_dai']}. Chỗ còn trống: {r['cho_trong']}.")
     print("Đọc thẩm định vẫn phải do người có chuyên môn làm. Rà văn bản bằng Công cụ Rà soát căn cứ pháp lý trước khi trình ký.")

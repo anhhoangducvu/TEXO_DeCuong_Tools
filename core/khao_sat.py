@@ -78,6 +78,7 @@ def phan_1(D, modules, LIB, PL):
     D.h(3, "Văn bản quy phạm pháp luật")
     chung = ("135/2025/QH15", "217/2026/N", "212/2026/N", "84/2015/QH13", "QCVN 18:2021", "72/2020/QH14", "55/2024/QH15")
     vb = [x for x in PL["hien_hanh"] if (x.get("chi", "TVGS") == "TVGS" and any(c in x["ky_hieu"] for c in chung)) or (x.get("chi") == "KHAO_SAT" and (dh or x.get("mau") == "B"))]
+    vb = G.DC.danh_muc(vb)
     rows = [[str(k + 1), x["ky_hieu"] + (f" ngày {x['ngay']}" if x.get("ngay") else ""), x["noi_dung"]] for k, x in enumerate(vb)]
     rows.append([str(len(rows) + 1), "Các văn bản quy phạm pháp luật khác", "Có liên quan, còn hiệu lực tại thời điểm thực hiện công việc"])
     D.table([700, 3900, 4426], ["TT", "Văn bản", "Nội dung áp dụng"], rows, size=10.5, center_cols=(0,))

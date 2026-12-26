@@ -17,7 +17,7 @@ H, M, OK = report.MD["high"], report.MD["mid"], report.MD["ok"]
 def viec(r):
     o = [["Số liệu so với hợp đồng", x, "Sửa đúng theo hợp đồng", H] for x in r["so_lieu"]]
     o += [["Lộ thông tin nội bộ", f"{a} ({n} lần)", "Xóa, chỉ ghi tên Công ty TEXO", H] for a, n in r["noi_bo"]]
-    o += [["Văn bản hết hiệu lực", a, "Thay bằng " + b, H] for a, b in r["phap_ly"]]
+    o += [["Văn bản hết hiệu lực", a, b, H] for a, b in r["phap_ly"]] + [["Văn bản cần xem lại", a, b, M] for a, b in r["phap_ly_xem"]]
     o += [[f"{t[0]} – {t[2]}", "Thiếu", "Bổ sung theo khung đề cương QLDA", M] for t in r["tieu_chi"] if not t[3]]
     o += [["Câu cam kết", f"“{a}” ({n} lần)", ly, M] for a, n, ly in r["cam_ket"]]
     return o
@@ -49,7 +49,8 @@ def make_report(r, meta, out, nguoi_kiem_tra="", nguoi_duyet=None):
     if r["tu"]:
         K.data_table(d, [2600, 1200, 5271], ["Từ, cụm từ", "Số lần", "Gợi ý thay"], [[a, str(n), g] for a, n, g in r["tu"]], size=9.5, center_cols=(1,))
     K.para(d, f"Câu dài trên 60 chữ: {r['cau_dai']}. Chỗ còn trống: {r['cho_trong']}.", 11)
-    K.para(d, "Rà soát văn bản pháp luật, tiêu chuẩn viện dẫn bằng Công cụ Rà soát căn cứ pháp lý trước khi trình ký.", 10.5, b=True, c=K.C["red"])
+    K.h1(d, "4. Căn cứ pháp lý")
+    report.bang_phap_ly(d, r["kho"], [2400, 600, 3671, 1250, 1150])
     K.spacer(d, 10)
     nd = nguoi_duyet or ("TRƯỞNG PHÒNG KỸ THUẬT", K.ORG["signer"])
     K.signature_block(d, w, dt.date.today(), ([("NGƯỜI KIỂM TRA", nguoi_kiem_tra)] if nguoi_kiem_tra else []) + [(nd[0].upper(), nd[1])], ["Trung tâm lập đề cương", "Lưu P.KT"])

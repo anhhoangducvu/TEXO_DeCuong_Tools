@@ -135,14 +135,14 @@ def _phan1(D, nhom, LIB):
     D.bullets((["Hợp đồng " + f["hop_dong"] + " và các phụ lục."] if f.get("hop_dong") else []) + (f.get("can_cu_du_an") or ["Quyết định phê duyệt dự án, hồ sơ thiết kế được duyệt và các hợp đồng Chủ đầu tư đã ký."]))
     D.sub("Văn bản pháp luật chính:")
     PL = json.load(open(os.path.join(G.DATA, "phap_ly.json"), encoding="utf-8"))["hien_hanh"]
-    rows = []
+    vb = []
     if f.get("_gop"):              # bản gộp: một danh mục văn bản dùng chung cho cả hai phần
-        rows = [[x["ky_hieu"], x["noi_dung"]] for x in PL if x.get("chi", "TVGS") == "TVGS"]
+        vb = [x for x in PL if x.get("chi", "TVGS") == "TVGS"]
     for k in ([] if f.get("_gop") else C["can_cu"]) + (["22/2023/QH15"] if any(m["ma"] == "LUACHON" for m in nhom) else []):
         for x in PL:
             if k in x["ky_hieu"]:
-                rows.append([x["ky_hieu"], x["noi_dung"]]); break
-    D.bang([3.2, 6], ["Văn bản", "Nội dung"], rows, dam=9)
+                vb.append(x); break
+    D.bang([3.2, 6], ["Văn bản", "Nội dung"], [[x["ky_hieu"], x["noi_dung"]] for x in G.DC.danh_muc(vb)], dam=9)
     D.p("Văn bản được sửa đổi, thay thế thì áp dụng bản mới nhất. Nội dung đề cương khác hợp đồng thì thực hiện theo hợp đồng.")
 
 
@@ -326,6 +326,7 @@ def mo_dau(D, viet_tat, ten_tat, dau_trang, loai):
 
 def ket_thuc(D, tieu_de, out):
     f, d = D.info, D.d
+    G.doi_so_hieu(D)
     D.heads = [h for h in D.heads if h[0] <= 2]    # mục lục hai cấp cho gọn
     for i in d.element.body.iter(G.qn("w:instrText")):
         if "TOC" in (i.text or ""):

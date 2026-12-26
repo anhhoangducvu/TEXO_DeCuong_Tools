@@ -8,11 +8,9 @@ _D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
 def info():
     v = json.load(open(os.path.join(_D, "VERSION.json"), encoding="utf-8"))
-    pl = json.load(open(os.path.join(_D, "phap_ly.json"), encoding="utf-8"))
-    v["phap_ly_ngay"] = pl.get("ngay_cap_nhat", "")
     return v
 
 
 AUTHOR = "Hoàng Đức Vũ – Trưởng phòng Kỹ thuật"
-LEGAL_NOTE = ("Bắt buộc rà soát văn bản pháp luật, tiêu chuẩn viện dẫn bằng công cụ TEXO Legal Reviewer "
+LEGAL_NOTE = ("Bắt buộc rà soát văn bản pháp luật, tiêu chuẩn viện dẫn bằng Công cụ Rà soát căn cứ pháp lý "
               "để bảo đảm dùng phiên bản mới nhất trước khi trình ký, phát hành.")

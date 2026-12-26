@@ -23,6 +23,14 @@ LIB = checker.load("thu_vien_hang_muc.json")["hang_muc"]
 LIBD = {m["id"]: m for m in LIB}
 MD = {"high": "🔴 Phải xử lý", "mid": "🟠 Nên xử lý", "ok": "🟢 Đạt", "info": "🔵 Lưu ý"}
 
+
+def bang_phap_ly(pl):
+    """Tình trạng mọi văn bản viện dẫn theo kho pháp lý, xét tại ngày lập đề cương. Chỉ báo, không sửa hồ sơ."""
+    st.dataframe(pd.DataFrame([{"Văn bản": x["ten"], "Số lần": x["so_lan"], "Tình trạng": x["tinh_trang"], "Văn bản thay thế": x["thay_the"], "Ý kiến": x["y_kien"],
+                                "Dữ liệu ngày": x["cap_nhat"], "Mức độ": MD[x["muc_do"]]} for x in pl["tat_ca"]]), width="stretch", hide_index=True)
+    st.caption(f"Theo kho pháp lý, dữ liệu cập nhật ngày {pl['ngay_kho']}.")
+
+
 tab_ck, tab_khung = st.tabs(["Kiểm tra đề cương", "Khung chuẩn tham chiếu"])
 
 with tab_ck:
@@ -104,7 +112,9 @@ with tab_ck:
         ui.callout(f"<b>Kết luận: {r['ket_luan']}.</b> " + " ".join(r["viec"]) + " Điểm chỉ cho biết đề cương đủ khung; nội dung phải được người có chuyên môn đọc và đối chiếu hợp đồng.", mau_ql)
         st.download_button("⬇️ Tải phiếu kiểm tra QLDA (.docx)", data, file_name=fn, type="primary", key="tai_ql",
                            mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document")
-        t1, t2, t3 = st.tabs(["Nội dung cần xử lý", "Khung QLDA", "Câu chữ"])
+        t1, t2, t4, t3 = st.tabs(["Nội dung cần xử lý", "Khung QLDA", "Pháp lý", "Câu chữ"])
+        with t4:
+            bang_phap_ly(r["kho"])
         t1.dataframe(pd.DataFrame(v, columns=["Nội dung", "Hiện trạng", "Yêu cầu sửa", "Mức độ"]), width="stretch", hide_index=True)
         t2.dataframe(pd.DataFrame([{"Mã": a, "Nhóm": b, "Tiêu chí": c, "Kết quả": "🟢 Đạt" if d else "🟠 Thiếu"} for a, b, c, d in r["tieu_chi"]]), width="stretch", hide_index=True)
         t3.dataframe(pd.DataFrame(r["tu"], columns=["Từ, cụm từ", "Số lần", "Gợi ý thay"]), width="stretch", hide_index=True)
@@ -120,7 +130,7 @@ with tab_ck:
         ui.kpi(c1, res["diem"], "Điểm khung", f"/100 · mẫu {res['muc_mau']}", res["mau"])
         ui.kpi(c2, n_high, "Phải xử lý", "trước khi trình ký", "red" if n_high else "green")
         ui.kpi(c3, sum(1 for h in res["hang_muc"] if h["trang_thai"].startswith("Có mục")), "Hạng mục chi tiết", "có mục riêng")
-        ui.kpi(c4, len(res["phap_ly"]["het"]), "Căn cứ hết hiệu lực", "loại văn bản", "red" if res["phap_ly"]["het"] else "green")
+        ui.kpi(c4, len(res["phap_ly"]["het"]), "Căn cứ hết hiệu lực", "xét tại ngày lập", "red" if res["phap_ly"]["het"] else "green")
         if res.get("khao_sat"):
             ui.callout("Đề cương giám sát khảo sát phục vụ thiết kế: chấm theo tiêu chí riêng, không đòi các mục chỉ có ở thi công.", "blue")
         ui.callout(f"<b>Kết luận: {res['ket_luan']}.</b> Mẫu tự nhận: {res['muc_mau_tu_nhan']} · "
@@ -153,9 +163,7 @@ with tab_ck:
         with t4:
             pl = res["phap_ly"]
             st.write("Văn bản mới đã viện dẫn: " + " · ".join(f"{k} {'✅' if v else '❌'}" for k, v in pl["co_moi"].items()))
-            rows = [{"Văn bản": x["ten"], "Số lần": x["so_lan"], "Đề xuất": "Thay bằng " + x["thay_the"], "Mức độ": MD[x["muc_do"]]} for x in pl["het"]] + \
-                   [{"Văn bản": x["ten"], "Số lần": x["so_lan"], "Đề xuất": x["ly_do"], "Mức độ": MD["info"]} for x in pl["ra_soat"]]
-            st.dataframe(pd.DataFrame(rows), width="stretch", hide_index=True)
+            bang_phap_ly(pl)
         with t5:
             cl = res["chat_luong"]
             st.write(f"{cl['so_tu']:,} từ · {cl['so_tieu_de']} tiêu đề · {cl['so_bang']} bảng · {cl['so_hinh']} hình".replace(",", "."))

@@ -9,10 +9,13 @@ Nguồn sửa: data/hang_muc_soan_tay.json. Sau mỗi lần chạy 'dung-lai' �
   hang_muc: hạng mục đủ nội dung; trùng mã thì thay nội dung, giữ nguyên vị trí; mã mới đứng sau hạng mục ghi ở "sau".
   kem:      câu chỉ in ra khi đề cương có hạng mục đi kèm.
   bo_dong:  dòng bóc nhầm cần bỏ khỏi hạng mục cũ (đầu tên dòng hoặc tên nhóm)."""
+import datetime as dt
 import json
 import os
 import re
 import sys
+
+from . import doi_chieu_kho as DC
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 TV, ST = os.path.join(D, "thu_vien_hang_muc.json"), os.path.join(D, "hang_muc_soan_tay.json")
@@ -38,7 +41,7 @@ def _chuoi(x):
 
 def kiem(s=None):
     s, loi = s or _doc(ST), []
-    het = [(re.compile(x["pat"], re.I), x["ten"]) for x in _doc(os.path.join(D, "phap_ly.json"))["het_hieu_luc"]]
+    kho, nay = DC.lay_kho(), dt.date.today()
     co = {m["id"] for m in _doc(TV)["hang_muc"]} | {m["id"] for m in s["hang_muc"]}
     for m in s["hang_muc"]:
         ma = m.get("id", "?")
@@ -54,7 +57,7 @@ def kiem(s=None):
                 loi.append(f"{ma}: điểm kiểm soát '{h['diem']}' không dùng HP, WP, RP")
         for t in _chuoi({k: v for k, v in m.items() if k not in ("nguon", "tu_khoa", "id", "sau")}):
             loi += [f"{ma}: {ly_do} – {t[:70]}" for p, ly_do in CAM if re.search(p, t, re.I)]
-            loi += [f"{ma}: {ten} đã hết hiệu lực – {t[:70]}" for p, ten in het if p.search(t)]
+            loi += [f"{ma}: {ky} đã hết hiệu lực – {t[:70]}" for _, _, ky, v in DC.tim_so_hieu(kho, t) if v and DC.tinh_trang(kho, v, nay) == DC.KHO.HET]
     return loi
 
 
